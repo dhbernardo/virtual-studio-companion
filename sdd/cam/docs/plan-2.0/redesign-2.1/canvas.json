@@ -1,0 +1,24 @@
+{
+  "v": 3,
+  "createdOnFiles": {"v": 1, "at": "2026-10-26T00:40:00Z"},
+  "title": "GeoNote Cam: rediseño visual",
+  "launch": {"view": "canvas"},
+  "pages": [],
+  "boards": {
+    "Main.dc.html": {"x": 0, "y": 0, "w": 390, "h": 844, "title": "Cámara · A: bandas y panel rápido"},
+    "CamaraAPanel.dc.html": {"x": 470, "y": 0, "w": 390, "h": 844, "title": "Cámara · A: panel rápido abierto"},
+    "CamaraB.dc.html": {"x": 940, "y": 0, "w": 390, "h": 844, "title": "Cámara · B: inmersiva con carril lateral"},
+    "AjustesA.dc.html": {"x": 1410, "y": 0, "w": 390, "h": 844, "title": "Ajustes · A: centro por secciones"},
+    "AjustesACampos.dc.html": {"x": 1880, "y": 0, "w": 390, "h": 844, "title": "Ajustes · A: Marca de agua › Campos"},
+    "AjustesB.dc.html": {"x": 2350, "y": 0, "w": 390, "h": 844, "title": "Ajustes · B: pestañas con iconos"},
+    "Galeria.dc.html": {"x": 0, "y": 964, "w": 390, "h": 844, "title": "Galería"},
+    "Lenguaje.dc.html": {"x": 470, "y": 964, "w": 1000, "h": 560, "title": "Lenguaje visual: paleta, tipos y controles"}
+  },
+  "order": ["Main.dc.html", "CamaraAPanel.dc.html", "CamaraB.dc.html", "AjustesA.dc.html", "AjustesACampos.dc.html", "AjustesB.dc.html", "Galeria.dc.html", "Lenguaje.dc.html"],
+  "notes": {
+    "t1": {"x": 0, "y": -300, "text": "GeoNote Cam 2.0 · Rediseño: Expedición, segunda pasada", "kind": "title1", "maxW": 2740},
+    "s1": {"x": 1550, "y": 964, "w": 440, "text": "Misma identidad Expedición, otra ejecución: grafito #0F1214 y naranja señal #FF7A1A (#E8640F en claro). Archivo 600–800 para la interfaz y IBM Plex Mono para hora, zoom y coordenadas. Sin sombras: las superficies se separan por contraste y un borde fino. Controles propios (interruptor, segmentado, chips, baldosas de icono) en lugar de los de Material por defecto. En la cámara los controles viven en las bandas oscuras y sobre la imagen solo quedan la marca y las ayudas.", "fill": "gray"},
+    "s2": {"x": 2070, "y": 964, "w": 400, "text": "Para decidir: Cámara A o B · Ajustes A o B. No cambia: la parte baja de la cámara (galería, disparador, cambio de lente, zoom), la galería por días ni el visor. Las dos opciones se pueden mezclar: por ejemplo cámara B con ajustes A.", "fill": "orange"}
+  },
+  "designSystems": []
+}

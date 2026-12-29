@@ -1,0 +1,19 @@
+# :core:ocr en maki_x86_64_api26 (Android 8.0, API 26), 2026-10-24, sobre b94cdb30 con la escritura del EXIF a mano en TestImages y File.createTempFile en CacheCaptureGateway
+# adb install -r -t ocr-debug-androidTest.apk y am instrument -w -e class ImageLoaderTest,CacheCaptureGatewayTest,MlKitTextRecognitionGatewayTest com.makisimi.core.ocr.test/androidx.test.runner.AndroidJUnitRunner
+
+ImageLoaderTest unaImagenDe4000PorTresMilBajaA2048DeLadoMayor OK
+ImageLoaderTest unArchivoQueNoEsImagenDaCannotOpen OK
+ImageLoaderTest unaImagenPequeñaNoCrece OK
+ImageLoaderTest unUriInexistenteDaCannotOpen OK
+ImageLoaderTest elMuestreoEsLaPotenciaDeDosQueDejaElLadoMayorEn2048 OK
+ImageLoaderTest unJpegConOrientacion6SaleGiradoNoventaGrados OK
+CacheCaptureGatewayTest descartarBorraElArchivo OK
+CacheCaptureGatewayTest elDestinoEsUnUriDelFileProviderEnLaCache OK
+CacheCaptureGatewayTest crearUnDestinoBarreLosAnteriores OK
+CacheCaptureGatewayTest descartarUnUriAjenoNoHaceNada OK
+CacheCaptureGatewayTest hayAppDeCamaraSegunElPackageManager OK
+MlKitTextRecognitionGatewayTest unBitmapSinTextoDaCeroLineas OK
+MlKitTextRecognitionGatewayTest unaImagenGiradaPorExifSeReconoceIgual OK
+MlKitTextRecognitionGatewayTest unUriInexistenteDaCannotOpen OK
+MlKitTextRecognitionGatewayTest reconoceElTextoDibujadoEnUnBitmap OK
+OK (15 tests)

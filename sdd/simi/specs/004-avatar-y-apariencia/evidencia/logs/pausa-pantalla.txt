@@ -1,0 +1,8 @@
+(a) bloqueo de onPause 0 ms; «while trying to pause» 0; am_anr 0
+    deliver SetAvatar SignAvatarIK_Ch31 | onPause start | onPause end | avatarChanged SignAvatarIK_Ch31 | onStop
+(b) orden en logcat: ['edit 26759 us', 'deliver SetAvatar SignAvatarIK_Ch26', 'onPause start', 'onPause end', 'avatarChanged SignAvatarIK_Ch26', 'onStop', 'onResume']
+    filas «Cambiando…»: []; avatar_id guardado: True; textos con «Actual»: []
+    Rosa en pantalla: True
+Atrás del sistema vuelve a Ajustes: True; el botón de la barra: True
+Modo avión (1): motor listo True; Valeria guardada True; porcentajes en pantalla []
+modo avión restaurado: 0

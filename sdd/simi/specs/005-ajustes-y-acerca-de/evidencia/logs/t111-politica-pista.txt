@@ -1,0 +1,50 @@
+10-23 16:08:05.051  Se activó Talkback
+10-23 16:08:07.338  Se muestra un banner que indica que TalkBack está activado. Para desactivar TalkBack, presiona con 2 dedos la pantalla durante 5 segundos. Para quitar este banner, ve a la configuración de TalkBack.
+10-23 16:08:07.788  Política de privacidad. Encabezado
+10-23 16:08:10.208  Versión del 22 de octubre de 2026
+10-23 16:08:12.645  Quién hace Maki Simi. Encabezado
+10-23 16:08:15.001  Maki Simi es una app del equipo de Maki Simi que traduce español a Lengua de Señas Peruana con un avatar. Para escribirnos, usa contacto@example.com.
+10-23 16:08:17.384  La app no tiene cuentas ni registro: no te pide tu nombre, tu correo ni ningún otro dato para usarla.
+10-23 16:08:19.759  Las señas. Encabezado
+10-23 16:08:22.153  Las señas del avatar son aproximaciones pendientes de validar con hablantes de Lengua de Señas Peruana. No sustituyen a un intérprete.
+10-23 16:08:24.463  Lo que escribes, dictas o fotografías. Encabezado
+10-23 16:08:26.899  El texto que escribes, dictas o fotografías para traducirlo no sale del teléfono hacia Maki Simi y no se guarda en ningún servidor. Nunca va a las estadísticas de uso ni a los informes de fallos.
+10-23 16:08:29.279  La voz. Encabezado
+10-23 16:08:31.646  Cuando dictas, la voz la reconoce el servicio de voz del teléfono. Según cómo esté configurado, ese servicio (por ejemplo, el de Google) puede procesar el audio en sus servidores, con sus propias condiciones. Maki Simi solo recibe el texto reconocido.
+10-23 16:08:33.985  Las fotos. Encabezado
+10-23 16:08:37.000  Cuando fotografías un texto, se reconoce en el teléfono. La imagen no se envía ni se guarda.
+10-23 16:08:39.370  Estadísticas de uso (si las activas). Encabezado
+10-23 16:08:41.171  Maki Simi usa Google Analytics para Firebase para saber qué funciones se usan. Está apagado hasta que activas «Compartir estadísticas de uso» en la tarjeta «Privacidad» de Ajustes.
+10-23 16:08:43.528  Lo que envía la app: la apertura de la app (el entorno, el motor del avatar y el tema); cada traducción (cuántos caracteres, cuántas señas y si el texto se escribió, se dictó o se fotografió); las señas y las categorías que reproduces; las búsquedas (solo cuántos caracteres); los cambios de ajustes y el avatar en uso.
+10-23 16:08:45.881  Lo que añade el servicio por su cuenta: sus propios eventos de uso (la primera apertura, el inicio y la duración de cada sesión, las actualizaciones de la app y de Android y la desinstalación) y datos del teléfono y de la app (fabricante y modelo, versión de Android, idioma y versión de la app). Google deduce de la conexión una región aproximada para sus informes.
+10-23 16:08:48.325  Lo que no se registra: las pantallas que visitas, porque el registro automático de pantallas está apagado.
+10-23 16:08:50.669  Con qué se envía: con un identificador aleatorio de esta instalación. Nunca con el texto que traduces, tu nombre, tu correo, tu número de teléfono ni el identificador publicitario.
+10-23 16:08:53.047  Al desactivarlo, la app deja de enviar y borra del teléfono los datos pendientes y el identificador. Si lo vuelves a activar, se usa otro identificador.
+10-23 16:08:55.405  Lo ya enviado se conserva 2 meses y después se borra.
+10-23 16:08:57.810  Informes de fallos. Encabezado
+10-23 16:09:00.758  Maki Simi usa Firebase Crashlytics para enterarse de los cierres y los errores de la app y corregirlos. Los informes se envían siempre, también con las estadísticas de uso desactivadas, porque sirven para corregir errores.
+10-23 16:09:03.138  Qué lleva un informe: la traza del cierre o del error y el nombre de la parte de la app y de la operación que fallaron; el fabricante, el modelo y la versión de Android del teléfono y su estado en ese momento (memoria y espacio libres, orientación); la versión de la app, el entorno y el motor del avatar; y un identificador de la instalación propio de Crashlytics.
+10-23 16:09:04.958  Con las estadísticas de uso activadas, un informe lleva además, como contexto, los últimos eventos de uso del apartado «Estadísticas de uso».
+10-23 16:09:07.351  Los informes nunca llevan el texto que traduces. Se conservan 90 días.
+10-23 16:09:09.704  Configuración remota. Encabezado
+10-23 16:09:12.109  Al abrirse, la app descarga de Firebase Remote Config qué funciones están activas, sus límites y la versión mínima de la app. Para eso usa un identificador de instalación de Firebase, sin enviar datos de uso.
+10-23 16:09:14.452  Lo que se guarda en el teléfono. Encabezado
+10-23 16:09:16.853  La app guarda en el teléfono tus ajustes (el tema, el avatar y su apariencia, y si compartes las estadísticas de uso) y el catálogo de señas. Se borran del teléfono al desinstalar la app o al borrar sus datos.
+10-23 16:09:19.231  Si tienes activada la copia de seguridad de Android, los ajustes entran además en la copia de tu cuenta de Google y vuelven al restaurarla, también en otro teléfono, incluida tu elección sobre las estadísticas de uso. Esa copia la gestionas en los ajustes de copia de seguridad del teléfono.
+10-23 16:09:21.580  Permisos. Encabezado
+10-23 16:09:24.572  La app usa Internet y el estado de la red para descargar la configuración y enviar los informes, y puede mantener el teléfono activo un instante para terminar un envío. Usa el micrófono solo al dictar y la cámara solo al fotografiar un texto. Ninguno se pide al abrir la app.
+10-23 16:09:26.931  Lo que no hacemos. Encabezado
+10-23 16:09:28.753  Maki Simi no tiene anuncios ni compras, y no vende ni cede datos a nadie.
+10-23 16:09:31.104  Google, como proveedor de Firebase, trata estos datos por cuenta de Maki Simi en sus servidores, que pueden estar fuera del Perú.
+10-23 16:09:33.484  Tus datos. Encabezado
+10-23 16:09:35.861  Las estadísticas y los informes no llevan tu nombre ni nada que el equipo de Maki Simi pueda asociar contigo, así que el equipo no puede encontrar los tuyos para consultarlos ni borrarlos.
+10-23 16:09:38.232  Desactivar las estadísticas deja de enviarlas y cambia el identificador. Lo ya enviado se borra al cumplirse su plazo: 2 meses las estadísticas de uso y 90 días los informes de fallos.
+10-23 16:09:40.615  Para preguntas sobre esta política, escribe a contacto@example.com.
+10-23 16:09:43.032  Cambios en esta política. Encabezado
+10-23 16:09:45.368  La dirección publicada de esta política muestra la versión vigente y enlaza las anteriores publicadas, cada una con su fecha. Cada versión de la app trae la copia de su fecha, igual a la publicada con esa fecha.
+10-23 16:09:47.750  Edad. Encabezado
+10-23 16:09:50.132  Maki Simi no está dirigida a menores de 13 años.
+10-23 16:09:53.096  Ver la versión publicada. Botón
+10-23 16:09:55.242  Traductor. Pestaña. 1 de 3. En la lista. 3 elementos
+10-23 16:09:57.338  Catálogo. Pestaña. 2 de 3
+10-23 16:10:00.591  Presiona Alt + Enter para activar

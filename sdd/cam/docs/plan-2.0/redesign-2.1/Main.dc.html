@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Cámara, opción A: bandas y panel rápido</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#FF7A1A}a:hover{color:#FFFFFF}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; position: relative; overflow: hidden; background: #0F1214; font-family: Archivo, system-ui, sans-serif; color: #F2F4F5">
+
+  <div style="position: absolute; left: 16px; right: 16px; top: 48px; height: 44px; display: flex; align-items: center; justify-content: space-between; gap: 12px">
+    <button aria-label="Flash: apagado" style="width: 44px; height: 44px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.14); background: #1A1F23; color: #F2F4F5; display: flex; align-items: center; justify-content: center; padding: 0">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"></path><path d="M3 3l18 18"></path></svg>
+    </button>
+    <button aria-label="Ajustes rápidos: relación 4:3, cuadrícula de tercios activa" aria-expanded="false" style="height: 44px; padding: 0 12px 0 16px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.14); background: #1A1F23; color: #F2F4F5; display: flex; align-items: center; gap: 10px; font-family: Archivo, system-ui, sans-serif">
+      <span style="font-size: 14px; font-weight: 700">4:3</span>
+      <span aria-hidden="true" style="width: 1px; height: 16px; background: rgba(255,255,255,0.14)"></span>
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FF7A1A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M9 3v18M15 3v18M3 9h18M3 15h18"></path></svg>
+      <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9BA4AC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg>
+    </button>
+    <button aria-label="Ajustes" style="width: 44px; height: 44px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.14); background: #1A1F23; color: #F2F4F5; display: flex; align-items: center; justify-content: center; padding: 0">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path></svg>
+    </button>
+  </div>
+
+  <button aria-label="Perfil Predeterminado, nota Obra Puente Norte. Toca para cambiar" style="position: absolute; left: 16px; top: 98px; height: 18px; padding: 0; border: 0; background: transparent; color: #9BA4AC; display: flex; align-items: center; gap: 6px; font-family: Archivo, system-ui, sans-serif; font-size: 12px; font-weight: 600">
+    <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"></path><path d="M3 13l9 5 9-5"></path></svg>
+    <span>Predeterminado</span>
+    <span aria-hidden="true">·</span>
+    <span style="color: #F2F4F5">Obra Puente Norte</span>
+  </button>
+
+  <div style="position: absolute; left: 0; top: 120px; width: 390px; height: 520px; overflow: hidden; background: #2A3138">
+    <svg aria-hidden="true" viewBox="0 0 390 520" width="390" height="520" style="display: block">
+      <rect width="390" height="520" fill="#B5C7D5"></rect>
+      <circle cx="300" cy="84" r="26" fill="#E9EEF2"></circle>
+      <path d="M0 300 L70 232 L130 282 L200 204 L260 262 L320 218 L390 276 L390 520 L0 520 Z" fill="#6F8090"></path>
+      <path d="M0 342 L80 302 L160 332 L240 292 L320 336 L390 312 L390 520 L0 520 Z" fill="#7F8F79"></path>
+      <path d="M0 402 L390 382 L390 520 L0 520 Z" fill="#9C8666"></path>
+      <path d="M150 520 L200 402 L216 402 L262 520 Z" fill="#C7B59C"></path>
+    </svg>
+    <svg aria-hidden="true" viewBox="0 0 390 520" width="390" height="520" style="position: absolute; left: 0; top: 0"><path d="M130 0v520M260 0v520M0 173h390M0 347h390" stroke="rgba(255,255,255,0.35)" stroke-width="1"></path></svg>
+    <div style="position: absolute; left: 12px; bottom: 12px; padding: 8px 10px; border-radius: 8px; background: rgba(20,24,28,0.78); color: #F2F4F5; display: flex; flex-direction: column; gap: 2px">
+      <span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; font-weight: 600">25/10/2026 07:28</span>
+      <span style="font-size: 11px; font-weight: 500">Vía Sin Nombre, 10550, Perú</span>
+      <span style="font-size: 11px; font-weight: 600">Obra Puente Norte</span>
+    </div>
+  </div>
+
+  <div style="position: absolute; left: 0; right: 0; top: 640px; height: 204px">
+    <div role="group" aria-label="Zoom" style="position: absolute; left: 0; right: 0; top: 18px; display: flex; justify-content: center; gap: 8px">
+      <button aria-pressed="false" style="height: 30px; padding: 0 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.14); background: #1A1F23; color: #F2F4F5; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; font-weight: 500">0.6x</button>
+      <button aria-pressed="true" style="height: 30px; padding: 0 12px; border-radius: 999px; border: 1px solid #FF7A1A; background: #FF7A1A; color: #1A0E00; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; font-weight: 600">1.0x</button>
+      <button aria-pressed="false" style="height: 30px; padding: 0 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.14); background: #1A1F23; color: #F2F4F5; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; font-weight: 500">2x</button>
+      <button aria-pressed="false" style="height: 30px; padding: 0 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.14); background: #1A1F23; color: #F2F4F5; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; font-weight: 500">5x</button>
+    </div>
+    <svg aria-hidden="true" viewBox="0 0 300 24" width="300" height="24" style="position: absolute; left: 45px; top: 64px">
+      <path d="M0 6v12M10 9v6M20 9v6M30 9v6M40 9v6M50 6v12M60 9v6M70 9v6M80 9v6M90 9v6M100 6v12M110 9v6M120 9v6M130 9v6M140 9v6M150 6v12M160 9v6M170 9v6M180 9v6M190 9v6M200 6v12M210 9v6M220 9v6M230 9v6M240 9v6M250 6v12M260 9v6M270 9v6M280 9v6M290 9v6M300 6v12" stroke="rgba(255,255,255,0.5)" stroke-width="1.5"></path>
+      <rect x="74" y="2" width="3" height="20" rx="1.5" fill="#FF7A1A"></rect>
+    </svg>
+    <div style="position: absolute; left: 28px; right: 28px; top: 100px; height: 84px; display: flex; align-items: center; justify-content: space-between">
+      <button aria-label="Galería, última foto" style="width: 48px; height: 48px; border-radius: 12px; border: 2px solid #FFFFFF; padding: 0; background: #6F8090; overflow: hidden; display: flex">
+        <svg aria-hidden="true" viewBox="0 0 44 44" width="44" height="44"><rect width="44" height="44" fill="#B5C7D5"></rect><path d="M0 26 L10 18 L18 24 L28 14 L36 22 L44 18 L44 44 L0 44 Z" fill="#6F8090"></path><path d="M0 34 L44 32 L44 44 L0 44 Z" fill="#9C8666"></path></svg>
+      </button>
+      <button aria-label="Capturar" style="width: 84px; height: 84px; border-radius: 999px; border: 3px solid #FF7A1A; background: transparent; display: flex; align-items: center; justify-content: center; padding: 0">
+        <span aria-hidden="true" style="width: 68px; height: 68px; border-radius: 999px; background: #FFFFFF; display: block"></span>
+      </button>
+      <button aria-label="Cambiar cámara" style="width: 48px; height: 48px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.14); background: #1A1F23; color: #F2F4F5; display: flex; align-items: center; justify-content: center; padding: 0">
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15.5-6.3L21 8"></path><path d="M21 3v5h-5"></path><path d="M21 12a9 9 0 0 1-15.5 6.3L3 16"></path><path d="M3 21v-5h5"></path></svg>
+      </button>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

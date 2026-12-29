@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Galería</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#E8640F}a:hover{color:#15181B}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; position: relative; overflow: hidden; background: #F5F6F7; font-family: Archivo, system-ui, sans-serif; color: #15181B">
+
+  <div style="position: absolute; left: 16px; right: 16px; top: 52px; height: 44px; display: flex; align-items: center; gap: 12px">
+    <a href="Main.dc.html" aria-label="Volver a la cámara" style="width: 44px; height: 44px; border-radius: 999px; border: 1px solid #D5DAE0; background: #FFFFFF; color: #15181B; display: flex; align-items: center; justify-content: center; text-decoration: none; flex: none">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg>
+    </a>
+    <h1 style="margin: 0; flex: 1; font-size: 28px; font-weight: 800; letter-spacing: -0.5px">Galería</h1>
+    <button aria-label="Estampar una foto existente" style="width: 44px; height: 44px; border-radius: 999px; border: 1px solid #D5DAE0; background: #FFFFFF; color: #15181B; display: flex; align-items: center; justify-content: center; padding: 0; flex: none">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="13" height="15" rx="2"></rect><path d="M19 3v6M16 6h6"></path><circle cx="7.5" cy="10" r="1.5"></circle><path d="M16 15l-4-4-7 7"></path></svg>
+    </button>
+    <button aria-label="Seleccionar fotos" style="width: 44px; height: 44px; border-radius: 999px; border: 1px solid #D5DAE0; background: #FFFFFF; color: #15181B; display: flex; align-items: center; justify-content: center; padding: 0; flex: none">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"></rect><path d="M8 12l3 3 5-6"></path></svg>
+    </button>
+  </div>
+
+  <div style="position: absolute; left: 16px; right: 16px; top: 112px; display: flex; align-items: baseline; gap: 8px">
+    <h2 style="margin: 0; font-size: 15px; font-weight: 700">Hoy</h2>
+    <span style="font-size: 12px; font-weight: 600; color: #5B6670">4 fotos</span>
+  </div>
+  <div style="position: absolute; left: 16px; top: 136px; width: 358px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px">
+    <button aria-label="Foto IMG_20261025_072927" style="position: relative; height: 116px; border-radius: 8px; border: 0; padding: 0; background: #B5C7D5; overflow: hidden; display: block">
+      <svg aria-hidden="true" viewBox="0 0 116 116" width="116" height="116" style="display: block"><rect width="116" height="116" fill="#B5C7D5"></rect><path d="M0 70 L24 48 L44 62 L68 40 L90 58 L116 46 L116 116 L0 116 Z" fill="#6F8090"></path><path d="M0 92 L116 86 L116 116 L0 116 Z" fill="#9C8666"></path></svg>
+      <span aria-hidden="true" style="position: absolute; left: 6px; bottom: 6px; width: 34px; height: 10px; border-radius: 2px; background: rgba(20,24,28,0.78)"></span>
+    </button>
+    <button aria-label="Foto IMG_20261025_072917" style="position: relative; height: 116px; border-radius: 8px; border: 0; padding: 0; background: #C4CFD8; overflow: hidden; display: block">
+      <svg aria-hidden="true" viewBox="0 0 116 116" width="116" height="116" style="display: block"><rect width="116" height="116" fill="#C4CFD8"></rect><path d="M0 60 L30 36 L56 56 L80 30 L116 54 L116 116 L0 116 Z" fill="#7F8F79"></path><path d="M0 96 L116 90 L116 116 L0 116 Z" fill="#8E9A7A"></path></svg>
+      <span aria-hidden="true" style="position: absolute; left: 6px; bottom: 6px; width: 34px; height: 10px; border-radius: 2px; background: rgba(20,24,28,0.78)"></span>
+    </button>
+    <button aria-label="Foto IMG_20261025_072907" style="position: relative; height: 116px; border-radius: 8px; border: 0; padding: 0; background: #AEBFCF; overflow: hidden; display: block">
+      <svg aria-hidden="true" viewBox="0 0 116 116" width="116" height="116" style="display: block"><rect width="116" height="116" fill="#AEBFCF"></rect><path d="M0 78 L40 50 L70 66 L116 42 L116 116 L0 116 Z" fill="#6F8090"></path><path d="M0 100 L116 94 L116 116 L0 116 Z" fill="#A89474"></path></svg>
+      <span aria-hidden="true" style="position: absolute; left: 6px; bottom: 6px; width: 34px; height: 10px; border-radius: 2px; background: rgba(20,24,28,0.78)"></span>
+    </button>
+    <button aria-label="Foto IMG_20261025_072857" style="position: relative; height: 116px; border-radius: 8px; border: 0; padding: 0; background: #B5C7D5; overflow: hidden; display: block">
+      <svg aria-hidden="true" viewBox="0 0 116 116" width="116" height="116" style="display: block"><rect width="116" height="116" fill="#B5C7D5"></rect><circle cx="88" cy="26" r="9" fill="#E9EEF2"></circle><path d="M0 66 L22 50 L50 64 L74 44 L116 62 L116 116 L0 116 Z" fill="#7F8F79"></path><path d="M0 94 L116 90 L116 116 L0 116 Z" fill="#9C8666"></path></svg>
+      <span aria-hidden="true" style="position: absolute; left: 6px; bottom: 6px; width: 34px; height: 10px; border-radius: 2px; background: rgba(20,24,28,0.78)"></span>
+    </button>
+  </div>
+
+  <div style="position: absolute; left: 16px; right: 16px; top: 393px; display: flex; align-items: baseline; gap: 8px">
+    <h2 style="margin: 0; font-size: 15px; font-weight: 700">Ayer</h2>
+    <span style="font-size: 12px; font-weight: 600; color: #5B6670">6 fotos</span>
+  </div>
+  <div style="position: absolute; left: 16px; top: 417px; width: 358px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px">
+    <button aria-label="Foto IMG_20261024_181205" style="position: relative; height: 116px; border-radius: 8px; border: 0; padding: 0; background: #C4CFD8; overflow: hidden; display: block">
+      <svg aria-hidden="true" viewBox="0 0 116 116" width="116" height="116" style="display: block"><rect width="116" height="116" fill="#C4CFD8"></rect><path d="M0 74 L36 44 L62 60 L116 38 L116 116 L0 116 Z" fill="#6F8090"></path><path d="M0 98 L116 92 L116 116 L0 116 Z" fill="#8E9A7A"></path></svg>
+      <span aria-hidden="true" style="position: absolute; left: 6px; bottom: 6px; width: 34px; height: 10px; border-radius: 2px; background: rgba(20,24,28,0.78)"></span>
+    </button>
+    <button aria-label="Foto IMG_20261024_175940" style="position: relative; height: 116px; border-radius: 8px; border: 0; padding: 0; background: #AEBFCF; overflow: hidden; display: block">
+      <svg aria-hidden="true" viewBox="0 0 116 116" width="116" height="116" style="display: block"><rect width="116" height="116" fill="#AEBFCF"></rect><path d="M0 58 L28 40 L54 52 L86 32 L116 50 L116 116 L0 116 Z" fill="#7F8F79"></path><path d="M0 90 L116 96 L116 116 L0 116 Z" fill="#A89474"></path></svg>
+      <span aria-hidden="true" style="position: absolute; left: 6px; bottom: 6px; width: 34px; height: 10px; border-radius: 2px; background: rgba(20,24,28,0.78)"></span>
+    </button>
+    <button aria-label="Foto IMG_20261024_175912" style="position: relative; height: 116px; border-radius: 8px; border: 0; padding: 0; background: #B5C7D5; overflow: hidden; display: block">
+      <svg aria-hidden="true" viewBox="0 0 116 116" width="116" height="116" style="display: block"><rect width="116" height="116" fill="#B5C7D5"></rect><path d="M0 80 L20 56 L48 70 L70 48 L96 66 L116 54 L116 116 L0 116 Z" fill="#6F8090"></path><path d="M0 102 L116 96 L116 116 L0 116 Z" fill="#9C8666"></path></svg>
+      <span aria-hidden="true" style="position: absolute; left: 6px; bottom: 6px; width: 34px; height: 10px; border-radius: 2px; background: rgba(20,24,28,0.78)"></span>
+    </button>
+    <button aria-label="Foto IMG_20261024_163301" style="position: relative; height: 116px; border-radius: 8px; border: 0; padding: 0; background: #B5C7D5; overflow: hidden; display: block">
+      <svg aria-hidden="true" viewBox="0 0 116 116" width="116" height="116" style="display: block"><rect width="116" height="116" fill="#B5C7D5"></rect><circle cx="30" cy="28" r="9" fill="#E9EEF2"></circle><path d="M0 64 L34 48 L60 62 L92 42 L116 58 L116 116 L0 116 Z" fill="#7F8F79"></path><path d="M0 96 L116 90 L116 116 L0 116 Z" fill="#9C8666"></path></svg>
+      <span aria-hidden="true" style="position: absolute; left: 6px; bottom: 6px; width: 34px; height: 10px; border-radius: 2px; background: rgba(20,24,28,0.78)"></span>
+    </button>
+    <button aria-label="Foto IMG_20261024_163240" style="position: relative; height: 116px; border-radius: 8px; border: 0; padding: 0; background: #C4CFD8; overflow: hidden; display: block">
+      <svg aria-hidden="true" viewBox="0 0 116 116" width="116" height="116" style="display: block"><rect width="116" height="116" fill="#C4CFD8"></rect><path d="M0 72 L40 46 L72 64 L116 40 L116 116 L0 116 Z" fill="#6F8090"></path><path d="M0 100 L116 94 L116 116 L0 116 Z" fill="#8E9A7A"></path></svg>
+      <span aria-hidden="true" style="position: absolute; left: 6px; bottom: 6px; width: 34px; height: 10px; border-radius: 2px; background: rgba(20,24,28,0.78)"></span>
+    </button>
+    <button aria-label="Foto IMG_20261024_120508" style="position: relative; height: 116px; border-radius: 8px; border: 0; padding: 0; background: #AEBFCF; overflow: hidden; display: block">
+      <svg aria-hidden="true" viewBox="0 0 116 116" width="116" height="116" style="display: block"><rect width="116" height="116" fill="#AEBFCF"></rect><path d="M0 62 L26 42 L50 58 L80 34 L116 56 L116 116 L0 116 Z" fill="#7F8F79"></path><path d="M0 92 L116 98 L116 116 L0 116 Z" fill="#A89474"></path></svg>
+      <span aria-hidden="true" style="position: absolute; left: 6px; bottom: 6px; width: 34px; height: 10px; border-radius: 2px; background: rgba(20,24,28,0.78)"></span>
+    </button>
+  </div>
+
+  <div style="position: absolute; left: 16px; right: 16px; top: 674px; display: flex; align-items: baseline; gap: 8px">
+    <h2 style="margin: 0; font-size: 15px; font-weight: 700">23 de octubre</h2>
+    <span style="font-size: 12px; font-weight: 600; color: #5B6670">3 fotos</span>
+  </div>
+  <div style="position: absolute; left: 16px; top: 698px; width: 358px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px">
+    <button aria-label="Foto IMG_20261023_173810" style="position: relative; height: 116px; border-radius: 8px; border: 0; padding: 0; background: #B5C7D5; overflow: hidden; display: block">
+      <svg aria-hidden="true" viewBox="0 0 116 116" width="116" height="116" style="display: block"><rect width="116" height="116" fill="#B5C7D5"></rect><path d="M0 70 L30 50 L58 66 L84 44 L116 60 L116 116 L0 116 Z" fill="#6F8090"></path><path d="M0 96 L116 92 L116 116 L0 116 Z" fill="#9C8666"></path></svg>
+      <span aria-hidden="true" style="position: absolute; left: 6px; bottom: 6px; width: 34px; height: 10px; border-radius: 2px; background: rgba(20,24,28,0.78)"></span>
+    </button>
+    <button aria-label="Foto IMG_20261023_172104" style="position: relative; height: 116px; border-radius: 8px; border: 0; padding: 0; background: #C4CFD8; overflow: hidden; display: block">
+      <svg aria-hidden="true" viewBox="0 0 116 116" width="116" height="116" style="display: block"><rect width="116" height="116" fill="#C4CFD8"></rect><path d="M0 56 L36 38 L60 54 L90 30 L116 48 L116 116 L0 116 Z" fill="#7F8F79"></path><path d="M0 98 L116 92 L116 116 L0 116 Z" fill="#8E9A7A"></path></svg>
+      <span aria-hidden="true" style="position: absolute; left: 6px; bottom: 6px; width: 34px; height: 10px; border-radius: 2px; background: rgba(20,24,28,0.78)"></span>
+    </button>
+    <button aria-label="Foto IMG_20261023_074912" style="position: relative; height: 116px; border-radius: 8px; border: 0; padding: 0; background: #AEBFCF; overflow: hidden; display: block">
+      <svg aria-hidden="true" viewBox="0 0 116 116" width="116" height="116" style="display: block"><rect width="116" height="116" fill="#AEBFCF"></rect><circle cx="84" cy="30" r="9" fill="#E9EEF2"></circle><path d="M0 76 L44 48 L74 68 L116 46 L116 116 L0 116 Z" fill="#6F8090"></path><path d="M0 100 L116 96 L116 116 L0 116 Z" fill="#A89474"></path></svg>
+      <span aria-hidden="true" style="position: absolute; left: 6px; bottom: 6px; width: 34px; height: 10px; border-radius: 2px; background: rgba(20,24,28,0.78)"></span>
+    </button>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

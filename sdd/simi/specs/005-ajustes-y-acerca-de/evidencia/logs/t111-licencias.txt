@@ -1,0 +1,41 @@
+10-23 16:01:20.919  Se activó Talkback
+10-23 16:01:23.357  Licencias. Encabezado
+10-23 16:01:25.768  Maki Simi usa estos componentes de terceros.
+10-23 16:01:28.161  AndroidX y Jetpack Compose. Google LLC y The Android Open Source Project · Apache 2.0. Botón
+10-23 16:01:30.547  Kotlin. JetBrains s.r.o. · Apache 2.0. Botón
+10-23 16:01:32.901  kotlinx.coroutines. JetBrains s.r.o. · Apache 2.0. Botón
+10-23 16:01:35.310  kotlinx.serialization. JetBrains s.r.o. · Apache 2.0. Botón
+10-23 16:01:37.693  kotlinx.collections.immutable. JetBrains s.r.o. · Apache 2.0. Botón
+10-23 16:01:40.063  Koin. Kotzilla y los autores de Koin · Apache 2.0. Botón
+10-23 16:01:42.451  Nunito. The Nunito Project Authors · SIL Open Font License 1.1. Botón
+10-23 16:01:44.778  Firebase y Google Play services. Google LLC · Apache 2.0 y licencia del SDK de Android. Botón
+10-23 16:01:47.181  Anotaciones de Java (JSR 305, Error Prone, J2ObjC y JSpecify). Google LLC, FindBugs y los autores de JSpecify · Apache 2.0. Botón
+10-23 16:01:49.607  Checker Framework qualifiers. The Checker Framework developers · MIT License. Botón
+10-23 16:01:51.959  Guava. Google LLC · Apache 2.0. Botón
+10-23 16:01:54.312  javax.inject. The JSR-330 Expert Group · Apache 2.0. Botón
+10-23 16:01:57.265  Okio. Square, Inc. · Apache 2.0. Botón
+10-23 16:01:59.469  Protocol Buffers. Google LLC · BSD-3-Clause. Botón
+10-23 16:02:01.439  Stately. Touchlab · Apache 2.0. Botón
+10-23 16:02:03.799  Unity. Unity Technologies · Condiciones de Unity
+10-23 16:02:06.190  Personajes de Mixamo. Adobe · Condiciones de Adobe Mixamo
+10-23 16:02:08.575  Traductor. Pestaña. 1 de 3. En la lista. 3 elementos
+10-23 16:02:10.994  Catálogo. Pestaña. 2 de 3
+10-23 16:02:13.370  seleccionado. Ajustes. Pestaña. 3 de 3
+10-23 16:02:15.798  Compilación dev con motor real, versión 1.0.0 (1). dev · real · 1.0.0 (1). Fuera de la lista. Ventana Ventana emergente
+10-23 16:02:20.541  Botón. Ventana Maki Simi Dev
+10-23 16:02:22.856  kotlinx.collections.immutable. JetBrains s.r.o. · Apache 2.0. Botón
+10-23 16:02:25.247  Koin. Kotzilla y los autores de Koin · Apache 2.0. Botón
+10-23 16:02:27.591  Nunito. The Nunito Project Authors · SIL Open Font License 1.1. Botón
+10-23 16:02:29.946  Firebase y Google Play services. Google LLC · Apache 2.0 y licencia del SDK de Android. Botón
+10-23 16:02:32.285  Anotaciones de Java (JSR 305, Error Prone, J2ObjC y JSpecify). Google LLC, FindBugs y los autores de JSpecify · Apache 2.0. Botón
+10-23 16:02:34.823  Checker Framework qualifiers. The Checker Framework developers · MIT License. Botón
+10-23 16:02:37.129  Guava. Google LLC · Apache 2.0. Botón
+10-23 16:02:39.498  javax.inject. The JSR-330 Expert Group · Apache 2.0. Botón
+10-23 16:02:41.851  Okio. Square, Inc. · Apache 2.0. Botón
+10-23 16:02:44.302  Protocol Buffers. Google LLC · BSD-3-Clause. Botón
+10-23 16:02:46.635  Stately. Touchlab · Apache 2.0. Botón
+10-23 16:02:49.065  Unity. Unity Technologies · Condiciones de Unity
+10-23 16:02:51.493  Personajes de Mixamo. Adobe · Condiciones de Adobe Mixamo
+10-23 16:02:53.751  Traductor. Pestaña. 1 de 3. En la lista. 3 elementos
+10-23 16:02:56.191  Catálogo. Pestaña. 2 de 3
+10-23 16:02:59.422  Presiona Alt + Enter para activar

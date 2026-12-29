@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="1" failures="0" errors="0" skipped="0" time="0.000" timestamp="2026-10-23T20:44:02" hostname="localhost">
+  <testsuite name="com.makisimi.app.SettingsTest" tests="1" failures="0" errors="0" skipped="0" time="4.101" timestamp="2026-10-23T20:44:02" hostname="localhost">
+    <properties>
+      <property name="device" value="ZT322JPN6C" />
+    </properties>
+    <testcase name="desactivarYReactivarLaAnaliticaCambiaElIdentificadorDeLaInstalacion" classname="com.makisimi.app.SettingsTest" time="4.101" />
+  </testsuite>
+</testsuites>

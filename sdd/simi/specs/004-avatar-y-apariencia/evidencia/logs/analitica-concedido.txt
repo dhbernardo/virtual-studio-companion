@@ -1,0 +1,87 @@
+Líneas de logcat: 5779
+Líneas de Analytics relevantes: 82
+Eventos registrados: 10
+Propiedades de usuario: 16
+
+10-23 10:19:49.789 17575 24420 V FA-SVC  : Setting user property: first_open_time(_fot), 1792771200000
+10-23 10:19:49.820 17575 24420 V FA-SVC  : Setting user property: first_open_after_install(_fi), 0
+10-23 10:19:49.822 17575 24420 V FA-SVC  : Logging event: origin=auto,name=first_open(_f),params=Bundle[{ga_conversion(_c)=1, _r=1, engagement_time_msec(_et)=1, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=7920322959104752961, deferred_analytics_collection(_dac)=1, _elt=1792768789821, previous_first_open_count(_pfo)=0, system_app(_sys)=0, update_with_analytics(_uwa)=1, system_app_update(_sysu)=0}]
+10-23 10:19:49.834 17575 24420 V FA-SVC  : Upload scheduled in approximately ms: 500
+10-23 10:19:50.005 17575 24420 V FA-SVC  : Setting user property: ga_session_number(_sno), 1
+10-23 10:19:50.036 17575 24420 V FA-SVC  : Setting user property: ga_session_id(_sid), 1792768789
+10-23 10:19:50.064 17575 24420 V FA-SVC  : Logging event: origin=auto,name=session_start(_s),params=Bundle[{ga_event_origin(_o)=auto, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=7920322959104752961, ga_session_id(_sid)=1792768789}]
+10-23 10:19:50.070 17575 24420 V FA-SVC  : Upload scheduled in approximately ms: 764
+10-23 10:19:50.088 17575 24420 V FA-SVC  : Logging event: origin=app,name=app_opened,params=Bundle[{engine=unity, environment=dev, ga_event_origin(_o)=app, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=7920322959104752961, theme=light}]
+10-23 10:19:50.091 17575 24420 V FA-SVC  : Upload scheduled in approximately ms: 743
+10-23 10:19:50.354 17575 24420 D FA-SVC  : Uploading events. Elapsed time since last upload attempt (ms): 504
+10-23 10:19:50.620 17575 24420 V FA-SVC  : Setting user property: non_personalized_ads(_npa), 0
+10-23 10:19:50.652 17575 24420 V FA-SVC  : Setting user property: non_personalized_ads(_npa), 0
+10-23 10:19:50.655 17575 24420 D FA-SVC  : Uploading events. Elapsed time since last upload attempt (ms): 780
+10-23 10:19:50.657 17575 24420 V FA-SVC  : Uploading data. app, uncompressed size, data: com.makisimi.app.dev, 1346, 
+10-23 10:19:50.657 17575 24420 V FA-SVC  : Uploading bundle with GmsCore network library. app: com.makisimi.app.dev
+10-23 10:19:50.767 17575 24420 V FA-SVC  : Upload scheduled in approximately ms: 3599999
+10-23 10:20:07.498 17575 24420 V FA-SVC  : Logging event: origin=app,name=setting_changed,params=Bundle[{setting_value=SignAvatarIK_Ch31, ga_event_origin(_o)=app, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=7920322959104752961, setting=avatar}]
+10-23 10:20:07.507 17575 24420 V FA-SVC  : Upload scheduled in approximately ms: 500
+10-23 10:20:07.511 17575 24420 V FA-SVC  : Setting user property: avatar_id, SignAvatarIK
+10-23 10:20:07.561 17575 24420 V FA-SVC  : Setting user property: avatar_id, SignAvatarIK_Ch31
+10-23 10:20:08.014 17575 24420 V FA-SVC  : Setting user property: non_personalized_ads(_npa), 0
+10-23 10:20:08.032 17575 24420 D FA-SVC  : Uploading events. Elapsed time since last upload attempt (ms): 505
+10-23 10:20:08.034 17575 24420 V FA-SVC  : Uploading data. app, uncompressed size, data: com.makisimi.app.dev, 637, 
+10-23 10:20:08.034 17575 24420 V FA-SVC  :       name: setting_changed
+10-23 10:20:08.034 17575 24420 V FA-SVC  : Uploading bundle with GmsCore network library. app: com.makisimi.app.dev
+10-23 10:20:08.184 17575 24420 V FA-SVC  : Upload scheduled in approximately ms: 3599998
+10-23 10:20:16.500 17575 24420 V FA-SVC  : Logging event: origin=app,name=setting_changed,params=Bundle[{setting_value=torso, ga_event_origin(_o)=app, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=7920322959104752961, setting=framing}]
+10-23 10:20:16.503 17575 24420 V FA-SVC  : Upload scheduled in approximately ms: 500
+10-23 10:20:17.010 17575 24420 V FA-SVC  : Setting user property: non_personalized_ads(_npa), 0
+10-23 10:20:17.022 17575 24420 D FA-SVC  : Uploading events. Elapsed time since last upload attempt (ms): 504
+10-23 10:20:17.025 17575 24420 V FA-SVC  : Uploading data. app, uncompressed size, data: com.makisimi.app.dev, 670, 
+10-23 10:20:17.025 17575 24420 V FA-SVC  :       name: avatar_id
+10-23 10:20:17.025 17575 24420 V FA-SVC  :       name: setting_changed
+10-23 10:20:17.025 17575 24420 V FA-SVC  : Uploading bundle with GmsCore network library. app: com.makisimi.app.dev
+10-23 10:20:17.110 17575 24420 V FA-SVC  : Upload scheduled in approximately ms: 3599999
+10-23 10:20:27.074 17575 24420 V FA-SVC  : Logging event: origin=app,name=setting_changed,params=Bundle[{setting_value=sand, ga_event_origin(_o)=app, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=7920322959104752961, setting=background}]
+10-23 10:20:27.077 17575 24420 V FA-SVC  : Upload scheduled in approximately ms: 500
+10-23 10:20:27.583 17575 24420 V FA-SVC  : Setting user property: non_personalized_ads(_npa), 0
+10-23 10:20:27.599 17575 24420 D FA-SVC  : Uploading events. Elapsed time since last upload attempt (ms): 504
+10-23 10:20:27.601 17575 24420 V FA-SVC  : Uploading data. app, uncompressed size, data: com.makisimi.app.dev, 672, 
+10-23 10:20:27.601 17575 24420 V FA-SVC  :       name: avatar_id
+10-23 10:20:27.601 17575 24420 V FA-SVC  :       name: setting_changed
+10-23 10:20:27.601 17575 24420 V FA-SVC  : Uploading bundle with GmsCore network library. app: com.makisimi.app.dev
+10-23 10:20:27.739 17575 24420 V FA-SVC  : Upload scheduled in approximately ms: 3599999
+10-23 10:20:33.941 17575 24420 V FA-SVC  : Logging event: origin=app,name=setting_changed,params=Bundle[{setting_value=off, ga_event_origin(_o)=app, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=7920322959104752961, setting=idle_motion}]
+10-23 10:20:33.944 17575 24420 V FA-SVC  : Upload scheduled in approximately ms: 500
+10-23 10:20:34.449 17575 24420 V FA-SVC  : Setting user property: non_personalized_ads(_npa), 0
+10-23 10:20:34.462 17575 24420 D FA-SVC  : Uploading events. Elapsed time since last upload attempt (ms): 504
+10-23 10:20:34.464 17575 24420 V FA-SVC  : Uploading data. app, uncompressed size, data: com.makisimi.app.dev, 672, 
+10-23 10:20:34.464 17575 24420 V FA-SVC  :       name: avatar_id
+10-23 10:20:34.464 17575 24420 V FA-SVC  :       name: setting_changed
+10-23 10:20:34.464 17575 24420 V FA-SVC  : Uploading bundle with GmsCore network library. app: com.makisimi.app.dev
+10-23 10:20:34.609 17575 24420 V FA-SVC  : Upload scheduled in approximately ms: 3599997
+10-23 10:20:42.733 17575 24420 V FA-SVC  : Logging event: origin=app,name=setting_changed,params=Bundle[{setting_value=120, ga_event_origin(_o)=app, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=7920322959104752961, setting=brightness}]
+10-23 10:20:42.745 17575 24420 V FA-SVC  : Upload scheduled in approximately ms: 500
+10-23 10:20:43.252 17575 24420 V FA-SVC  : Setting user property: non_personalized_ads(_npa), 0
+10-23 10:20:43.263 17575 24420 D FA-SVC  : Uploading events. Elapsed time since last upload attempt (ms): 504
+10-23 10:20:43.266 17575 24420 V FA-SVC  : Uploading data. app, uncompressed size, data: com.makisimi.app.dev, 671, 
+10-23 10:20:43.266 17575 24420 V FA-SVC  :       name: avatar_id
+10-23 10:20:43.266 17575 24420 V FA-SVC  :       name: setting_changed
+10-23 10:20:43.266 17575 24420 V FA-SVC  : Uploading bundle with GmsCore network library. app: com.makisimi.app.dev
+10-23 10:20:43.409 17575 24420 V FA-SVC  : Upload scheduled in approximately ms: 3599998
+10-23 10:20:49.476 17575 24420 V FA-SVC  : Logging event: origin=app,name=setting_changed,params=Bundle[{setting_value=saver, ga_event_origin(_o)=app, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=7920322959104752961, setting=performance}]
+10-23 10:20:49.478 17575 24420 V FA-SVC  : Upload scheduled in approximately ms: 500
+10-23 10:20:49.987 17575 24420 V FA-SVC  : Setting user property: non_personalized_ads(_npa), 0
+10-23 10:20:50.000 17575 24420 D FA-SVC  : Uploading events. Elapsed time since last upload attempt (ms): 504
+10-23 10:20:50.002 17575 24420 V FA-SVC  : Uploading data. app, uncompressed size, data: com.makisimi.app.dev, 674, 
+10-23 10:20:50.002 17575 24420 V FA-SVC  :       name: avatar_id
+10-23 10:20:50.002 17575 24420 V FA-SVC  :       name: setting_changed
+10-23 10:20:50.002 17575 24420 V FA-SVC  : Uploading bundle with GmsCore network library. app: com.makisimi.app.dev
+10-23 10:20:50.169 17575 24420 V FA-SVC  : Upload scheduled in approximately ms: 3599998
+10-23 10:21:03.373 17575 24420 V FA-SVC  : Logging event: origin=app,name=appearance_reset,params=Bundle[{ga_event_origin(_o)=app, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=7920322959104752961}]
+10-23 10:21:03.389 17575 24420 V FA-SVC  : Upload scheduled in approximately ms: 500
+10-23 10:21:03.617 17575 24420 V FA-SVC  : Setting user property: avatar_id, SignAvatarIK
+10-23 10:21:03.895 17575 24420 V FA-SVC  : Setting user property: non_personalized_ads(_npa), 0
+10-23 10:21:03.909 17575 24420 D FA-SVC  : Uploading events. Elapsed time since last upload attempt (ms): 504
+10-23 10:21:03.911 17575 24420 V FA-SVC  : Uploading data. app, uncompressed size, data: com.makisimi.app.dev, 621, 
+10-23 10:21:03.911 17575 24420 V FA-SVC  :       name: avatar_id
+10-23 10:21:03.911 17575 24420 V FA-SVC  :       name: appearance_reset
+10-23 10:21:03.911 17575 24420 V FA-SVC  : Uploading bundle with GmsCore network library. app: com.makisimi.app.dev
+10-23 10:21:04.092 17575 24420 V FA-SVC  : Upload scheduled in approximately ms: 3599999

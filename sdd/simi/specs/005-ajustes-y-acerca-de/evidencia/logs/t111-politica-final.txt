@@ -1,0 +1,16 @@
+10-23 16:12:39.027   Maki Simi no tiene anuncios ni compras, y no vende ni cede datos a nadie.
+10-23 16:12:43.709   Google, como proveedor de Firebase, trata estos datos por cuenta de Maki Simi en sus servidores, que pueden estar fuera 
+10-23 16:12:48.361   Tus datos. Encabezado
+10-23 16:12:53.023   Las estadísticas y los informes no llevan tu nombre ni nada que el equipo de Maki Simi pueda asociar contigo, así que el
+10-23 16:12:57.705   Desactivar las estadísticas deja de enviarlas y cambia el identificador. Lo ya enviado se borra al cumplirse su plazo: 2
+10-23 16:13:02.398   Para preguntas sobre esta política, escribe a contacto@example.com.
+10-23 16:13:07.074   Cambios en esta política. Encabezado
+10-23 16:13:11.755   La dirección publicada de esta política muestra la versión vigente y enlaza las anteriores publicadas, cada una con su f
+10-23 16:13:16.442   Edad. Encabezado
+10-23 16:13:21.151   Maki Simi no está dirigida a menores de 13 años.
+10-23 16:13:25.785   Ver la versión publicada. Botón
+10-23 16:13:28.645   Presiona Alt + Enter para abrir el navegador
+10-23 16:13:30.497   Traductor. Pestaña. 1 de 3. En la lista. 3 elementos
+10-23 16:13:35.154   Catálogo. Pestaña. 2 de 3
+10-23 16:13:38.368   Presiona Alt + Enter para activar
+accesibilidad después: null 0

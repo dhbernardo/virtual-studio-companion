@@ -1,0 +1,48 @@
+giro automático al empezar: 0
+
+=== t112: «Enviar sugerencia o reportar un problema» (dos toques)
+START hacia otra app: 1
+  10-23 15:31:59.145 I/ActivityTaskManager( 1889): START u0 {act=android.intent.action.SENDTO dat=mailto:xxxxxxxx@xxxxxxx.xxxxxxxxxxxxxxxxxxxxxxx.x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx cmp=com.google.android.gm/.ComposeActivityGmailExternal (has extras)} with LAUNCH_MULTIPLE from uid 11318 (startActivityAsUser) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+actividades «ComposeActivityGmail» en la pila: 1
+foco: mCurrentFocus=Window{764ec58 u0 com.google.android.gm/com.google.android.gm.ComposeActivityGmailExternal}
+  peoplekit_chip: «contacto@example.com»
+  subject: «Maki Simi 1.0.0 (1) · motorola moto g84 5G · dev · unity»
+  wc_body_layout: «»
+  composearea_tap_trap_bottom: «»
+de vuelta en Maki Simi: True
+
+=== t137: «Valorar» (dos toques)
+START hacia otra app: 1
+  10-23 15:32:21.677 I/ActivityTaskManager( 1889): START u0 {act=android.intent.action.VIEW dat=market://details/... cmp=com.android.vending/com.google.android.finsky.activities.MarketDeepLinkHandlerActivity} with LAUNCH_MULTIPLE from uid 11318 (startActivityAsUser) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+actividades «com.android.vending» en la pila: 1
+foco: mCurrentFocus=Window{2031abf u0 com.android.vending/com.google.android.finsky.activities.MainActivityPrivate}
+de vuelta en Maki Simi: True
+
+=== t138: «Compartir» (dos toques)
+START hacia otra app: 1
+  10-23 15:32:39.107 I/ActivityTaskManager( 1889): START u0 {act=android.intent.action.CHOOSER cmp=com.android.intentresolver/.ChooserActivityLauncher (has extras)} with LAUNCH_MULTIPLE from uid 11318 (startActivityAsUser) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+actividades «ChooserActivity» en la pila: 1
+foco: mCurrentFocus=Window{8dd200 u0 com.android.intentresolver/com.android.intentresolver.ChooserActivityLauncher}
+  en Gmail subject: «Asunto»
+  en Gmail editor: «Maki Simi: traduce a Lengua de Señas Peruana con un avatar
+https://play.google.com/store/apps/details?id=com.makisimi.app »
+de vuelta en Maki Simi: True
+
+=== t139: «Ver la versión publicada» (dos toques)
+START hacia otra app: 1
+  10-23 15:33:28.453 I/ActivityTaskManager( 1889): START u0 {act=android.intent.action.VIEW dat=https://example.com/... cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher} with LAUNCH_MULTIPLE from uid 11318 (startActivityAsUser) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+actividades «com.android.chrome» en la pila: 1
+foco: mCurrentFocus=Window{9fb19c3 u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+  barra de direcciones de Chrome: «example.com/maki-simi/privacidad»
+de vuelta en Maki Simi: True
+
+=== t112: redactar, Inicio, icono
+redactando, foco: mCurrentFocus=Window{e761a9c u0 com.google.android.gm/com.google.android.gm.ComposeActivityGmailExternal}
+tras el icono, foco: mCurrentFocus=Window{652642 u0 com.makisimi.app.dev/com.makisimi.app.MainActivity}
+redacciones de Gmail en la pila: 1
+  * Task{f2c7935 #14362 type=standard A=11318:com.makisimi.app.dev U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
+  * Task{1f0de27 #14366 type=standard A=10229:com.google.android.gm.compose U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+  Intent { act=android.intent.action.SENDTO dat=mailto:contacto@example.com?subject=Maki%20Simi%201.0.0%20(1)%20%C2%B7%20motorola%20moto%20g84%205G%20%C2%B7%20dev%20%C2%B7%20unity flg=0x10080000 cmp=com.google.android.gm/.ComposeActivityGmailExternal (has extras) }
+giro automático tras Recientes: 0
+giro automático al terminar: 0
+redacciones de Gmail tras descartar: 0

@@ -1,0 +1,17 @@
+10-23 16:06:49.118  Acerca de. Encabezado
+10-23 16:06:54.291  Maki Simi 1.0.0 (1)
+10-23 16:06:59.455  Catálogo de señas dbc15dc9
+10-23 16:07:04.631  Las señas son aproximaciones pendientes de validar con hablantes de LSP
+10-23 16:07:09.837  Contacto y legal. Encabezado
+10-23 16:07:15.040  Política de privacidad. Botón
+10-23 16:07:17.853  Presiona Alt + Enter para activar
+10-23 16:07:20.194  Enviar sugerencia o reportar un problema. Botón
+10-23 16:07:23.990  Presiona Alt + Enter para abrir el correo
+10-23 16:07:25.364  Valorar. Botón
+10-23 16:07:27.366  Presiona Alt + Enter para abrir la tienda
+10-23 16:07:30.568  Compartir. Botón
+10-23 16:07:32.620  Presiona Alt + Enter para elegir con qué app compartir
+10-23 16:07:35.695  Licencias. Botón
+10-23 16:07:37.852  Presiona Alt + Enter para activar
+10-23 16:07:40.891  Créditos. Encabezado
+10-23 16:07:46.051  Avatar y señas: proyecto GestureTalk (Unity)

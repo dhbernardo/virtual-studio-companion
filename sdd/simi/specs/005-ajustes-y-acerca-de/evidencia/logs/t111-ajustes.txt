@@ -1,0 +1,15 @@
+10-23 15:59:18.214  Apariencia. Encabezado
+10-23 15:59:21.032  Tema
+10-23 15:59:23.814  Sin seleccionar. Claro. Botón de selección. 1 de 3. En la lista. 3 elementos
+10-23 15:59:26.606  Seleccionado. Oscuro. Botón de selección. 2 de 3
+10-23 15:59:29.393  Sin seleccionar. Sistema. Botón de selección. 3 de 3
+10-23 15:59:32.149  Avatar. Apariencia, brillo y batería. Botón. Fuera de la lista
+10-23 15:59:34.872  Privacidad. Encabezado
+10-23 15:59:37.711  Desactivado. Compartir estadísticas de uso. Nunca el texto que traduces. Cambiar
+10-23 15:59:40.452  Si lo activas, Maki Simi envía a Google Analytics qué funciones usas (traducciones, señas reproducidas, búsquedas y ajustes) con un identificador aleatorio de esta instalación, que se borra del teléfono al desactivarlo. Google añade el modelo del teléfono, la versión de Android, el idioma y una región aproximada. Nunca envía lo que escribes, dictas o fotografías. Los informes de fallos se envían aunque lo desactives y tampoco incluyen tu texto.
+10-23 15:59:43.249  Política de privacidad. Botón
+10-23 15:59:46.598  Acerca de. Maki Simi 1.0.0 (1). Catálogo dbc15dc9 · señas pendientes de validar con hablantes de LSP. Botón
+10-23 15:59:49.890  Traductor. Pestaña. 1 de 3. En la lista. 3 elementos
+10-23 15:59:51.453  Catálogo. Pestaña. 2 de 3
+10-23 15:59:54.352  seleccionado. Ajustes. Pestaña. 3 de 3
+10-23 15:59:57.152  Compilación dev con motor real, versión 1.0.0 (1). dev · real · 1.0.0 (1). Fuera de la lista. Ventana Ventana emergente

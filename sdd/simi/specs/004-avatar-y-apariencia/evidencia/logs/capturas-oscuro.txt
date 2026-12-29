@@ -1,0 +1,12 @@
+C:\Users\david\AndroidStudioProjects\maki_simi\specs\004-avatar-y-apariencia\evidencia\capturas-colores.py:71: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  return sum(1 for r, g, b in small.getdata() if r < 40 and 100 < g < 140 and 95 < b < 130) / (54 * 120)
+C:\Users\david\AndroidStudioProjects\maki_simi\specs\004-avatar-y-apariencia\evidencia\capturas-colores.py:66: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  return sum(1 for r, g, b in region.getdata() if r < 130 and g > 160 and b > 160)
+Fondo de la app carga capturada
+Arena carga capturada
+Crema carga capturada
+Lavanda carga capturada
+Verde agua carga capturada
+Pizarra carga capturada
+Negro carga capturada
+modo noche restaurado: Night mode: no

@@ -1,0 +1,19 @@
+# :core:ocr en el Samsung S24 Ultra RFCXB0V6W0M (SM-S928B, Android 16, API 36), en lugar de maki_x86_64_api36, 2026-10-24, sobre b94cdb30 con la escritura del EXIF a mano en TestImages y File.createTempFile en CacheCaptureGateway
+# adb install -r -t ocr-debug-androidTest.apk y am instrument -w -r -e class ImageLoaderTest,CacheCaptureGatewayTest,MlKitTextRecognitionGatewayTest com.makisimi.core.ocr.test/androidx.test.runner.AndroidJUnitRunner
+
+ImageLoaderTest unaImagenDe4000PorTresMilBajaA2048DeLadoMayor OK
+ImageLoaderTest unArchivoQueNoEsImagenDaCannotOpen OK
+ImageLoaderTest unaImagenPequeñaNoCrece OK
+ImageLoaderTest unUriInexistenteDaCannotOpen OK
+ImageLoaderTest elMuestreoEsLaPotenciaDeDosQueDejaElLadoMayorEn2048 OK
+ImageLoaderTest unJpegConOrientacion6SaleGiradoNoventaGrados OK
+CacheCaptureGatewayTest descartarBorraElArchivo OK
+CacheCaptureGatewayTest elDestinoEsUnUriDelFileProviderEnLaCache OK
+CacheCaptureGatewayTest crearUnDestinoBarreLosAnteriores OK
+CacheCaptureGatewayTest descartarUnUriAjenoNoHaceNada OK
+CacheCaptureGatewayTest hayAppDeCamaraSegunElPackageManager OK
+MlKitTextRecognitionGatewayTest unBitmapSinTextoDaCeroLineas OK
+MlKitTextRecognitionGatewayTest unaImagenGiradaPorExifSeReconoceIgual OK
+MlKitTextRecognitionGatewayTest unUriInexistenteDaCannotOpen OK
+MlKitTextRecognitionGatewayTest reconoceElTextoDibujadoEnUnBitmap OK
+OK (15 tests)

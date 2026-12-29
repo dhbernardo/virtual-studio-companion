@@ -1,0 +1,94 @@
+{
+  "parameters": {
+    "is_altitude_enabled_default": {
+      "defaultValue": {
+        "value": "true"
+      },
+      "description": "Indica si la altitud está habilitada por defecto en la marca de agua",
+      "valueType": "BOOLEAN"
+    },
+    "max_custom_note_length": {
+      "defaultValue": {
+        "value": "100"
+      },
+      "description": "Longitud máxima permitida para la nota personalizada de campo (mínimo 10)",
+      "valueType": "NUMBER"
+    },
+    "default_custom_note": {
+      "defaultValue": {
+        "value": ""
+      },
+      "conditionalValues": {
+        "Flavor Dev": {
+          "value": "[DEV] GeoNote Cam"
+        },
+        "Flavor QA": {
+          "value": "[QA] GeoNote Cam"
+        }
+      },
+      "description": "Texto por defecto para la nota de campo en nuevas instalaciones",
+      "valueType": "STRING"
+    },
+    "min_supported_version_code": {
+      "defaultValue": {
+        "value": "1"
+      },
+      "description": "Código de versión mínimo soportado de la app",
+      "valueType": "NUMBER"
+    },
+    "is_high_accuracy_location_enabled": {
+      "defaultValue": {
+        "value": "true"
+      },
+      "description": "Indica si se utiliza GPS de alta precisión (PRIORITY_HIGH_ACCURACY)",
+      "valueType": "BOOLEAN"
+    },
+    "is_logo_enabled": {
+      "defaultValue": {
+        "value": "true"
+      },
+      "description": "GeoNote Cam 2.0 · Permite añadir el logo de empresa a la marca de agua (spec 015)",
+      "valueType": "BOOLEAN"
+    },
+    "is_import_enabled": {
+      "defaultValue": {
+        "value": "true"
+      },
+      "description": "GeoNote Cam 2.0 · Permite estampar fotos existentes importadas de la galería (spec 018)",
+      "valueType": "BOOLEAN"
+    },
+    "enabled_templates": {
+      "defaultValue": {
+        "value": "CLASSIC,BAND,MINIMAL,LABEL"
+      },
+      "description": "GeoNote Cam 2.0 · Plantillas de marca habilitadas (CSV). Desconocidas se ignoran; vacía = las cuatro",
+      "valueType": "STRING"
+    },
+    "is_hdr_enabled": {
+      "defaultValue": {
+        "value": "false"
+      },
+      "description": "GeoNote Cam 2.0 · Reservado para HDR/Noche por extensiones de CameraX (evaluación posterior a 2.0, Q-16)",
+      "valueType": "BOOLEAN"
+    },
+    "max_profiles": {
+      "defaultValue": {
+        "value": "5"
+      },
+      "description": "GeoNote Cam 2.0 · Número máximo de perfiles de marca (se acota a 1..5)",
+      "valueType": "NUMBER"
+    }
+  },
+  "conditions": [
+    {
+      "name": "Flavor Dev",
+      "expression": "app.id == '1:271486306306:android:67ba3b5dd8293bd3a43f1b'",
+      "tagColor": "CYAN"
+    },
+    {
+      "name": "Flavor QA",
+      "expression": "app.id == '1:271486306306:android:c15555519753b9eca43f1b'",
+      "tagColor": "ORANGE"
+    }
+  ]
+}

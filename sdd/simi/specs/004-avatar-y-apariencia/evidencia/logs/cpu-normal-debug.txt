@@ -1,0 +1,14 @@
+Ajustes anotados: {'stay_on_while_plugged_in': '7', 'screen_brightness_mode': '1', 'screen_brightness': '89', 'airplane_mode_on': '0', 'screen_off_timeout': '60000'}
+Fijados: modo avión, stayon true, apagado de pantalla 30 min, brillo manual 128
+CLK_TCK = 100
+Tanda 1: pid 24523->24523, ticks 1985->6425, CPU 44.40 s en 120 s
+  antes: mWakefulness=Awake | mScreenState=ON
+  después: mWakefulness=Awake | mScreenState=ON
+Tanda 2: pid 24523->24523, ticks 6443->10847, CPU 44.04 s en 120 s
+  antes: mWakefulness=Awake | mScreenState=ON
+  después: mWakefulness=Awake | mScreenState=ON
+Tanda 3: pid 24523->24523, ticks 10889->15176, CPU 42.87 s en 120 s
+  antes: mWakefulness=Awake | mScreenState=ON
+  después: mWakefulness=Awake | mScreenState=ON
+Valores: [44.4, 44.04, 42.87]; mediana 44.04 s
+Ajustes restaurados: {'stay_on_while_plugged_in': '7', 'screen_brightness_mode': '1', 'screen_brightness': '89', 'airplane_mode_on': '0', 'screen_off_timeout': '60000'} (iguales: True)

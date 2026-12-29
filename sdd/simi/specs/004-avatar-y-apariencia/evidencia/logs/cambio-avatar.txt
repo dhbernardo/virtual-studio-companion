@@ -1,0 +1,4 @@
+Mateo: 136 fotogramas a 15 fps; escenario (0, 246, 1080, 1116); negro máximo 2.6%, en reposo con Mateo 2.6%, umbral 7.6%; fotogramas con negro: 0 []
+Rosa: 136 fotogramas a 15 fps; escenario (0, 246, 1080, 1116); negro máximo 0.0%, en reposo con Rosa 0.0%, umbral 5.0%; fotogramas con negro: 0 []
+Valeria: 137 fotogramas a 15 fps; escenario (0, 246, 1080, 1116); negro máximo 0.0%, en reposo con Valeria 0.0%, umbral 5.0%; fotogramas con negro: 0 []
+Total de fotogramas con negro en las seis transiciones: 0

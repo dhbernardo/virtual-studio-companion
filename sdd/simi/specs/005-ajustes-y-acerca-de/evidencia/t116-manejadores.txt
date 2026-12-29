@@ -1,0 +1,38 @@
+# maki_x86_64_api26: adb shell cmd package query-activities (2026-10-23)
+
+## Antes (las mismas apps)
+--- ACTION_VIEW https://example.com/maki-simi/privacidad
+2 activities found:
+      name=com.google.android.apps.chrome.IntentDispatcher
+      packageName=com.android.chrome
+      name=org.chromium.webview_shell.WebViewBrowserActivity
+      packageName=org.chromium.webview_shell
+--- ACTION_VIEW market://details?id=com.makisimi.app
+No activities found
+--- ACTION_SENDTO mailto:
+1 activities found:
+      name=com.google.android.gm.ComposeActivityGmailExternal
+      packageName=com.google.android.gm
+
+## Desactivadas con pm disable-user --user 0 durante la prueba
+com.google.android.gm (mailto:), com.android.chrome y org.chromium.webview_shell (https)
+
+## Despues de pm enable de las tres
+--- ACTION_VIEW https://example.com/maki-simi/privacidad
+2 activities found:
+      name=com.google.android.apps.chrome.IntentDispatcher
+      packageName=com.android.chrome
+      name=org.chromium.webview_shell.WebViewBrowserActivity
+      packageName=org.chromium.webview_shell
+--- ACTION_VIEW market://details?id=com.makisimi.app
+No activities found
+--- ACTION_SENDTO mailto:
+1 activities found:
+      name=com.google.android.gm.ComposeActivityGmailExternal
+      packageName=com.google.android.gm
+
+## Intentos de Valorar sin tienda (logcat ActivityManager)
+10-23 19:38:47.428  1753  3866 I ActivityManager: START u0 {act=android.intent.action.VIEW dat=market://details?id=com.makisimi.app} from uid 10081
+10-23 19:38:47.437  1753  3866 I ActivityManager: START u0 {act=android.intent.action.VIEW dat=https://play.google.com/... cmp=android/com.android.internal.app.ResolverActivity} from uid 10081
+10-23 19:39:08.117  1753  3866 I ActivityManager: START u0 {act=android.intent.action.VIEW dat=https://play.google.com/... flg=0x3000000 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher} from uid 10081
+10-23 19:39:08.369  1753  1898 I ActivityManager: START u0 {act=android.intent.action.VIEW dat=https://play.google.com/... flg=0x13800000 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher (has extras)} from uid 10046

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Detalle de una seña</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0B7F74}a:hover{color:#0F2B2A}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; position: relative; overflow: hidden; background: #F4FAF9; font-family: Nunito, system-ui, sans-serif; color: #0F2B2A">
+
+  <div style="position: absolute; left: 16px; right: 16px; top: 20px; display: flex; align-items: center; gap: 10px">
+    <a href="Familia.dc.html" aria-label="Atrás" style="width: 48px; height: 48px; border-radius: 18px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; color: #0F2B2A; text-decoration: none; box-shadow: 0 8px 22px rgba(15,43,42,0.08)">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"></path></svg>
+    </a>
+    <label style="flex: 1; display: flex; align-items: center; gap: 12px; height: 48px; padding: 0 16px; border-radius: 24px; background: #FFFFFF; box-shadow: 0 8px 22px rgba(15,43,42,0.08)">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B7F74" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"></circle><path d="M20 20l-4-4"></path></svg>
+      <span style="font-size: 15px; font-weight: 700; color: #4E6B69">Buscar una seña</span>
+      <input type="search" aria-label="Buscar una seña" style="position: absolute; opacity: 0; width: 1px; height: 1px">
+    </label>
+  </div>
+
+  <div style="position: absolute; left: 16px; right: 16px; top: 84px; height: 290px; border-radius: 32px 32px 32px 10px; background: #FFE3DE; overflow: hidden">
+    <svg aria-hidden="true" viewBox="0 0 358 290" style="position: absolute; left: 0; top: 0; width: 358px; height: 290px">
+      <path d="M30 80 C100 -10 290 -10 340 100 C380 190 320 290 220 290 L70 290 C10 250 -20 150 30 80 Z" fill="#FFD1C9"></path>
+      <g transform="translate(179 0)">
+        <rect x="-45" y="150" width="90" height="140" rx="26" fill="#F3A6C8"></rect>
+        <rect x="-82" y="150" width="28" height="100" rx="14" fill="#F6C9A8" transform="rotate(40 -68 200)"></rect>
+        <rect x="54" y="150" width="28" height="100" rx="14" fill="#F6C9A8" transform="rotate(-40 68 200)"></rect>
+        <circle cx="0" cy="88" r="56" fill="#F6C9A8"></circle>
+        <path d="M-62 82 C-62 12 62 12 62 82 L62 114 C45 102 37 66 0 66 C-37 66 -45 102 -62 114 Z" fill="#17B3A3"></path>
+        <path d="M-60 88 C-65 114 -67 142 -57 162 L-39 152 C-47 134 -49 110 -47 92 Z" fill="#17B3A3"></path>
+        <path d="M60 88 C65 114 67 142 57 162 L39 152 C47 134 49 110 47 92 Z" fill="#17B3A3"></path>
+        <circle cx="-17" cy="96" r="5" fill="#0F2B2A"></circle>
+        <circle cx="17" cy="96" r="5" fill="#0F2B2A"></circle>
+        <path d="M-12 118 Q0 128 12 118" stroke="#0F2B2A" stroke-width="4" fill="none" stroke-linecap="round"></path>
+      </g>
+    </svg>
+  </div>
+
+  <div style="position: absolute; left: 16px; right: 16px; top: 382px; height: 64px; display: flex; align-items: center; gap: 10px; padding: 0 6px 0 16px; border-radius: 22px; background: #FFFFFF; box-shadow: 0 8px 22px rgba(15,43,42,0.08)">
+    <span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 999px; background: #17B3A3"></span>
+    <span style="flex: 1; font-size: 15px; font-weight: 800; color: #0F2B2A">Avatar listo</span>
+    <button aria-label="Detener" disabled style="width: 48px; height: 48px; border-radius: 16px; border: 0; background: transparent; color: #A9C2BF; display: flex; align-items: center; justify-content: center">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="6" width="12" height="12" rx="3"></rect></svg>
+    </button>
+    <button aria-label="Ocultar avatar" style="width: 48px; height: 48px; border-radius: 16px; border: 0; background: #D7F3EF; color: #0B7F74; display: flex; align-items: center; justify-content: center">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"></path></svg>
+    </button>
+  </div>
+
+  <div style="position: absolute; left: 20px; right: 20px; top: 466px; display: flex; align-items: center; justify-content: space-between; gap: 12px">
+    <h1 style="margin: 0; font-size: 36px; font-weight: 900; letter-spacing: -1px; line-height: 1">mama</h1>
+    <a href="Familia.dc.html" style="display: flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; background: #FFE3DE; color: #6B1D14; text-decoration: none; font-size: 14px; font-weight: 900">
+      <span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 999px; background: #FF8A7A"></span>
+      Familia
+    </a>
+  </div>
+
+  <div style="position: absolute; left: 20px; right: 20px; top: 520px; display: flex; flex-direction: column; gap: 8px">
+    <span style="font-size: 12px; font-weight: 800; color: #4E6B69; letter-spacing: 1px; text-transform: uppercase">Palabras que la activan</span>
+    <div style="display: flex; flex-wrap: wrap; gap: 8px">
+      <span style="padding: 8px 14px; border-radius: 14px 14px 14px 4px; background: #D7F3EF; color: #0B7F74; font-size: 15px; font-weight: 900">mama</span>
+      <span style="padding: 8px 14px; border-radius: 14px; background: #FFFFFF; border: 2px solid #BFD9D5; color: #0F2B2A; font-size: 15px; font-weight: 800">madre</span>
+      <span style="padding: 8px 14px; border-radius: 14px; background: #FFFFFF; border: 2px solid #BFD9D5; color: #0F2B2A; font-size: 15px; font-weight: 800">mami</span>
+    </div>
+  </div>
+
+  <div style="position: absolute; left: 20px; right: 20px; top: 596px; display: flex; flex-direction: column; gap: 8px">
+    <div style="display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 800; color: #0F2B2A">
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B7F74" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7v5l3 2"></path></svg>
+      0,7 s a velocidad 1×
+    </div>
+    <div style="display: flex; align-items: flex-start; gap: 8px; font-size: 13px; font-weight: 700; color: #6B4A00">
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B88400" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 8v5"></path><path d="M12 16h.01"></path></svg>
+      Seña pendiente de validar con hablantes de LSP.
+    </div>
+  </div>
+
+  <div style="position: absolute; left: 16px; right: 16px; top: 664px; display: flex; gap: 10px">
+    <button style="flex: 1; height: 56px; border-radius: 20px 20px 20px 6px; border: 0; background: #F2894A; color: #FFFFFF; font-family: Nunito, system-ui, sans-serif; font-size: 16px; font-weight: 900; display: flex; align-items: center; justify-content: center; gap: 10px; box-shadow: 0 12px 28px rgba(242,137,74,0.32)">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M7 5.5v13a1 1 0 0 0 1.5.9l10-6.5a1 1 0 0 0 0-1.7l-10-6.5A1 1 0 0 0 7 5.5z"></path></svg>
+      Reproducir
+    </button>
+    <a href="Main.dc.html" style="flex: 1; height: 56px; border-radius: 20px; border: 2px solid #17B3A3; background: #FFFFFF; color: #0B7F74; text-decoration: none; font-size: 15px; font-weight: 900; display: flex; align-items: center; justify-content: center; gap: 8px; box-sizing: border-box">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4l10.5-10.5a2.1 2.1 0 0 0-3-3L5 17z"></path><path d="M13.5 6.5l3 3"></path></svg>
+      Usar en el traductor
+    </a>
+  </div>
+
+  <nav aria-label="Secciones" style="position: absolute; left: 50%; bottom: 22px; transform: translateX(-50%); display: flex; flex-direction: row; align-items: center; gap: 6px; padding: 8px; border-radius: 999px; background: #FFFFFF; box-shadow: 0 14px 34px rgba(15,43,42,0.16)">
+    <a href="Main.dc.html" aria-label="Traductor" style="display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 999px; color: #0F2B2A; text-decoration: none">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1z"></path></svg>
+    </a>
+    <a href="Catalogo.dc.html" aria-current="page" style="display: flex; align-items: center; gap: 8px; padding: 12px 18px; border-radius: 999px; background: #17B3A3; color: #FFFFFF; text-decoration: none; font-size: 15px; font-weight: 900">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="2.5"></rect><rect x="13" y="4" width="7" height="7" rx="2.5"></rect><rect x="4" y="13" width="7" height="7" rx="2.5"></rect><rect x="13" y="13" width="7" height="7" rx="2.5"></rect></svg>
+      <span>Catálogo</span>
+    </a>
+    <a href="Ajustes.dc.html" aria-label="Ajustes" style="display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 999px; color: #0F2B2A; text-decoration: none">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path></svg>
+    </a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

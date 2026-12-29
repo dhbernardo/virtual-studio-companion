@@ -1,0 +1,14 @@
+SignAvatarIK_Ch07 #1: entrega→avatarChanged 151 ms; Motor IK listo [71, 71]
+SignAvatarIK_Ch07 #2: entrega→avatarChanged 149 ms; Motor IK listo [81, 72]
+SignAvatarIK_Ch07 #3: entrega→avatarChanged 141 ms; Motor IK listo [75, 70]
+SignAvatarIK_Ch26 #1: entrega→avatarChanged 145 ms; Motor IK listo [72, 71]
+SignAvatarIK_Ch26 #2: entrega→avatarChanged 128 ms; Motor IK listo [70, 81]
+SignAvatarIK_Ch26 #3: entrega→avatarChanged 154 ms; Motor IK listo [70, 74]
+SignAvatarIK_Ch31 #1: entrega→avatarChanged 152 ms; Motor IK listo [75, 72]
+SignAvatarIK_Ch31 #2: entrega→avatarChanged 126 ms; Motor IK listo [71, 73]
+SignAvatarIK_Ch31 #3: entrega→avatarChanged 172 ms; Motor IK listo [70, 81]
+
+Peor SignAvatarIK_Ch07: 151 ms
+Peor SignAvatarIK_Ch26: 154 ms
+Peor SignAvatarIK_Ch31: 172 ms
+Peor total: 172 ms

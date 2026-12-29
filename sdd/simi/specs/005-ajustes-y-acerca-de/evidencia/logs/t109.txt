@@ -1,0 +1,50 @@
+modo del teléfono antes: Night mode: no
+escenario al traducir: Signando «Hola»
+--- frase-en-curso (14:58:33)
+Window #12 Window{4d558bc u0 com.makisimi.app.dev/com.makisimi.app.MainActivity}:
+    vsysui=LIGHT_NAVIGATION_BAR
+    apr=LIGHT_STATUS_BARS LIGHT_NAVIGATION_BARS
+    isVisible=true
+    Requested non-default-visibility types: captionBar
+--- claro (14:58:42)
+Window #9 Window{4d558bc u0 com.makisimi.app.dev/com.makisimi.app.MainActivity}:
+    vsysui=LIGHT_NAVIGATION_BAR
+    apr=LIGHT_STATUS_BARS LIGHT_NAVIGATION_BARS
+    isVisible=true
+    Requested non-default-visibility types: captionBar
+--- oscuro (14:58:46)
+Window #9 Window{4d558bc u0 com.makisimi.app.dev/com.makisimi.app.MainActivity}:
+    vsysui=LIGHT_NAVIGATION_BAR
+    isVisible=true
+    Requested non-default-visibility types: captionBar
+--- sistema (14:58:51)
+Window #9 Window{4d558bc u0 com.makisimi.app.dev/com.makisimi.app.MainActivity}:
+    vsysui=LIGHT_NAVIGATION_BAR
+    apr=LIGHT_STATUS_BARS LIGHT_NAVIGATION_BARS
+    isVisible=true
+    Requested non-default-visibility types: captionBar
+--- telefono-oscuro (14:58:54)
+Window #9 Window{4d558bc u0 com.makisimi.app.dev/com.makisimi.app.MainActivity}:
+    vsysui=LIGHT_NAVIGATION_BAR
+    isVisible=true
+    Requested non-default-visibility types: captionBar
+--- telefono-claro (14:58:56)
+Window #9 Window{4d558bc u0 com.makisimi.app.dev/com.makisimi.app.MainActivity}:
+    vsysui=LIGHT_NAVIGATION_BAR
+    apr=LIGHT_STATUS_BARS LIGHT_NAVIGATION_BARS
+    isVisible=true
+    Requested non-default-visibility types: captionBar
+escenario (14:59:10): Signando «Gracias»
+escenario (14:59:13): Avatar en reposo
+--- vuelta-traductor (15:01:04)
+Window #12 Window{4d558bc u0 com.makisimi.app.dev/com.makisimi.app.MainActivity}:
+    vsysui=LIGHT_NAVIGATION_BAR
+    apr=LIGHT_STATUS_BARS LIGHT_NAVIGATION_BARS
+    isVisible=true
+    Requested non-default-visibility types: captionBar
+--- frio-oscuro (15:01:27)
+Window #12 Window{fc4b57 u0 com.makisimi.app.dev/com.makisimi.app.MainActivity}:
+    vsysui=LIGHT_NAVIGATION_BAR
+    isVisible=true
+    Requested non-default-visibility types: captionBar
+modo del teléfono después: Night mode: no

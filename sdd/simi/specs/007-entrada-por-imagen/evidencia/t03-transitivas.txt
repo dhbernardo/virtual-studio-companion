@@ -1,0 +1,34 @@
+Revisión de las transitivas de ML Kit (spec 007, T03), 2026-10-24, en la máquina de David.
+
+$ ./gradlew :app:dependencies --configuration mockProdReleaseRuntimeClasspath > mock.txt
+$ ./gradlew :app:dependencies --configuration unityProdReleaseRuntimeClasspath > unity.txt
+$ python specs/005-ajustes-y-acerca-de/evidencia/transitivas.py mock.txt unity.txt
+coordenadas distintas: 245
+
+El guion reescribe la tabla de specs/005-ajustes-y-acerca-de/evidencia.md con la columna «Entrada» en «sin entrada»;
+esa tabla se dejó como estaba (236 coordenadas, con sus entradas) y aquí van solo las filas nuevas frente a ella, con
+la entrada de «Licencias» que las cubre por sus prefijos. Ninguna versión de las 236 anteriores cambió y ninguna
+desaparece. Ninguna de las nuevas trae NOTICE ni LICENSE en META-INF.
+
+| Coordenada | Versión | Variantes | Licencia (POM) | META-INF | Entrada |
+|------------|---------|-----------|----------------|----------|---------|
+| `androidx.exifinterface:exifinterface` | 1.0.0 | mock+unity | The Apache Software License, Version 2.0 | — | `androidx` |
+| `com.google.android.gms:play-services-mlkit-text-recognition` | 19.0.1 | mock+unity | ML Kit Terms of Service | — | `firebase` |
+| `com.google.android.gms:play-services-mlkit-text-recognition-common` | 19.1.0 | mock+unity | ML Kit Terms of Service | — | `firebase` |
+| `com.google.android.odml:image` | 1.0.0-beta1 | mock+unity | Android Software Development Kit License | — | `mlkit` |
+| `com.google.mlkit:common` | 18.11.0 | mock+unity | ML Kit Terms of Service | — | `mlkit` |
+| `com.google.mlkit:text-recognition` | 16.0.1 | mock+unity | ML Kit Terms of Service | — | `mlkit` |
+| `com.google.mlkit:text-recognition-bundled-common` | 17.0.0 | mock+unity | ML Kit Terms of Service | — | `mlkit` |
+| `com.google.mlkit:vision-common` | 17.3.0 | mock+unity | ML Kit Terms of Service | — | `mlkit` |
+| `com.google.mlkit:vision-interfaces` | 16.3.0 | mock+unity | ML Kit Terms of Service | — | `mlkit` |
+
+Lo que no cuadra con el plan (pendiente de decisión, no se cambió nada):
+
+- Los POM de com.google.mlkit:* y de com.google.android.gms:play-services-mlkit-text-recognition* declaran «ML Kit
+  Terms of Service», no la licencia del SDK de Android que dan por hecha plan D-14 y la etiqueta
+  `license_label_mlkit` («Licencia del SDK de Android»); solo com.google.android.odml:image declara esa. Las dos son
+  condiciones del proveedor (`LicenseKind.ProviderTerms`), así que no hay licencia de un documento nuevo.
+- com.google.mlkit:text-recognition:16.0.1 (el modelo empaquetado) trae como transitivas
+  com.google.android.gms:play-services-mlkit-text-recognition:19.0.1 y su -common, el artefacto que plan D-02
+  descarta como modelo descargable, y androidx.exifinterface:exifinterface:1.0.0, que D-02 descarta por no estar en
+  el stack. Las dos gms las cubre hoy el prefijo `com.google.android.gms:` de la entrada `firebase`, no `mlkit`.

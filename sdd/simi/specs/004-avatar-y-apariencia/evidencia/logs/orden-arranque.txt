@@ -1,0 +1,13 @@
+Elegidos en la pantalla; porcentajes visibles: []
+DataStore: 'avatar_id\nSignAvatarIK_Ch31\nscene_background\nsand\nidle_motion_enabled\nidle_motion_intensity\nbrightness\nperformance_mode\nsaver'
+Órdenes entregadas en el arranque en frío:
+  10-23 10:16:06.862 22493 22493 I MakiEvidence: deliver GetStatus 
+  10-23 10:16:08.224 22493 22493 I MakiEvidence: deliver SetAvatar SignAvatarIK_Ch31
+  10-23 10:16:08.224 22493 22493 I MakiEvidence: deliver SetFraming torso
+  10-23 10:16:08.225 22493 22493 I MakiEvidence: deliver SetIdleMotion {"enabled":true,"intensity":0.4}
+  10-23 10:16:08.225 22493 22493 I MakiEvidence: deliver SetBrightness 1.20
+  10-23 10:16:08.225 22493 22493 I MakiEvidence: deliver SetFrameRates {"idle":5,"playing":30}
+  10-23 10:16:08.225 22493 22493 I MakiEvidence: deliver SetBackground {"transparent":true}
+  10-23 10:16:08.225 22493 22493 I MakiEvidence: deliver SetSpeed 1.00
+Vigiladas, en orden: ['SetAvatar', 'SetFraming', 'SetIdleMotion', 'SetBrightness', 'SetFrameRates']; una vez cada una y en el orden esperado: True
+Atrás: pidof antes 22493, tras salir «», al volver 22696; distinto: True

@@ -1,0 +1,17 @@
+$ adb shell cmd package query-services -a android.speech.RecognitionService
+2 services found:
+      name=com.google.android.apps.miphone.aiai.app.AiAiSpeechRecognitionService
+      packageName=com.google.android.as
+        name=com.google.android.apps.miphone.aiai.AiaiApplication
+        packageName=com.google.android.as
+        enabled=true minSdkVersion=35 targetSdkVersion=35 versionCode=12872254 targetSandboxVersion=1
+      name=com.google.android.apps.speech.tts.googletts.service.GoogleTTSRecognitionService
+      packageName=com.google.android.tts
+        name=com.google.android.apps.speech.tts.googletts.GoogleTTSRoot_Application
+        packageName=com.google.android.tts
+        enabled=true minSdkVersion=32 targetSdkVersion=36 versionCode=210683481 targetSandboxVersion=1
+$ adb shell settings get secure voice_recognition_service
+com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTTSRecognitionService
+$ adb shell getprop ro.build.version.release / sdk
+15
+35

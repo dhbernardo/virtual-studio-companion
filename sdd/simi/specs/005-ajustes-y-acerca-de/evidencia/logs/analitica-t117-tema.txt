@@ -1,0 +1,2 @@
+10-23 15:40:29.647 V/FA-SVC  (17575): Logging event: origin=app,name=setting_changed,params=Bundle[{setting_value=dark, ga_event_origin(_o)=app, setting=theme}]
+10-23 15:40:35.026 V/FA-SVC  (17575): Logging event: origin=app,name=setting_changed,params=Bundle[{setting_value=light, ga_event_origin(_o)=app, setting=theme}]

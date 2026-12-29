@@ -1,0 +1,5 @@
+Líneas de logcat: 4545
+Líneas de Analytics relevantes: 0
+Eventos registrados: 0
+Propiedades de usuario: 0
+

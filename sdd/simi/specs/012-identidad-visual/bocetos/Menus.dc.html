@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Menú, dos opciones</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0B7F74}a:hover{color:#0F2B2A}
+</style>
+</helmet>
+<div style="width: 900px; height: 420px; box-sizing: border-box; position: relative; overflow: hidden; background: #FFFFFF; font-family: Nunito, system-ui, sans-serif; color: #0F2B2A; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; padding: 28px 40px">
+
+  <div style="display: flex; flex-direction: column; gap: 14px; min-width: 0">
+    <h2 style="margin: 0; font-size: 22px; font-weight: 900">Opción 1 · píldora flotante</h2>
+    <p style="margin: 0; font-size: 14px; font-weight: 700; color: #4E6B69">Flota sobre el contenido; el destino activo se abre con su nombre y los otros quedan como iconos. Es la que llevan los bocetos.</p>
+    <div style="position: relative; width: 390px; height: 240px; border-radius: 28px; background: #F4FAF9; overflow: hidden; box-shadow: inset 0 0 0 2px #E2EEEC">
+      <div style="position: absolute; left: 16px; right: 16px; top: 18px; display: flex; flex-direction: column; gap: 10px" aria-hidden="true">
+        <div style="height: 54px; border-radius: 20px; background: #FFFFFF"></div>
+        <div style="height: 54px; border-radius: 20px; background: #FFFFFF"></div>
+        <div style="height: 54px; border-radius: 20px; background: #FFFFFF"></div>
+      </div>
+      <nav aria-label="Secciones, opción 1" style="position: absolute; left: 50%; bottom: 20px; transform: translateX(-50%); display: flex; flex-direction: row; align-items: center; gap: 6px; padding: 8px; border-radius: 999px; background: #FFFFFF; box-shadow: 0 14px 34px rgba(15,43,42,0.16)">
+        <a href="Main.dc.html" aria-current="page" style="display: flex; align-items: center; gap: 8px; padding: 12px 18px; border-radius: 999px; background: #17B3A3; color: #FFFFFF; text-decoration: none; font-size: 15px; font-weight: 900">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1z"></path></svg>
+          <span>Traductor</span>
+        </a>
+        <a href="Catalogo.dc.html" aria-label="Catálogo" style="display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 999px; color: #0F2B2A; text-decoration: none">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="2.5"></rect><rect x="13" y="4" width="7" height="7" rx="2.5"></rect><rect x="4" y="13" width="7" height="7" rx="2.5"></rect><rect x="13" y="13" width="7" height="7" rx="2.5"></rect></svg>
+        </a>
+        <a href="Ajustes.dc.html" aria-label="Ajustes" style="display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 999px; color: #0F2B2A; text-decoration: none">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path></svg>
+        </a>
+      </nav>
+    </div>
+  </div>
+
+  <div style="display: flex; flex-direction: column; gap: 14px; min-width: 0">
+    <h2 style="margin: 0; font-size: 22px; font-weight: 900">Opción 2 · barra inferior rediseñada</h2>
+    <p style="margin: 0; font-size: 14px; font-weight: 700; color: #4E6B69">Barra de borde a borde con las esquinas superiores redondeadas, sin línea divisoria; el activo lleva una cápsula de color y los tres muestran su nombre.</p>
+    <div style="position: relative; width: 390px; height: 240px; border-radius: 28px; background: #F4FAF9; overflow: hidden; box-shadow: inset 0 0 0 2px #E2EEEC">
+      <div style="position: absolute; left: 16px; right: 16px; top: 18px; display: flex; flex-direction: column; gap: 10px" aria-hidden="true">
+        <div style="height: 54px; border-radius: 20px; background: #FFFFFF"></div>
+        <div style="height: 54px; border-radius: 20px; background: #FFFFFF"></div>
+      </div>
+      <nav aria-label="Secciones, opción 2" style="position: absolute; left: 0; right: 0; bottom: 0; height: 84px; border-radius: 28px 28px 0 0; background: #FFFFFF; box-shadow: 0 -10px 30px rgba(15,43,42,0.10); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: center; padding: 0 12px">
+        <a href="Main.dc.html" aria-current="page" style="display: flex; flex-direction: column; align-items: center; gap: 4px; color: #0B7F74; text-decoration: none; font-size: 12px; font-weight: 900">
+          <span style="display: flex; align-items: center; justify-content: center; width: 64px; height: 34px; border-radius: 999px; background: #D7F3EF">
+            <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1z"></path></svg>
+          </span>
+          Traductor
+        </a>
+        <a href="Catalogo.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 4px; color: #4E6B69; text-decoration: none; font-size: 12px; font-weight: 800">
+          <span style="display: flex; align-items: center; justify-content: center; width: 64px; height: 34px; border-radius: 999px">
+            <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="2.5"></rect><rect x="13" y="4" width="7" height="7" rx="2.5"></rect><rect x="4" y="13" width="7" height="7" rx="2.5"></rect><rect x="13" y="13" width="7" height="7" rx="2.5"></rect></svg>
+          </span>
+          Catálogo
+        </a>
+        <a href="Ajustes.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 4px; color: #4E6B69; text-decoration: none; font-size: 12px; font-weight: 800">
+          <span style="display: flex; align-items: center; justify-content: center; width: 64px; height: 34px; border-radius: 999px">
+            <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path></svg>
+          </span>
+          Ajustes
+        </a>
+      </nav>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":900,"height":420}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

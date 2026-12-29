@@ -1,0 +1,6 @@
+antes: 0
+activado: 1
+política: Política de privacidad | Versión del 22 de octubre de 2026 | Quién hace Maki Simi | Maki Simi es una app del equipo de Maki Simi que traduce español a Len | La app no tiene cuentas ni registro: no te pide tu nombre, tu correo n | Las señas
+«Versión del …» visible: True
+Nunito (OFL) visible: True
+después: 0

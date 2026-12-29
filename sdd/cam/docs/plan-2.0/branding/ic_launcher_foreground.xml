@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- GeoNote Cam 2.0 · paleta Expedición (spec 018, RF-011). Pin con lente recoloreado; zona segura 66dp centrada. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Pin: naranja señal -->
+    <path
+        android:fillColor="#FF7A1A"
+        android:pathData="M54,26 A22,22 0 0 1 76,48 C76,63 54,82 54,82 C54,82 32,63 32,48 A22,22 0 0 1 54,26 Z" />
+    <!-- Bisel de la lente -->
+    <path
+        android:fillColor="#262C31"
+        android:pathData="M41,48 A13,13 0 1 0 67,48 A13,13 0 1 0 41,48 Z" />
+    <!-- Anillo de la lente -->
+    <path
+        android:fillColor="#FF7A1A"
+        android:pathData="M45,48 A9,9 0 1 0 63,48 A9,9 0 1 0 45,48 Z" />
+    <!-- Pupila -->
+    <path
+        android:fillColor="#0F1214"
+        android:pathData="M47,48 A7,7 0 1 0 61,48 A7,7 0 1 0 47,48 Z" />
+    <!-- Retícula -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M54,43.5 L54,46.5 M54,49.5 L54,52.5 M49.5,48 L52.5,48 M55.5,48 L58.5,48" />
+    <!-- Punto de flash: azul información -->
+    <path
+        android:fillColor="#5FB6FF"
+        android:pathData="M64.8,37 A2.2,2.2 0 1 0 69.2,37 A2.2,2.2 0 1 0 64.8,37 Z" />
+</vector>

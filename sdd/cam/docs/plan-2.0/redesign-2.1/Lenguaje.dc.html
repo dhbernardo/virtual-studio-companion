@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Lenguaje visual: paleta, tipos y controles</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#E8640F}a:hover{color:#15181B}
+</style>
+</helmet>
+<div style="width: 1000px; height: 560px; box-sizing: border-box; overflow: hidden; background: #F5F6F7; font-family: Archivo, system-ui, sans-serif; color: #15181B; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; padding: 28px">
+
+  <section aria-labelledby="paleta" style="box-sizing: border-box; border-radius: 16px; border: 1px solid #D5DAE0; background: #FFFFFF; padding: 20px; display: flex; flex-direction: column; gap: 14px; min-width: 0">
+    <h2 id="paleta" style="margin: 0; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: #5B6670">Paleta Expedición</h2>
+    <span style="font-size: 13px; font-weight: 600">Oscuro · cámara, visor y tema oscuro</span>
+    <div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px">
+      <span style="display: flex; flex-direction: column; gap: 4px; align-items: center"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 10px; background: #0F1214"></span><span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9px; color: #5B6670">0F1214</span></span>
+      <span style="display: flex; flex-direction: column; gap: 4px; align-items: center"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 10px; background: #1A1F23"></span><span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9px; color: #5B6670">1A1F23</span></span>
+      <span style="display: flex; flex-direction: column; gap: 4px; align-items: center"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 10px; background: #262C31"></span><span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9px; color: #5B6670">262C31</span></span>
+      <span style="display: flex; flex-direction: column; gap: 4px; align-items: center"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 10px; background: #FF7A1A"></span><span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9px; color: #5B6670">FF7A1A</span></span>
+      <span style="display: flex; flex-direction: column; gap: 4px; align-items: center"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 10px; background: #5FB6FF"></span><span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9px; color: #5B6670">5FB6FF</span></span>
+      <span style="display: flex; flex-direction: column; gap: 4px; align-items: center"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 10px; background: #4FD18B"></span><span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9px; color: #5B6670">4FD18B</span></span>
+    </div>
+    <span style="font-size: 13px; font-weight: 600">Claro · ajustes y galería</span>
+    <div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px">
+      <span style="display: flex; flex-direction: column; gap: 4px; align-items: center"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 10px; background: #F5F6F7; box-sizing: border-box; border: 1px solid #D5DAE0"></span><span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9px; color: #5B6670">F5F6F7</span></span>
+      <span style="display: flex; flex-direction: column; gap: 4px; align-items: center"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 10px; background: #FFFFFF; box-sizing: border-box; border: 1px solid #D5DAE0"></span><span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9px; color: #5B6670">FFFFFF</span></span>
+      <span style="display: flex; flex-direction: column; gap: 4px; align-items: center"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 10px; background: #E9ECEF"></span><span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9px; color: #5B6670">E9ECEF</span></span>
+      <span style="display: flex; flex-direction: column; gap: 4px; align-items: center"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 10px; background: #E8640F"></span><span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9px; color: #5B6670">E8640F</span></span>
+      <span style="display: flex; flex-direction: column; gap: 4px; align-items: center"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 10px; background: #1F6FD0"></span><span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9px; color: #5B6670">1F6FD0</span></span>
+      <span style="display: flex; flex-direction: column; gap: 4px; align-items: center"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 10px; background: #1F8F5A"></span><span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9px; color: #5B6670">1F8F5A</span></span>
+    </div>
+    <span style="font-size: 13px; font-weight: 600">Baldosas de icono por sección</span>
+    <div style="display: flex; gap: 10px; align-items: center">
+      <span style="display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; color: #5B6670"><span aria-hidden="true" style="width: 28px; height: 28px; border-radius: 8px; background: #FDE7D6; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E8640F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V4h16v3M12 4v16M9 20h6"></path></svg></span>Marca</span>
+      <span style="display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; color: #5B6670"><span aria-hidden="true" style="width: 28px; height: 28px; border-radius: 8px; background: #DCE9FA; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1F6FD0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"></path><circle cx="12" cy="13" r="3.5"></circle></svg></span>Cámara</span>
+      <span style="display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; color: #5B6670"><span aria-hidden="true" style="width: 28px; height: 28px; border-radius: 8px; background: #D9F2E4; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1F8F5A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></span>General</span>
+      <span style="display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; color: #5B6670"><span aria-hidden="true" style="width: 28px; height: 28px; border-radius: 8px; background: #E9ECEF; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5B6670" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"></circle><path d="M12 2v4M12 18v4M2 12h4M18 12h4"></path></svg></span>Apagado</span>
+    </div>
+  </section>
+
+  <section aria-labelledby="tipos" style="box-sizing: border-box; border-radius: 16px; border: 1px solid #D5DAE0; background: #FFFFFF; padding: 20px; display: flex; flex-direction: column; gap: 14px; min-width: 0">
+    <h2 id="tipos" style="margin: 0; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: #5B6670">Tipografía</h2>
+    <div style="display: flex; flex-direction: column; gap: 2px">
+      <span style="font-size: 28px; font-weight: 800; letter-spacing: -0.5px">Ajustes</span>
+      <span style="font-size: 11px; font-weight: 500; color: #5B6670">Archivo 800 · títulos de pantalla</span>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 2px">
+      <span style="font-size: 15px; font-weight: 600">Campos visibles</span>
+      <span style="font-size: 11px; font-weight: 500; color: #5B6670">Archivo 600 · filas, botones y chips</span>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 2px">
+      <span style="font-size: 12px; font-weight: 500; color: #5B6670">Fecha, dirección y nota activos</span>
+      <span style="font-size: 11px; font-weight: 500; color: #5B6670">Archivo 500 · resúmenes y ayudas</span>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 2px">
+      <span style="font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: #5B6670">Marca de agua</span>
+      <span style="font-size: 11px; font-weight: 500; color: #5B6670">Archivo 700 · etiquetas de sección</span>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 2px">
+      <span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; font-weight: 500">-10.02857, -76.69285 · 3647 m</span>
+      <span style="font-size: 11px; font-weight: 500; color: #5B6670">IBM Plex Mono 500 · coordenadas, altitud, nombres de archivo</span>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 6px; align-items: flex-start">
+      <span style="padding: 7px 9px; border-radius: 7px; background: #14181C; color: #F2F4F5; display: flex; flex-direction: column; gap: 1px">
+        <span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; font-weight: 600">25/10/2026 07:28</span>
+        <span style="font-size: 10px; font-weight: 500">Av. Arequipa 123, Miraflores, Lima</span>
+        <span style="font-size: 10px; font-weight: 600">Obra Puente Norte</span>
+      </span>
+      <span style="font-size: 11px; font-weight: 500; color: #5B6670">La marca sobre la foto no cambia: Plex Mono para la hora, Archivo para el resto</span>
+    </div>
+  </section>
+
+  <section aria-labelledby="controles" style="box-sizing: border-box; border-radius: 16px; border: 1px solid #D5DAE0; background: #FFFFFF; padding: 20px; display: flex; flex-direction: column; gap: 14px; min-width: 0">
+    <h2 id="controles" style="margin: 0; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: #5B6670">Controles propios</h2>
+    <div role="group" aria-label="Tema" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; padding: 4px; border-radius: 12px; background: #E9ECEF">
+      <button aria-pressed="true" style="height: 34px; border-radius: 9px; border: 1px solid #D5DAE0; background: #FFFFFF; color: #E8640F; font-family: Archivo, system-ui, sans-serif; font-size: 13px; font-weight: 700">Sistema</button>
+      <button aria-pressed="false" style="height: 34px; border-radius: 9px; border: 1px solid transparent; background: transparent; color: #15181B; font-family: Archivo, system-ui, sans-serif; font-size: 13px; font-weight: 600">Claro</button>
+      <button aria-pressed="false" style="height: 34px; border-radius: 9px; border: 1px solid transparent; background: transparent; color: #15181B; font-family: Archivo, system-ui, sans-serif; font-size: 13px; font-weight: 600">Oscuro</button>
+    </div>
+    <div style="display: flex; align-items: center; gap: 16px">
+      <span style="display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600">
+        <button role="switch" aria-checked="true" aria-label="Ejemplo activado" style="width: 46px; height: 26px; border-radius: 999px; border: 0; background: #E8640F; position: relative; padding: 0"><span aria-hidden="true" style="position: absolute; top: 3px; left: 23px; width: 20px; height: 20px; border-radius: 999px; background: #FFFFFF"></span></button>
+        <span>Activado</span>
+      </span>
+      <span style="display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600">
+        <button role="switch" aria-checked="false" aria-label="Ejemplo apagado" style="width: 46px; height: 26px; border-radius: 999px; border: 0; background: #D5DAE0; position: relative; padding: 0"><span aria-hidden="true" style="position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 999px; background: #FFFFFF; box-sizing: border-box; border: 1px solid #B8C0C8"></span></button>
+        <span>Apagado</span>
+      </span>
+    </div>
+    <div role="group" aria-label="Perfiles de ejemplo" style="display: flex; gap: 8px; flex-wrap: wrap">
+      <button aria-pressed="true" style="height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid #15181B; background: #15181B; color: #FFFFFF; font-family: Archivo, system-ui, sans-serif; font-size: 13px; font-weight: 700">Predeterminado</button>
+      <button aria-pressed="false" style="height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid #D5DAE0; background: #FFFFFF; color: #15181B; font-family: Archivo, system-ui, sans-serif; font-size: 13px; font-weight: 600">Obra Norte</button>
+      <button style="height: 36px; padding: 0 12px; border-radius: 999px; border: 1px dashed #B8C0C8; background: transparent; color: #5B6670; font-family: Archivo, system-ui, sans-serif; font-size: 13px; font-weight: 600">+ Nuevo</button>
+    </div>
+    <div style="display: flex; gap: 8px">
+      <button style="height: 40px; padding: 0 16px; border-radius: 12px; border: 0; background: #E8640F; color: #FFFFFF; font-family: Archivo, system-ui, sans-serif; font-size: 14px; font-weight: 700">Guardar copia</button>
+      <button style="height: 40px; padding: 0 16px; border-radius: 12px; border: 1px solid #D5DAE0; background: #FFFFFF; color: #15181B; font-family: Archivo, system-ui, sans-serif; font-size: 14px; font-weight: 600">Cancelar</button>
+    </div>
+    <div style="box-sizing: border-box; padding: 12px; border-radius: 12px; background: #0F1214; display: flex; align-items: center; gap: 10px">
+      <button aria-label="Flash apagado, ejemplo" style="width: 40px; height: 40px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.14); background: #1A1F23; color: #F2F4F5; display: flex; align-items: center; justify-content: center; padding: 0; flex: none"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"></path><path d="M3 3l18 18"></path></svg></button>
+      <button aria-label="Ajustes rápidos, ejemplo" style="height: 40px; padding: 0 10px 0 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.14); background: #1A1F23; color: #F2F4F5; display: flex; align-items: center; gap: 8px; font-family: Archivo, system-ui, sans-serif; font-size: 13px; font-weight: 700; flex: none"><span>4:3</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9BA4AC" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg></button>
+      <button aria-pressed="true" style="height: 28px; padding: 0 10px; border-radius: 999px; border: 1px solid #FF7A1A; background: #FF7A1A; color: #1A0E00; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; font-weight: 600; flex: none">1.0x</button>
+      <button aria-label="Capturar, ejemplo" style="width: 48px; height: 48px; border-radius: 999px; border: 3px solid #FF7A1A; background: transparent; display: flex; align-items: center; justify-content: center; padding: 0; margin-left: auto; flex: none"><span aria-hidden="true" style="width: 36px; height: 36px; border-radius: 999px; background: #FFFFFF; display: block"></span></button>
+    </div>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1000,"height":560}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

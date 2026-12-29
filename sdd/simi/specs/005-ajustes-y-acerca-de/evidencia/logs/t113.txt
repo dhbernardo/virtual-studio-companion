@@ -1,0 +1,12 @@
+antes: accelerometer_rotation=0 user_rotation=0
+pid antes: 9289
+Chrome girado a apaisado (captura t113-chrome-apaisado.png)
+de vuelta en la política: True
+indicador de carga del motor al volver al traductor: False
+pid después: 9289 (el mismo)
+rotación de la pantalla al volver: ['overrideConfig={1.0 ?mcc0mnc [es_US] ldltr sw432dp w432dp h960dp 400dpi nrml long layoutCompatNeeded port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.6 s.22534 fontWeightAdjustment=0 ?spn ?gid}']
+licencias: pid 10075 -> tras am kill «sin proceso» -> 10684; reabre con «Maki Simi usa estos componentes de terceros.»: True; textos visibles iguales que antes: 100%
+acerca: pid 10684 -> tras am kill «sin proceso» -> 11091; reabre con «CONTACTO Y LEGAL»: True; textos visibles iguales que antes: 100%
+politica: pid 11091 -> tras am kill «sin proceso» -> 11449; reabre con «Política de privacidad»: False; textos visibles iguales que antes: 100%
+apache: pid 11449 -> tras am kill «sin proceso» -> 12138; reabre con «Apache License 2.0»: True; textos visibles iguales que antes: 100%
+después: accelerometer_rotation=0 user_rotation=0 (como antes)

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Ajustes</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0B7F74}a:hover{color:#0F2B2A}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; position: relative; overflow: hidden; background: #F4FAF9; font-family: Nunito, system-ui, sans-serif; color: #0F2B2A">
+
+  <h1 style="position: absolute; left: 20px; top: 28px; margin: 0; font-size: 34px; font-weight: 900; letter-spacing: -1px">Ajustes</h1>
+
+  <section aria-labelledby="apariencia" style="position: absolute; left: 16px; right: 16px; top: 90px; padding: 18px 18px 16px; border-radius: 28px 28px 28px 10px; background: #FFFFFF; box-shadow: 0 8px 22px rgba(15,43,42,0.08); display: flex; flex-direction: column; gap: 12px">
+    <h2 id="apariencia" style="margin: 0; font-size: 13px; font-weight: 800; color: #4E6B69; letter-spacing: 1px; text-transform: uppercase">Apariencia</h2>
+    <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px">
+      <span style="font-size: 16px; font-weight: 800">Tema</span>
+      <div role="group" aria-label="Tema" style="display: flex; gap: 4px; padding: 4px; border-radius: 999px; background: #EAF3F2">
+        <button aria-pressed="false" style="height: 36px; padding: 0 14px; border-radius: 999px; border: 0; background: transparent; color: #0F2B2A; font-family: Nunito, system-ui, sans-serif; font-size: 14px; font-weight: 800">Claro</button>
+        <button aria-pressed="false" style="height: 36px; padding: 0 14px; border-radius: 999px; border: 0; background: transparent; color: #0F2B2A; font-family: Nunito, system-ui, sans-serif; font-size: 14px; font-weight: 800">Oscuro</button>
+        <button aria-pressed="true" style="height: 36px; padding: 0 14px; border-radius: 999px; border: 0; background: #17B3A3; color: #FFFFFF; font-family: Nunito, system-ui, sans-serif; font-size: 14px; font-weight: 900">Sistema</button>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="avatar" style="position: absolute; left: 16px; right: 16px; top: 208px; padding: 18px 18px 16px; border-radius: 28px 28px 10px 28px; background: #FFFFFF; box-shadow: 0 8px 22px rgba(15,43,42,0.08); display: flex; flex-direction: column; gap: 14px">
+    <h2 id="avatar" style="margin: 0; font-size: 13px; font-weight: 800; color: #4E6B69; letter-spacing: 1px; text-transform: uppercase">Avatar</h2>
+    <div style="display: flex; align-items: center; gap: 14px">
+      <span aria-hidden="true" style="width: 56px; height: 56px; border-radius: 20px; background: #D7F3EF; display: flex; align-items: center; justify-content: center">
+        <svg aria-hidden="true" width="56" height="56" viewBox="0 0 56 56"><g transform="translate(28 30) scale(0.26)"><circle cx="0" cy="0" r="56" fill="#F6C9A8"></circle><path d="M-62 -6 C-62 -76 62 -76 62 -6 L62 26 C45 14 37 -22 0 -22 C-37 -22 -45 14 -62 26 Z" fill="#17B3A3"></path><circle cx="-17" cy="8" r="6" fill="#0F2B2A"></circle><circle cx="17" cy="8" r="6" fill="#0F2B2A"></circle><path d="M-12 30 Q0 40 12 30" stroke="#0F2B2A" stroke-width="5" fill="none" stroke-linecap="round"></path></g></svg>
+      </span>
+      <span style="flex: 1; display: flex; flex-direction: column"><span style="font-size: 16px; font-weight: 900">Lucía</span><span style="font-size: 13px; font-weight: 700; color: #4E6B69">Avatar actual</span></span>
+      <a href="Ajustes.dc.html" style="font-size: 14px; font-weight: 900; color: #0B7F74; text-decoration: none; padding: 10px 14px; border-radius: 14px; background: #D7F3EF">Cambiar</a>
+    </div>
+    <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px">
+      <span style="font-size: 16px; font-weight: 800">Velocidad</span>
+      <div role="group" aria-label="Velocidad" style="display: flex; gap: 4px; padding: 4px; border-radius: 999px; background: #EAF3F2">
+        <button aria-pressed="false" style="height: 36px; padding: 0 12px; border-radius: 999px; border: 0; background: transparent; color: #0F2B2A; font-family: Nunito, system-ui, sans-serif; font-size: 14px; font-weight: 800">0,5×</button>
+        <button aria-pressed="true" style="height: 36px; padding: 0 12px; border-radius: 999px; border: 0; background: #17B3A3; color: #FFFFFF; font-family: Nunito, system-ui, sans-serif; font-size: 14px; font-weight: 900">1×</button>
+        <button aria-pressed="false" style="height: 36px; padding: 0 12px; border-radius: 999px; border: 0; background: transparent; color: #0F2B2A; font-family: Nunito, system-ui, sans-serif; font-size: 14px; font-weight: 800">1,5×</button>
+        <button aria-pressed="false" style="height: 36px; padding: 0 12px; border-radius: 999px; border: 0; background: transparent; color: #0F2B2A; font-family: Nunito, system-ui, sans-serif; font-size: 14px; font-weight: 800">2×</button>
+      </div>
+    </div>
+    <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px">
+      <span style="font-size: 16px; font-weight: 800">Encuadre</span>
+      <div role="group" aria-label="Encuadre" style="display: flex; gap: 4px; padding: 4px; border-radius: 999px; background: #EAF3F2">
+        <button aria-pressed="false" style="height: 36px; padding: 0 14px; border-radius: 999px; border: 0; background: transparent; color: #0F2B2A; font-family: Nunito, system-ui, sans-serif; font-size: 14px; font-weight: 800">Cara</button>
+        <button aria-pressed="false" style="height: 36px; padding: 0 14px; border-radius: 999px; border: 0; background: transparent; color: #0F2B2A; font-family: Nunito, system-ui, sans-serif; font-size: 14px; font-weight: 800">Torso</button>
+        <button aria-pressed="true" style="height: 36px; padding: 0 14px; border-radius: 999px; border: 0; background: #17B3A3; color: #FFFFFF; font-family: Nunito, system-ui, sans-serif; font-size: 14px; font-weight: 900">Cuerpo</button>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="privacidad" style="position: absolute; left: 16px; right: 16px; top: 452px; padding: 18px; border-radius: 28px 10px 28px 28px; background: #FFFFFF; box-shadow: 0 8px 22px rgba(15,43,42,0.08); display: flex; flex-direction: column; gap: 12px">
+    <h2 id="privacidad" style="margin: 0; font-size: 13px; font-weight: 800; color: #4E6B69; letter-spacing: 1px; text-transform: uppercase">Privacidad</h2>
+    <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+      <span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 800">Compartir estadísticas de uso</span><span style="font-size: 13px; font-weight: 700; color: #4E6B69">Nunca el texto que traduces</span></span>
+      <button role="switch" aria-checked="true" aria-label="Compartir estadísticas de uso" style="width: 56px; height: 32px; border-radius: 999px; border: 0; background: #17B3A3; position: relative">
+        <span aria-hidden="true" style="position: absolute; top: 4px; left: 28px; width: 24px; height: 24px; border-radius: 999px; background: #FFFFFF"></span>
+      </button>
+    </div>
+  </section>
+
+  <section aria-labelledby="acerca" style="position: absolute; left: 16px; right: 16px; top: 570px; padding: 18px; border-radius: 10px 28px 28px 28px; background: #D7F3EF; display: flex; align-items: center; gap: 14px">
+    <span aria-hidden="true" style="width: 52px; height: 52px; border-radius: 18px 18px 18px 6px; background: #17B3A3; display: flex; align-items: center; justify-content: center">
+      <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 12V6a1.5 1.5 0 0 1 3 0v5"></path><path d="M10 11V4.5a1.5 1.5 0 0 1 3 0V11"></path><path d="M13 11V6a1.5 1.5 0 0 1 3 0v6"></path><path d="M16 12V8a1.5 1.5 0 0 1 3 0v6.5c0 3.6-2.6 6.5-6.5 6.5S6 18.1 6 14.5V13a1.5 1.5 0 0 1 3 0"></path></svg>
+    </span>
+    <span style="flex: 1; display: flex; flex-direction: column; gap: 2px">
+      <h2 id="acerca" style="margin: 0; font-size: 16px; font-weight: 900">Maki Simi 1.0.0</h2>
+      <span style="font-size: 13px; font-weight: 700; color: #0B7F74">Catálogo dbc15dc9 · señas pendientes de validar con hablantes de LSP</span>
+    </span>
+    <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B7F74" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"></path></svg>
+  </section>
+
+  <nav aria-label="Secciones" style="position: absolute; left: 50%; bottom: 22px; transform: translateX(-50%); display: flex; flex-direction: row; align-items: center; gap: 6px; padding: 8px; border-radius: 999px; background: #FFFFFF; box-shadow: 0 14px 34px rgba(15,43,42,0.16)">
+    <a href="Main.dc.html" aria-label="Traductor" style="display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 999px; color: #0F2B2A; text-decoration: none">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1z"></path></svg>
+    </a>
+    <a href="Catalogo.dc.html" aria-label="Catálogo" style="display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 999px; color: #0F2B2A; text-decoration: none">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="2.5"></rect><rect x="13" y="4" width="7" height="7" rx="2.5"></rect><rect x="4" y="13" width="7" height="7" rx="2.5"></rect><rect x="13" y="13" width="7" height="7" rx="2.5"></rect></svg>
+    </a>
+    <a href="Ajustes.dc.html" aria-current="page" style="display: flex; align-items: center; gap: 8px; padding: 12px 18px; border-radius: 999px; background: #17B3A3; color: #FFFFFF; text-decoration: none; font-size: 15px; font-weight: 900">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path></svg>
+      <span>Ajustes</span>
+    </a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

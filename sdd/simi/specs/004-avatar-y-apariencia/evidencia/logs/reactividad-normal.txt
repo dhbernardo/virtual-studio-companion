@@ -1,0 +1,34 @@
+encuadre #1: toque en (341, 1964), círculo en f69, escenario cambia en f70 (umbral 0.02): 17 ms
+encuadre #2: toque en (138, 1964), círculo en f74, escenario cambia en f76 (umbral 0.02): 33 ms
+encuadre #3: toque en (341, 1964), círculo en f71, escenario cambia en f71 (umbral 0.02): 0 ms
+encuadre #4: toque en (138, 1964), círculo en f70, escenario cambia en f73 (umbral 0.02): 50 ms
+encuadre #5: toque en (341, 1964), círculo en f69, escenario cambia en f69 (umbral 0.02): 0 ms
+encuadre #6: toque en (138, 1964), círculo en f69, escenario cambia en f69 (umbral 0.02): 0 ms
+encuadre #7: toque en (341, 1964), círculo en f86, escenario cambia en f87 (umbral 0.02): 17 ms
+encuadre #8: toque en (138, 1964), círculo en f70, escenario cambia en f72 (umbral 0.02): 33 ms
+encuadre #9: toque en (341, 1964), círculo en f72, escenario cambia en f70 (umbral 0.02): 0 ms
+encuadre #10: toque en (138, 1964), círculo en f69, escenario cambia en f67 (umbral 0.02): 0 ms
+fondo #1: toque en (341, 1522), círculo en f74, escenario cambia en f73 (umbral 0.02): 0 ms
+fondo #2: toque en (481, 1522), círculo en f74, escenario cambia en f72 (umbral 0.02): 0 ms
+fondo #3: toque en (341, 1522), círculo en f75, escenario cambia en f75 (umbral 0.02): 0 ms
+fondo #4: toque en (481, 1522), círculo en f77, escenario cambia en f76 (umbral 0.02): 0 ms
+fondo #5: toque en (341, 1522), círculo en f74, escenario cambia en f73 (umbral 0.02): 0 ms
+fondo #6: toque en (481, 1522), círculo en f75, escenario cambia en f74 (umbral 0.02): 0 ms
+fondo #7: toque en (341, 1522), círculo en f75, escenario cambia en f75 (umbral 0.02): 0 ms
+fondo #8: toque en (481, 1522), círculo en f75, escenario cambia en f74 (umbral 0.02): 0 ms
+fondo #9: toque en (341, 1522), círculo en f73, escenario cambia en f72 (umbral 0.02): 0 ms
+fondo #10: toque en (481, 1522), círculo en f75, escenario cambia en f75 (umbral 0.02): 0 ms
+brillo #1: toque en (639, 1815), círculo en f69, escenario cambia en f67 (umbral 0.5): 0 ms
+brillo #2: toque en (540, 1815), círculo en f69, escenario cambia en f69 (umbral 0.5): 0 ms
+brillo #3: toque en (639, 1815), círculo en f69, escenario cambia en f69 (umbral 0.5): 0 ms
+brillo #4: toque en (540, 1815), círculo en f69, escenario cambia en f71 (umbral 0.5): 33 ms
+brillo #5: toque en (639, 1815), círculo en f68, escenario cambia en f70 (umbral 0.5): 33 ms
+brillo #6: toque en (540, 1815), círculo en f69, escenario cambia en f69 (umbral 0.5): 0 ms
+brillo #7: toque en (639, 1815), círculo en f69, escenario cambia en f71 (umbral 0.5): 33 ms
+brillo #8: toque en (540, 1815), círculo en f68, escenario cambia en f70 (umbral 0.5): 33 ms
+brillo #9: toque en (639, 1815), círculo en f68, escenario cambia en f71 (umbral 0.5): 50 ms
+brillo #10: toque en (540, 1815), círculo en f68, escenario cambia en f71 (umbral 0.5): 50 ms
+encuadre: [17, 33, 0, 50, 0, 0, 17, 33, 0, 0]; máximo 50 ms (10 de 10 medidos)
+fondo: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]; máximo 0 ms (10 de 10 medidos)
+brillo: [0, 0, 0, 33, 33, 0, 33, 33, 50, 50]; máximo 50 ms (10 de 10 medidos)
+show_touches restaurado: 0

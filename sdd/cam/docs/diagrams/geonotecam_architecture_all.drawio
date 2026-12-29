@@ -1,0 +1,317 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)" pages="3">
+  <diagram id="clean_arch_page" name="1. Clean Architecture Canónica">
+    <mxGraphModel dx="2002" dy="1203" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="bg" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="960" width="1600" as="geometry" />
+        </mxCell>
+        <mxCell id="main_title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;" value="&lt;div style=&quot;text-align:left;&quot;&gt;&lt;b style=&quot;font-size: 24px; color: rgb(15, 23, 42); font-family: Arial;&quot;&gt;GeoNote Cam — La Arquitectura Limpia&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 12px; color: rgb(100, 116, 139); font-family: Arial;&quot;&gt;Arquitectura Concéntrica Hexagonal (Robert C. Martin) con Puertos, Adaptadores&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="800" x="50" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ring_4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#3B82F6;strokeWidth=3;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry height="720" width="720" x="50" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="ring_3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#22C55E;strokeWidth=2.5;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry height="560" width="560" x="130" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="ring_2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#EF4444;strokeWidth=2.5;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry height="400" width="400" x="210" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="ring_1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FEF9C3;strokeColor=#CA8A04;strokeWidth=3;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry height="230" width="230" x="295" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="txt_c4_dev" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rotation=-40;fontFamily=Arial;whiteSpace=wrap;" value="&lt;div style=&#39;text-align:center;&#39;&gt;&lt;b style=&#39;font-size:12px;color:#1E3A8A;&#39;&gt;Dispositivos &amp;amp; Sensores&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:10px;color:#1E40AF;&#39;&gt;CameraX (camera2)&lt;br/&gt;OrientationSensor (SensorManager)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="210" x="100" y="216" as="geometry" />
+        </mxCell>
+        <mxCell id="txt_c4_cloud" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rotation=40;fontFamily=Arial;whiteSpace=wrap;" value="&lt;div style=&#39;text-align:center;&#39;&gt;&lt;b style=&#39;font-size:12px;color:#1E3A8A;&#39;&gt;Red &amp;amp; Cloud (GMS &amp;amp; HMS)&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:10px;color:#1E40AF;&#39;&gt;Firebase BoM &amp;bull; Huawei AGC&lt;br/&gt;Analytics &amp;bull; Crash &amp;bull; Remote Config&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="210" x="508" y="217" as="geometry" />
+        </mxCell>
+        <mxCell id="txt_c4_ui" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rotation=292;fontFamily=Arial;whiteSpace=wrap;" value="&lt;div style=&#39;text-align:center;&#39;&gt;&lt;b style=&#39;font-size:12px;color:#1E3A8A;&#39;&gt;Interfaz de Usuario (UI)&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:10px;color:#1E40AF;&#39;&gt;Jetpack Compose (Material 3)&lt;br/&gt;MainActivity &amp;bull; NavHost&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="210" x="600" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="txt_c4_db" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rotation=60;fontFamily=Arial;whiteSpace=wrap;" value="&lt;div style=&#39;text-align:center;&#39;&gt;&lt;b style=&#39;font-size:12px;color:#1E3A8A;&#39;&gt;Base de Datos &amp;amp; Storage&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:10px;color:#1E40AF;&#39;&gt;Proto DataStore &amp;bull; MediaStore API&lt;br/&gt;Canvas &amp;amp; Paint Bitmap&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="210" x="30" y="613" as="geometry" />
+        </mxCell>
+        <mxCell id="txt_c4_bot" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;whiteSpace=wrap;" value="&lt;div style=&#39;text-align:center;&#39;&gt;&lt;b style=&#39;font-size:11px;color:#1E3A8A;&#39;&gt;Inyección &amp;amp; Drivers Externos:&lt;/b&gt; &lt;span style=&#39;font-size:10px;color:#1E40AF;&#39;&gt;Koin DSL Puro (sin reflexión) &amp;bull; Fused Location (GMS &amp;bull; HMS &amp;bull; AOSP)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="220" x="295" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="txt_c3_top" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;whiteSpace=wrap;" value="&lt;div style=&#39;text-align:center;&#39;&gt;&lt;b style=&#39;font-size:12px;color:#166534;&#39;&gt;Controladores / ViewModels&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:10px;color:#15803D;&#39;&gt;CameraViewModel &amp;bull; SettingsViewModel &amp;bull; PhotoPreviewViewModel&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="45" width="320" x="250" y="236" as="geometry" />
+        </mxCell>
+        <mxCell id="txt_c3_gw" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rotation=35;fontFamily=Arial;whiteSpace=wrap;" value="&lt;div style=&#39;text-align:center;&#39;&gt;&lt;b style=&#39;font-size:11.5px;color:#166534;&#39;&gt;Puertas de Enlace (Gateways)&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:9.5px;color:#15803D;&#39;&gt;LocationRepository &amp;bull; WatermarkEngine&lt;br/&gt;PhotoStorageRepository &amp;bull; SettingsRepo&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="55" width="210" x="160" y="635" as="geometry" />
+        </mxCell>
+        <mxCell id="txt_c3_pres" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rotation=-35;fontFamily=Arial;whiteSpace=wrap;" value="&lt;div style=&#39;text-align:center;&#39;&gt;&lt;b style=&#39;font-size:11.5px;color:#166534;&#39;&gt;Presentadores (UI State)&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:9.5px;color:#15803D;&#39;&gt;CameraUiState &amp;bull; SettingsUiState&lt;br/&gt;PhotoPreviewUiState (StateFlow MVI)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="55" width="210" x="450" y="635" as="geometry" />
+        </mxCell>
+        <mxCell id="txt_c2_top" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;whiteSpace=wrap;" value="&lt;div style=&#39;text-align:center;&#39;&gt;&lt;b style=&#39;font-size:12px;color:#991B1B;&#39;&gt;Casos de Uso (Interactors Puros)&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:9.5px;color:#B91C1C;&#39;&gt;CaptureAndSavePhotoUseCase &amp;bull; SwitchCameraUseCase&lt;br/&gt;GetWatermarkConfigUseCase &amp;bull; GetPhotoDetailsUseCase&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="65" width="300" x="260" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="txt_c2_bot" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;whiteSpace=wrap;" value="&lt;div style=&#39;text-align:center;&#39;&gt;&lt;b style=&#39;font-size:11px;color:#991B1B;&#39;&gt;Reglas de la Aplicación:&lt;/b&gt; &lt;span style=&#39;font-size:9px;color:#B91C1C;&#39;&gt;Orquestación de Captura, Geocodificación y Estampado&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="285" x="267.5" y="613" as="geometry" />
+        </mxCell>
+        <mxCell id="txt_c1_core" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;whiteSpace=wrap;" value="&lt;div style=&#39;text-align:center;line-height:1.3;&#39;&gt;&lt;b style=&#39;font-size:13.5px;color:#854D0E;&#39;&gt;Entidades de Dominio&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:9.5px;color:#A16207;&#39;&gt;&lt;b&gt;WatermarkMetadata&lt;/b&gt;&lt;br/&gt;LocationCoordinates &amp;bull; LocationAddress&lt;br/&gt;CameraOrientation &amp;bull; WatermarkConfig&lt;br/&gt;CapturedPhoto &amp;bull; WatermarkedPhoto&lt;br/&gt;&lt;i&gt;(100% Kotlin JVM en :core:model)&lt;/i&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="200" x="310" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow_dep1" edge="1" parent="1" style="endArrow=classic;html=1;strokeColor=#1E3A8A;strokeWidth=2.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="55" y="490" as="sourcePoint" />
+            <mxPoint x="120" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_dep2" edge="1" parent="1" style="endArrow=classic;html=1;strokeColor=#166534;strokeWidth=2.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="135" y="490" as="sourcePoint" />
+            <mxPoint x="200" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_dep3" edge="1" parent="1" style="endArrow=classic;html=1;strokeColor=#991B1B;strokeWidth=2.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="215" y="490" as="sourcePoint" />
+            <mxPoint x="280" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="txt_dep_label" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;whiteSpace=wrap;" value="&lt;div style=&#39;text-align:center;&#39;&gt;&lt;b style=&#39;font-size:11px;color:#0F172A;&#39;&gt;Regla de Dependencia&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:9px;color:#475569;&#39;&gt;Las dependencias de código fuente&lt;br/&gt;sólo apuntan hacia adentro&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="200" x="60" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#E2E8F0;strokeWidth=1.5;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry height="245" width="730" x="820" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;" value="&lt;b style=&#39;font-size:13px;color:#0F172A;&#39;&gt;Capas y Responsabilidades Canónicas (Clean Architecture)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="25" width="600" x="835" y="102" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_sq_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FEF9C3;strokeColor=#CA8A04;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="840" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_tx_1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11.5;fontColor=#1E293B;fontFamily=Arial;whiteSpace=wrap;" value="&lt;b&gt;Reglas del negocio de la empresa (Dominio Puro):&lt;/b&gt; Entidades, Value Objects y Puertos abstractos en &lt;code&gt;:core:model&lt;/code&gt; (100% Kotlin JVM sin Android SDK)." vertex="1">
+          <mxGeometry height="28" width="650" x="875" y="133" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_sq_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#EF4444;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="840" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_tx_2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11.5;fontColor=#1E293B;fontFamily=Arial;whiteSpace=wrap;" value="&lt;b&gt;Reglas del negocio de la aplicación (Casos de Uso):&lt;/b&gt; Interactors en &lt;code&gt;:feature:*:domain&lt;/code&gt; (Orquestador &lt;code&gt;CaptureAndSavePhotoUseCase&lt;/code&gt;, Cámara, Settings)." vertex="1">
+          <mxGeometry height="28" width="650" x="875" y="173" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_sq_3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#22C55E;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="840" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_tx_3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11.5;fontColor=#1E293B;fontFamily=Arial;whiteSpace=wrap;" value="&lt;b&gt;Adaptadores de interfaz (Presentación &amp;amp; Gateways):&lt;/b&gt; ViewModels con &lt;code&gt;StateFlow&lt;/code&gt; (MVI) y adaptadores concretos en &lt;code&gt;:core:*&lt;/code&gt; implementando puertos." vertex="1">
+          <mxGeometry height="28" width="650" x="875" y="213" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_sq_4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#3B82F6;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="840" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_tx_4" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11.5;fontColor=#1E293B;fontFamily=Arial;whiteSpace=wrap;" value="&lt;b&gt;Frameworks y Controladores de dispositivos (Drivers):&lt;/b&gt; CameraX, Jetpack Compose, Fused Location (GMS/HMS/AOSP), Proto DataStore, MediaStore API, Canvas 2D, Firebase BoM, Huawei AGC, Koin DSL." vertex="1">
+          <mxGeometry height="28" width="650" x="875" y="253" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_rule_note" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10.5;fontColor=#64748B;fontFamily=Arial;whiteSpace=wrap;" value="&lt;i&gt;&lt;b&gt;Ley Inviolable:&lt;/b&gt; Ningún elemento de una capa interna puede tener conocimiento de ningún elemento de una capa externa.&lt;/i&gt;" vertex="1">
+          <mxGeometry height="25" width="650" x="875" y="295" as="geometry" />
+        </mxCell>
+        <mxCell id="dip_box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1.5;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry height="285" width="730" x="820" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="dip_header" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;" value="&lt;b style=&#39;font-size:13px;color:#0F172A;&#39;&gt;Flujo de Control vs Inversión de Dependencias (DIP) en GeoNote Cam&lt;/b&gt;" vertex="1">
+          <mxGeometry height="25" width="650" x="835" y="363" as="geometry" />
+        </mxCell>
+        <mxCell id="dip_pres" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#22C55E;strokeWidth=2;fontFamily=Arial;" value="&lt;div style=&#39;text-align:center;&#39;&gt;&lt;b style=&#39;font-size:12px;color:#166534;&#39;&gt;Presentador&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:10px;color:#15803D;&#39;&gt;CameraViewModel /&lt;br/&gt;CameraUiState (Flow)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="65" width="170" x="860" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="dip_out_p" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#EF4444;strokeWidth=2;fontFamily=Arial;" value="&lt;div style=&#39;text-align:center;&#39;&gt;&lt;span style=&#39;font-size:9.5px;color:#991B1B;&#39;&gt;&amp;lt;interfaz&amp;gt;&lt;/span&gt;&lt;br/&gt;&lt;b style=&#39;font-size:11.5px;color:#991B1B;&#39;&gt;Caso de uso Respuesta&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:9.5px;color:#B91C1C;&#39;&gt;Output Port (AppResult&amp;lt;T&amp;gt;)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="65" width="190" x="1090" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="dip_inter" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#EF4444;strokeWidth=2;fontFamily=Arial;" value="&lt;div style=&#39;text-align:center;&#39;&gt;&lt;b style=&#39;font-size:12px;color:#991B1B;&#39;&gt;Caso de uso&lt;br/&gt;Medio de comunicación&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:10px;color:#B91C1C;&#39;&gt;CaptureAndSavePhotoUseCase&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="65" width="190" x="1090" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="dip_ctrl_box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#22C55E;strokeWidth=2;fontFamily=Arial;" value="&lt;div style=&#39;text-align:center;&#39;&gt;&lt;b style=&#39;font-size:12px;color:#166534;&#39;&gt;Controlador&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:10px;color:#15803D;&#39;&gt;CameraViewModel&lt;br/&gt;(Eventos MVI / Intent)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="65" width="170" x="860" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="dip_in_p" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#EF4444;strokeWidth=2;fontFamily=Arial;" value="&lt;div style=&#39;text-align:center;&#39;&gt;&lt;span style=&#39;font-size:9.5px;color:#991B1B;&#39;&gt;&amp;lt;interfaz&amp;gt;&lt;/span&gt;&lt;br/&gt;&lt;b style=&#39;font-size:11.5px;color:#991B1B;&#39;&gt;Caso de uso Parámetros&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:9.5px;color:#B91C1C;&#39;&gt;Input Port (CapturePhoto)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="65" width="190" x="1090" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="arr_dip_1" edge="1" parent="1" source="dip_pres" style="endArrow=block;endFill=0;html=1;strokeColor=#166534;strokeWidth=2;" target="dip_out_p" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr_dip_2" edge="1" parent="1" source="dip_inter" style="endArrow=classic;html=1;strokeColor=#991B1B;strokeWidth=2;" target="dip_out_p" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr_dip_3" edge="1" parent="1" source="dip_inter" style="endArrow=block;endFill=0;html=1;strokeColor=#991B1B;strokeWidth=2;" target="dip_in_p" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr_dip_4" edge="1" parent="1" source="dip_ctrl_box" style="endArrow=classic;html=1;strokeColor=#166534;strokeWidth=2;" target="dip_in_p" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr_curv" edge="1" parent="1" source="dip_ctrl_box" style="endArrow=classic;html=1;strokeColor=#0F172A;strokeWidth=2;curved=1;" target="dip_pres" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_flujo" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;whiteSpace=wrap;" value="&lt;div style=&#39;text-align:center;&#39;&gt;&lt;b style=&#39;font-size:10.5px;color:#0F172A;&#39;&gt;Flujo de control&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:9px;color:#64748B;&#39;&gt;(Desacoplado vía Corrutinas &amp;amp; Flow)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="45" width="210" x="1310" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="dip_expl_txt" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#E2E8F0;fontFamily=Arial;" value="&lt;div style=&#39;font-size:10.5px;color:#334155;line-height:1.4;padding:6px;&#39;&gt;&lt;b&gt;Inversión de Control Garantizada:&lt;/b&gt; El &lt;i&gt;Caso de Uso Interactor&lt;/i&gt; nunca conoce al &lt;i&gt;Presentador&lt;/i&gt; ni al &lt;i&gt;ViewModel&lt;/i&gt;. Emite resultados mediante el puerto abstracto &lt;code&gt;AppResult&amp;lt;T&amp;gt;&lt;/code&gt;, cruzando los límites de la arquitectura sin violar la regla de dependencia.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="95" width="235" x="1295" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="iso_card" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1.5;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry height="240" width="730" x="820" y="655" as="geometry" />
+        </mxCell>
+        <mxCell id="iso_card_title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;" value="&lt;b style=&#39;font-size:13px;color:#0F172A;&#39;&gt;Cumplimiento de Calidad del Software &amp;mdash; Norma ISO/IEC 25010&lt;/b&gt;" vertex="1">
+          <mxGeometry height="25" width="650" x="835" y="663" as="geometry" />
+        </mxCell>
+        <mxCell id="iso_card_body" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontFamily=Arial;whiteSpace=wrap;" value="&lt;div style=&#39;font-size:11px;color:#334155;line-height:1.5;padding:4px;&#39;&gt;&amp;bull; &lt;b&gt;Mantenibilidad (Modularidad &amp;amp; Reusabilidad):&lt;/b&gt; Aislamiento absoluto de &lt;code&gt;:core:model&lt;/code&gt; (100% JVM sin dependencias de Android). Modificaciones de drivers de cámara o base de datos no impactan el negocio.&lt;br/&gt;&amp;bull; &lt;b&gt;Testabilidad:&lt;/b&gt; 100% de la suite de pruebas unitarias (casos de uso, viewmodels y repositorios) se ejecuta en milisegundos usando Fakes en memoria y Turbine en &lt;code&gt;:core:testing&lt;/code&gt;.&lt;br/&gt;&amp;bull; &lt;b&gt;Eficiencia de Desempeño:&lt;/b&gt; Procesamiento matricial intensivo en &lt;code&gt;Dispatchers.Default&lt;/code&gt;; I/O y geocodificación en &lt;code&gt;Dispatchers.IO&lt;/code&gt;; Cero bloqueos en el hilo de UI (60/120 FPS fluidos).&lt;br/&gt;&amp;bull; &lt;b&gt;Fiabilidad (Tolerancia a Fallos):&lt;/b&gt; Degradación resiliente a coordenadas Lat/Lon si el Geocoder offline falla; almacenamiento privado de respaldo si MediaStore falla.&lt;br/&gt;&amp;bull; &lt;b&gt;Seguridad:&lt;/b&gt; Estampado indeleble directamente en los píxeles del Bitmap en segundo plano (imposible de alterar mediante edición superficial de metadatos EXIF).&lt;/div&gt;" vertex="1">
+          <mxGeometry height="195" width="700" x="835" y="690" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="multimodule_page" name="2. Topología Multimódulo">
+    <mxGraphModel dx="2002" dy="1203" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="bg" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="1040" width="1600" as="geometry" />
+        </mxCell>
+        <mxCell id="mm_head" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;" value="&lt;div style=&#39;text-align:left;&#39;&gt;&lt;b style=&#39;font-size:24px;color:#0F172A;font-family:Arial;&#39;&gt;GeoNote Cam &amp;mdash; Topología Multimódulo Gradle&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:12px;color:#64748B;font-family:Arial;&#39;&gt;11 Módulos Altamente Cohesionados, Convention Plugins en build-logic y Norma ISO/IEC 25010&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="850" x="50" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="layer_app" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#3B82F6;strokeWidth=2;align=left;verticalAlign=top;fontFamily=Arial;" value="&lt;div style=&#39;text-align:left;padding:10px;line-height:1.45;&#39;&gt;&lt;b style=&#39;font-size:16px;color:#1E3A8A;&#39;&gt;Nivel 1: :app (Composition Root &amp;amp; Orquestador Central de la Aplicación)&lt;/b&gt;&lt;div style=&#39;font-size:12.5px;margin-top:6px;color:#0F172A;&#39;&gt;&amp;bull; &lt;b&gt;GeoNoteCamApplication:&lt;/b&gt; Punto único de inicialización con Koin DSL (&lt;code&gt;appModule&lt;/code&gt;, &lt;code&gt;cameraModule&lt;/code&gt;, &lt;code&gt;settingsModule&lt;/code&gt;, &lt;code&gt;galleryModule&lt;/code&gt;, &lt;code&gt;coreModules&lt;/code&gt;) sin reflexión ni procesadores de anotaciones.&lt;br/&gt;&amp;bull; &lt;b&gt;MainActivity &amp;amp; NavHost:&lt;/b&gt; Grafo de navegación Compose desacoplado; orquestación de permisos just-in-time de cámara y ubicación.&lt;br/&gt;&amp;bull; &lt;b&gt;Product Flavors &amp;amp; Signing:&lt;/b&gt; 2 dimensiones ortogonales (&lt;code&gt;environment&lt;/code&gt;: dev/qa/prod &amp;bull; &lt;code&gt;services&lt;/code&gt;: gms/hms) generando 6 variantes optimizadas con R8 para Google Play Store y Huawei AppGallery.&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="125" width="1500" x="50" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="layer_feat_bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;strokeWidth=1.5;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry height="165" width="1500" x="50" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="layer_feat_lbl" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;" value="&lt;b style=&#39;font-size:14.5px;color:#334155;&#39;&gt;Nivel 2: Módulos Feature &amp;mdash; Presentación UI (Jetpack Compose &amp;bull; Material 3 &amp;bull; MVI StateFlow)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="25" width="900" x="70" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="feat_cam" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#3B82F6;strokeWidth=1.8;align=left;verticalAlign=top;fontFamily=Arial;" value="&lt;div style=&#39;text-align:left;padding:8px;line-height:1.35;&#39;&gt;&lt;b style=&#39;font-size:14px;color:#1E293B;&#39;&gt;:feature:camera:presentation&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:12px;color:#475569;&#39;&gt;&lt;b&gt;CameraScreen &amp;amp; CameraViewModel&lt;/b&gt;&lt;/span&gt;&lt;div style=&#39;font-size:11px;color:#334155;margin-top:4px;&#39;&gt;&amp;bull; Visor en vivo CameraX y Watermark Overlay.&lt;br/&gt;&amp;bull; Controles de Flash, Zoom y Orientación física.&lt;br/&gt;&amp;bull; MVI StateFlow reactivo sin bloqueo de UI.&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="115" width="460" x="70" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="feat_sett" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#3B82F6;strokeWidth=1.8;align=left;verticalAlign=top;fontFamily=Arial;" value="&lt;div style=&#39;text-align:left;padding:8px;line-height:1.35;&#39;&gt;&lt;b style=&#39;font-size:14px;color:#1E293B;&#39;&gt;:feature:settings:presentation&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:12px;color:#475569;&#39;&gt;&lt;b&gt;SettingsScreen &amp;amp; SettingsViewModel&lt;/b&gt;&lt;/span&gt;&lt;div style=&#39;font-size:11px;color:#334155;margin-top:4px;&#39;&gt;&amp;bull; Configuración de marca de agua y tipografía.&lt;br/&gt;&amp;bull; Selección de posición (Top, Bottom, etc.).&lt;br/&gt;&amp;bull; Modos de fecha/hora, GPS y notas personalizadas.&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="115" width="460" x="570" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="feat_gal" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#3B82F6;strokeWidth=1.8;align=left;verticalAlign=top;fontFamily=Arial;" value="&lt;div style=&#39;text-align:left;padding:8px;line-height:1.35;&#39;&gt;&lt;b style=&#39;font-size:14px;color:#1E293B;&#39;&gt;:feature:gallery:presentation&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:12px;color:#475569;&#39;&gt;&lt;b&gt;PhotoPreviewScreen &amp;amp; PhotoPreviewViewModel&lt;/b&gt;&lt;/span&gt;&lt;div style=&#39;font-size:11px;color:#334155;margin-top:4px;&#39;&gt;&amp;bull; Visualización inmersiva de fotografía capturada.&lt;br/&gt;&amp;bull; Ficha técnica de metadatos estampados.&lt;br/&gt;&amp;bull; Gestión de borrado seguro con confirmación.&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="115" width="460" x="1070" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="arr_app_down" edge="1" parent="1" source="layer_app" style="endArrow=classic;html=1;strokeColor=#3B82F6;strokeWidth=2.5;" target="layer_feat_bg" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="layer_uc_bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#EF4444;strokeWidth=2;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry height="165" width="1500" x="50" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="layer_uc_lbl" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;" value="&lt;b style=&#39;font-size:14.5px;color:#991B1B;&#39;&gt;Nivel 3: Módulos Feature &amp;mdash; Dominio de Aplicación (Casos de Uso &amp;bull; 100% Kotlin JVM sin Android SDK)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="25" width="950" x="70" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_cam_box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#EF4444;strokeWidth=1.5;align=left;verticalAlign=top;fontFamily=Arial;" value="&lt;div style=&#39;text-align:left;padding:8px;line-height:1.35;&#39;&gt;&lt;b style=&#39;font-size:13.5px;color:#991B1B;&#39;&gt;:feature:camera:domain&lt;/b&gt;&lt;br/&gt;&lt;div style=&#39;font-size:11px;color:#7F1D1D;margin-top:4px;&#39;&gt;&amp;bull; &lt;b&gt;CaptureAndSavePhotoUseCase:&lt;/b&gt; Orquestador del pipeline.&lt;br/&gt;&amp;bull; &lt;b&gt;SwitchCameraUseCase:&lt;/b&gt; Alternancia de lentes.&lt;br/&gt;&amp;bull; &lt;b&gt;SetFlashModeUseCase &amp;bull; ObserveOrientationUseCase.&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="115" width="460" x="70" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_sett_box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#EF4444;strokeWidth=1.5;align=left;verticalAlign=top;fontFamily=Arial;" value="&lt;div style=&#39;text-align:left;padding:8px;line-height:1.35;&#39;&gt;&lt;b style=&#39;font-size:13.5px;color:#991B1B;&#39;&gt;:feature:settings:domain&lt;/b&gt;&lt;br/&gt;&lt;div style=&#39;font-size:11px;color:#7F1D1D;margin-top:4px;&#39;&gt;&amp;bull; &lt;b&gt;GetWatermarkConfigUseCase:&lt;/b&gt; Lectura de config.&lt;br/&gt;&amp;bull; &lt;b&gt;UpdateWatermarkConfigUseCase:&lt;/b&gt; Persistencia.&lt;br/&gt;&amp;bull; &lt;b&gt;ResetWatermarkConfigUseCase:&lt;/b&gt; Restauración.&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="115" width="460" x="570" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_gal_box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#EF4444;strokeWidth=1.5;align=left;verticalAlign=top;fontFamily=Arial;" value="&lt;div style=&#39;text-align:left;padding:8px;line-height:1.35;&#39;&gt;&lt;b style=&#39;font-size:13.5px;color:#991B1B;&#39;&gt;:feature:gallery:domain&lt;/b&gt;&lt;br/&gt;&lt;div style=&#39;font-size:11px;color:#7F1D1D;margin-top:4px;&#39;&gt;&amp;bull; &lt;b&gt;GetPhotoDetailsUseCase:&lt;/b&gt; Metadatos completos.&lt;br/&gt;&amp;bull; &lt;b&gt;DeletePhotoUseCase:&lt;/b&gt; Eliminación en storage.&lt;br/&gt;&amp;bull; Mapeo a modelos inmutables de UI.&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="115" width="460" x="1070" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="arr_feat_down" edge="1" parent="1" source="layer_feat_bg" style="endArrow=classic;html=1;strokeColor=#94A3B8;strokeWidth=2.5;" target="layer_uc_bg" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="core_hw" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#22C55E;strokeWidth=2;align=left;verticalAlign=top;fontFamily=Arial;" value="&lt;div style=&#39;text-align:left;padding:10px;line-height:1.45;&#39;&gt;&lt;b style=&#39;font-size:14px;color:#1E3A8A;&#39;&gt;Adaptadores Hardware (:core:*)&lt;/b&gt;&lt;div style=&#39;font-size:11.5px;color:#0F172A;margin-top:6px;&#39;&gt;&amp;bull; &lt;b&gt;:core:camera:&lt;/b&gt; CameraX (&lt;code&gt;camera2&lt;/code&gt;) &amp;bull; SensorManager de rotación física continua (0&amp;deg;, 90&amp;deg;, 180&amp;deg;, 270&amp;deg;).&lt;br/&gt;&amp;bull; &lt;b&gt;:core:location:&lt;/b&gt; Cascada resiliente: Fused GMS &amp;rarr; Fused HMS &amp;rarr; AOSP LocationManager + Geocoder nativo con fallback a Lat/Lon.&lt;br/&gt;&amp;bull; &lt;b&gt;:core:watermark:&lt;/b&gt; Motor matricial Canvas &amp;amp; Paint sobre Bitmap ejecutado en &lt;code&gt;Dispatchers.Default&lt;/code&gt;.&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="300" x="50" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="core_model" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF9C3;strokeColor=#CA8A04;strokeWidth=2.5;align=left;verticalAlign=top;fontFamily=Arial;" value="&lt;div style=&#39;text-align:left;padding:10px;line-height:1.45;&#39;&gt;&lt;b style=&#39;font-size:15px;color:#854D0E;&#39;&gt;Nivel 4: :core:model (Corazón Universal del Sistema &amp;mdash; 100% Kotlin JVM)&lt;/b&gt;&lt;div style=&#39;font-size:11.5px;color:#713F12;margin-top:6px;&#39;&gt;&amp;bull; &lt;b&gt;Aislamiento Absoluto:&lt;/b&gt; Cero dependencias de Android SDK, UI, Play Services o Firebase.&lt;br/&gt;&amp;bull; &lt;b&gt;Entidades y Value Objects:&lt;/b&gt; &lt;code&gt;WatermarkMetadata&lt;/code&gt;, &lt;code&gt;LocationCoordinates&lt;/code&gt;, &lt;code&gt;LocationAddress&lt;/code&gt;, &lt;code&gt;CameraOrientation&lt;/code&gt;, &lt;code&gt;WatermarkConfig&lt;/code&gt;, &lt;code&gt;CapturedPhoto&lt;/code&gt;, &lt;code&gt;WatermarkedPhoto&lt;/code&gt;, &lt;code&gt;SavedPhoto&lt;/code&gt;, &lt;code&gt;AppResult&amp;lt;T&amp;gt;&lt;/code&gt;.&lt;br/&gt;&amp;bull; &lt;b&gt;Puertos Abstractos (Interfaces):&lt;/b&gt; &lt;code&gt;CameraRepository&lt;/code&gt;, &lt;code&gt;OrientationSensorPort&lt;/code&gt;, &lt;code&gt;LocationRepository&lt;/code&gt;, &lt;code&gt;WatermarkEngine&lt;/code&gt;, &lt;code&gt;PhotoStorageRepository&lt;/code&gt;, &lt;code&gt;SettingsRepository&lt;/code&gt;, &lt;code&gt;AnalyticsTracker&lt;/code&gt;, &lt;code&gt;CrashReporter&lt;/code&gt;.&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="520" x="540" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="core_serv" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#22C55E;strokeWidth=2;align=left;verticalAlign=top;fontFamily=Arial;" value="&lt;div style=&#39;text-align:left;padding:10px;line-height:1.45;&#39;&gt;&lt;b style=&#39;font-size:14px;color:#1E3A8A;&#39;&gt;Persistencia, Cloud &amp;amp; Base (:core:*)&lt;/b&gt;&lt;div style=&#39;font-size:11.5px;color:#0F172A;margin-top:6px;&#39;&gt;&amp;bull; &lt;b&gt;:core:storage:&lt;/b&gt; MediaStore API (&lt;code&gt;DCIM/Camera&lt;/code&gt;) &amp;bull; Inyección EXIF &lt;code&gt;TAG_GPS_ALTITUDE&lt;/code&gt; &amp;bull; Fallback privado.&lt;br/&gt;&amp;bull; &lt;b&gt;:core:datastore:&lt;/b&gt; Proto DataStore con esquemas &lt;code&gt;.proto&lt;/code&gt; tipados inmutables.&lt;br/&gt;&amp;bull; &lt;b&gt;:core:telemetry:&lt;/b&gt; Soporte Dual: GMS (Firebase BoM) y HMS (Huawei HiAnalytics, AGC Crash &amp;amp; Remote Config).&lt;br/&gt;&amp;bull; &lt;b&gt;:core:designsystem, :core:ui, :core:common, :core:testing&lt;/b&gt; (Fakes en memoria).&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="300" x="1250" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="arr_uc_down" edge="1" parent="1" source="layer_uc_bg" style="endArrow=classic;html=1;strokeColor=#EF4444;strokeWidth=2.5;" target="core_model" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr_hw_to_model" edge="1" parent="1" source="core_hw" style="endArrow=block;dashed=1;endFill=0;html=1;strokeColor=#166534;strokeWidth=2;fontFamily=Arial;fontSize=10;" target="core_model" value="Implementa Puertos">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr_serv_to_model" edge="1" parent="1" source="core_serv" style="endArrow=block;dashed=1;endFill=0;html=1;strokeColor=#166534;strokeWidth=2;fontFamily=Arial;fontSize=10;" target="core_model" value="Implementa Puertos">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bld_banner" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#CBD5E1;fontFamily=Arial;" value="&lt;div style=&#39;text-align:center;padding:6px;&#39;&gt;&lt;b style=&#39;font-size:12.5px;color:#0F172A;&#39;&gt;build-logic: Convention Plugins Gradle Reutilizables en Kotlin DSL (gradle/libs.versions.toml)&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:11px;color:#475569;&#39;&gt;&lt;code&gt;geonotecam.android.application&lt;/code&gt; &amp;bull; &lt;code&gt;geonotecam.android.library&lt;/code&gt; &amp;bull; &lt;code&gt;geonotecam.android.library.services&lt;/code&gt; &amp;bull; &lt;code&gt;geonotecam.android.feature&lt;/code&gt; &amp;bull; &lt;code&gt;geonotecam.android.compose&lt;/code&gt; &amp;bull; &lt;code&gt;geonotecam.android.koin&lt;/code&gt; &amp;bull; &lt;code&gt;geonotecam.jvm.library&lt;/code&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="1500" x="50" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="mm_foot" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#94A3B8;fontFamily=Arial;" value="&lt;div style=&quot;text-align:center;padding:6px;&quot;&gt;&lt;span style=&quot;font-size: 11px; color: rgb(51, 65, 85);&quot;&gt;El núcleo de negocio (&lt;code&gt;:core:model&lt;/code&gt;) es 100% agnóstico a la plataforma. Toda prueba unitaria corre en milisegundos en la JVM sin emuladores, con Fakes en memoria en &lt;code&gt;:core:testing&lt;/code&gt;.&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="1500" x="50" y="935" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="pipeline_page" name="3. Pipeline Asíncrono de Captura">
+    <mxGraphModel dx="2402" dy="1444" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="bg" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="810" width="1600" as="geometry" />
+        </mxCell>
+        <mxCell id="pipe_head" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;" value="&lt;div style=&quot;text-align:left;&quot;&gt;&lt;b style=&quot;font-size: 24px; color: rgb(15, 23, 42); font-family: Arial;&quot;&gt;GeoNote Cam — Pipeline Asíncrono de Captura y Estampado&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 12px; color: rgb(100, 116, 139); font-family: Arial;&quot;&gt;Orquestación de CaptureAndSavePhotoUseCase • Kotlin Coroutines • Resiliencia y Fallbacks&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="900" x="50" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#EF4444;strokeWidth=2;align=left;verticalAlign=top;fontFamily=Arial;" value="&lt;div style=&#39;text-align:left;padding:8px;line-height:1.45;&#39;&gt;&lt;div style=&#39;border-bottom:2px solid #EF4444;padding-bottom:4px;margin-bottom:8px;&#39;&gt;&lt;b style=&#39;font-size:14px;color:#991B1B;&#39;&gt;Fase 1: Disparo &amp;amp; Sensor&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:11px;color:#DC2626;&#39;&gt;&lt;b&gt;Hilo UI &amp;bull; Dispatchers.Main&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&#39;font-size:11.5px;color:#1E293B;&#39;&gt;&amp;bull; &lt;b&gt;Gatillado de Obturador:&lt;/b&gt; Usuario pulsa en &lt;code&gt;CameraScreen&lt;/code&gt;.&lt;br/&gt;&amp;bull; &lt;b&gt;Feedback Háptico:&lt;/b&gt; Vibración sutil inmediata (&lt;code&gt;HapticFeedbackType&lt;/code&gt;).&lt;br/&gt;&amp;bull; &lt;b&gt;Lectura de Orientación Física:&lt;/b&gt; Muestreo instantáneo del sensor vía &lt;code&gt;OrientationSensorPort&lt;/code&gt; (0&amp;deg;, 90&amp;deg;, 180&amp;deg;, 270&amp;deg;).&lt;br/&gt;&amp;bull; &lt;b&gt;Petición a CameraX:&lt;/b&gt; Delegación asíncrona a &lt;code&gt;CameraRepository.takePicture()&lt;/code&gt;.&lt;br/&gt;&amp;bull; &lt;b&gt;Resultado:&lt;/b&gt; Emisión de &lt;code&gt;CapturedPhoto&lt;/code&gt; con bytes crudos y ángulo de rotación exacto.&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="310" width="280" x="50" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#3B82F6;strokeWidth=2;align=left;verticalAlign=top;fontFamily=Arial;" value="&lt;div style=&#39;text-align:left;padding:8px;line-height:1.45;&#39;&gt;&lt;div style=&#39;border-bottom:2px solid #3B82F6;padding-bottom:4px;margin-bottom:8px;&#39;&gt;&lt;b style=&#39;font-size:14px;color:#1E3A8A;&#39;&gt;Fase 2: Contexto GPS &amp;amp; Config&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:11px;color:#2563EB;&#39;&gt;&lt;b&gt;Hilo I/O &amp;bull; Dispatchers.IO&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&#39;font-size:11.5px;color:#1E293B;&#39;&gt;&amp;bull; &lt;b&gt;Concurrencia Asíncrona:&lt;/b&gt; Ejecución en paralelo con &lt;code&gt;async/await&lt;/code&gt;.&lt;br/&gt;&amp;bull; &lt;b&gt;Preferencias DataStore:&lt;/b&gt; Lectura tipada de &lt;code&gt;WatermarkConfig&lt;/code&gt; (fecha, notas, posición).&lt;br/&gt;&amp;bull; &lt;b&gt;GPS Location:&lt;/b&gt; Consulta en cascada Fused GMS / Fused HMS / AOSP con altitud.&lt;br/&gt;&amp;bull; &lt;b&gt;Geocodificación Inversa:&lt;/b&gt; Resolución de dirección calle/ciudad mediante &lt;code&gt;Geocoder&lt;/code&gt;.&lt;br/&gt;&lt;br/&gt;&lt;div style=&#39;background:#EFF6FF;padding:6px;border-left:3px solid #3B82F6;border-radius:4px;font-size:10.5px;color:#1E40AF;&#39;&gt;&lt;b&gt;Resiliencia:&lt;/b&gt; Si Geocoder falla o no hay internet, degrada en milisegundos a Lat/Lon sin arrojar excepción.&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="310" width="280" x="355" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#8B5CF6;strokeWidth=2;align=left;verticalAlign=top;fontFamily=Arial;" value="&lt;div style=&#39;text-align:left;padding:8px;line-height:1.45;&#39;&gt;&lt;div style=&#39;border-bottom:2px solid #8B5CF6;padding-bottom:4px;margin-bottom:8px;&#39;&gt;&lt;b style=&#39;font-size:14px;color:#5B21B6;&#39;&gt;Fase 3: Renderizado 2D&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:11px;color:#7C3AED;&#39;&gt;&lt;b&gt;Hilo CPU &amp;bull; Dispatchers.Default&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&#39;font-size:11.5px;color:#1E293B;&#39;&gt;&amp;bull; &lt;b&gt;Ensamblado de Metadatos:&lt;/b&gt; Creación del value object inmutable &lt;code&gt;WatermarkMetadata&lt;/code&gt;.&lt;br/&gt;&amp;bull; &lt;b&gt;Escala Proporcional:&lt;/b&gt; &lt;code&gt;WatermarkLayoutMath&lt;/code&gt; calcula tamaño de fuentes y padding según megapíxeles (12, 48, 108 MP).&lt;br/&gt;&amp;bull; &lt;b&gt;Dibujo Matricial:&lt;/b&gt; &lt;code&gt;android.graphics.Canvas&lt;/code&gt; y &lt;code&gt;Paint&lt;/code&gt; sobre &lt;code&gt;Bitmap&lt;/code&gt; en segundo plano.&lt;br/&gt;&amp;bull; &lt;b&gt;Inmutabilidad:&lt;/b&gt; Estampado indeleble directamente sobre los píxeles (cero riesgo de edición EXIF).&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="310" width="280" x="660" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#059669;strokeWidth=2;align=left;verticalAlign=top;fontFamily=Arial;" value="&lt;div style=&#39;text-align:left;padding:8px;line-height:1.45;&#39;&gt;&lt;div style=&#39;border-bottom:2px solid #059669;padding-bottom:4px;margin-bottom:8px;&#39;&gt;&lt;b style=&#39;font-size:14px;color:#065F46;&#39;&gt;Fase 4: Persistencia &amp;amp; EXIF&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:11px;color:#10B981;&#39;&gt;&lt;b&gt;Hilo I/O &amp;bull; Dispatchers.IO&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&#39;font-size:11.5px;color:#1E293B;&#39;&gt;&amp;bull; &lt;b&gt;Compresión Bitmap:&lt;/b&gt; Codificación JPEG con compresión óptima de calidad.&lt;br/&gt;&amp;bull; &lt;b&gt;MediaStore API:&lt;/b&gt; Inserción en directorio público oficial &lt;code&gt;DCIM/Camera&lt;/code&gt;.&lt;br/&gt;&amp;bull; &lt;b&gt;Cabeceras EXIF:&lt;/b&gt; Inyección de metadatos GPS (&lt;code&gt;TAG_GPS_ALTITUDE&lt;/code&gt;, lat, lon).&lt;br/&gt;&lt;br/&gt;&lt;div style=&#39;background:#ECFDF5;padding:6px;border-left:3px solid #10B981;border-radius:4px;font-size:10.5px;color:#065F46;&#39;&gt;&lt;b&gt;Resiliencia:&lt;/b&gt; Si MediaStore falla, graba en almacenamiento privado (&lt;code&gt;getExternalFilesDir&lt;/code&gt;) garantizando que no se pierda la foto.&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="310" width="280" x="965" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D97706;strokeWidth=2;align=left;verticalAlign=top;fontFamily=Arial;" value="&lt;div style=&#39;text-align:left;padding:8px;line-height:1.45;&#39;&gt;&lt;div style=&#39;border-bottom:2px solid #D97706;padding-bottom:4px;margin-bottom:8px;&#39;&gt;&lt;b style=&#39;font-size:14px;color:#92400E;&#39;&gt;Fase 5: UI &amp;amp; Telemetría&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:11px;color:#F59E0B;&#39;&gt;&lt;b&gt;Main &amp;bull; CrashReporter &amp;bull; Analytics&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&#39;font-size:11.5px;color:#1E293B;&#39;&gt;&amp;bull; &lt;b&gt;Retorno Tipado:&lt;/b&gt; &lt;code&gt;AppResult.Success(SavedPhoto)&lt;/code&gt; entregado al ViewModel.&lt;br/&gt;&amp;bull; &lt;b&gt;Actualización de UI:&lt;/b&gt; Miniatura de galería reactiva en &lt;code&gt;CameraUiState&lt;/code&gt; en milisegundos.&lt;br/&gt;&amp;bull; &lt;b&gt;Telemetría Cloud:&lt;/b&gt; Registro asíncrono de evento &lt;code&gt;photo_captured&lt;/code&gt; en Analytics (Firebase / HiAnalytics).&lt;br/&gt;&amp;bull; &lt;b&gt;Observabilidad:&lt;/b&gt; Registro de degradaciones en Crash Reporter (Crashlytics / AGC Crash) si ocurrió fallback.&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="310" width="280" x="1270" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="arr_1_2" edge="1" parent="1" source="p1" style="endArrow=classic;html=1;strokeColor=#0F172A;strokeWidth=2.5;" target="p2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr_2_3" edge="1" parent="1" source="p2" style="endArrow=classic;html=1;strokeColor=#0F172A;strokeWidth=2.5;" target="p3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr_3_4" edge="1" parent="1" source="p3" style="endArrow=classic;html=1;strokeColor=#0F172A;strokeWidth=2.5;" target="p4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr_4_5" edge="1" parent="1" source="p4" style="endArrow=classic;html=1;strokeColor=#0F172A;strokeWidth=2.5;" target="p5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="swim_bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1.5;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry height="110" width="1500" x="50" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="swim_lbl" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;" value="&lt;b style=&#39;font-size:13.5px;color:#0F172A;&#39;&gt;Gestión de Concurrencia con Kotlin Coroutines &amp;bull; Aislamiento de Hilos&lt;/b&gt;" vertex="1">
+          <mxGeometry height="25" width="700" x="70" y="438" as="geometry" />
+        </mxCell>
+        <mxCell id="th_main" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#EF4444;strokeWidth=1.5;fontFamily=Arial;" value="&lt;div style=&#39;text-align:center;padding:6px;&#39;&gt;&lt;b style=&#39;font-size:12px;color:#991B1B;&#39;&gt;Dispatchers.Main (UI Thread)&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:10.5px;color:#7F1D1D;&#39;&gt;Interacción Compose, hápticos y actualización de miniatura a 60/120 FPS fluidos. Cero congelamiento.&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="58" width="460" x="70" y="468" as="geometry" />
+        </mxCell>
+        <mxCell id="th_def" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDE9FE;strokeColor=#8B5CF6;strokeWidth=1.5;fontFamily=Arial;" value="&lt;div style=&#39;text-align:center;padding:6px;&#39;&gt;&lt;b style=&#39;font-size:12px;color:#5B21B6;&#39;&gt;Dispatchers.Default (CPU Pool)&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:10.5px;color:#4C1D95;&#39;&gt;Cálculos matemáticos, dibujo matricial con Canvas y Paint sobre Bitmap de alta resolución.&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="58" width="460" x="570" y="468" as="geometry" />
+        </mxCell>
+        <mxCell id="th_io" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#3B82F6;strokeWidth=1.5;fontFamily=Arial;" value="&lt;div style=&#39;text-align:center;padding:6px;&#39;&gt;&lt;b style=&#39;font-size:12px;color:#1E3A8A;&#39;&gt;Dispatchers.IO (I/O Pool)&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:10.5px;color:#1E40AF;&#39;&gt;I/O de disco y red: Proto DataStore, MediaStore API, Geocoder inverso y Telemetría Cloud (Firebase / AGC).&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="58" width="460" x="1070" y="468" as="geometry" />
+        </mxCell>
+        <mxCell id="res_bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#10B981;strokeWidth=1.5;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry height="150" width="1500" x="50" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="res_lbl" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;" value="&lt;b style=&#39;font-size:13.5px;color:#065F46;&#39;&gt;Matriz de Resiliencia y Tolerancia a Fallos (Norma ISO/IEC 25010 &amp;mdash; Fiabilidad Extrema)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="25" width="800" x="70" y="563" as="geometry" />
+        </mxCell>
+        <mxCell id="res_1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#10B981;strokeWidth=1.2;align=left;verticalAlign=top;fontFamily=Arial;" value="&lt;div style=&#39;text-align:left;padding:6px;line-height:1.4;&#39;&gt;&lt;b style=&#39;font-size:12px;color:#065F46;&#39;&gt;Fallback 1: Geocodificación&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:11px;color:#047857;&#39;&gt;Si &lt;code&gt;Geocoder&lt;/code&gt; lanza excepción por falta de conectividad o timeout, el sistema estampa automáticamente las coordenadas Latitud/Longitud sin abortar la captura.&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="95" width="460" x="70" y="593" as="geometry" />
+        </mxCell>
+        <mxCell id="res_2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#10B981;strokeWidth=1.2;align=left;verticalAlign=top;fontFamily=Arial;" value="&lt;div style=&#39;text-align:left;padding:6px;line-height:1.4;&#39;&gt;&lt;b style=&#39;font-size:12px;color:#065F46;&#39;&gt;Fallback 2: Persistencia de Foto&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:11px;color:#047857;&#39;&gt;Si &lt;code&gt;MediaStore API&lt;/code&gt; rechaza la escritura por cuotas o almacenamiento compartido, el repositorio graba inmediatamente en almacenamiento privado (&lt;code&gt;getExternalFilesDir&lt;/code&gt;).&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="95" width="460" x="570" y="593" as="geometry" />
+        </mxCell>
+        <mxCell id="res_3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#10B981;strokeWidth=1.2;align=left;verticalAlign=top;fontFamily=Arial;" value="&lt;div style=&#39;text-align:left;padding:6px;line-height:1.4;&#39;&gt;&lt;b style=&#39;font-size:12px;color:#065F46;&#39;&gt;Fallback 3: Permisos de Ubicación&lt;/b&gt;&lt;br/&gt;&lt;span style=&#39;font-size:11px;color:#047857;&#39;&gt;Si el usuario deniega permisos de GPS, la cámara opera con normalidad estampando fecha, hora, orientación y notas personalizadas sin bloquear la toma fotográfica.&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="95" width="460" x="1070" y="593" as="geometry" />
+        </mxCell>
+        <mxCell id="pipe_foot" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#94A3B8;fontFamily=Arial;" value="&lt;div style=&#39;text-align:center;padding:6px;&#39;&gt;&lt;b style=&#39;font-size:12px;color:#0F172A;&#39;&gt;Garantía de Rendimiento:&lt;/b&gt; &lt;span style=&#39;font-size:11px;color:#334155;&#39;&gt;Cero bloqueo en el hilo de UI (60/120 FPS ininterrumpidos) &amp;bull; Concurrencia desacoplada con Kotlin Coroutines y Flow &amp;bull; Resiliencia con Fallbacks Silenciosos y Reporte a Crash Reporter (Crashlytics / AGC Crash).&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="1500" x="50" y="725" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

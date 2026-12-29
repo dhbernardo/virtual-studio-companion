@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Catálogo, cabecera expandida</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0B7F74}a:hover{color:#0F2B2A}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; position: relative; overflow: hidden; background: #F4FAF9; font-family: Nunito, system-ui, sans-serif; color: #0F2B2A">
+
+  <label style="position: absolute; left: 16px; right: 16px; top: 20px; display: flex; align-items: center; gap: 12px; height: 56px; padding: 0 18px; border-radius: 28px; background: #FFFFFF; box-shadow: 0 8px 22px rgba(15,43,42,0.08)">
+    <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B7F74" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"></circle><path d="M20 20l-4-4"></path></svg>
+    <span style="font-size: 16px; font-weight: 700; color: #4E6B69">Buscar una seña</span>
+    <input type="search" aria-label="Buscar una seña" style="position: absolute; opacity: 0; width: 1px; height: 1px">
+  </label>
+
+  <div style="position: absolute; left: 16px; right: 16px; top: 92px; height: 290px; border-radius: 32px 32px 32px 10px; background: #D7F3EF; overflow: hidden">
+    <svg aria-hidden="true" viewBox="0 0 358 290" style="position: absolute; left: 0; top: 0; width: 358px; height: 290px">
+      <path d="M40 60 C120 -20 300 0 340 110 C370 200 300 290 200 290 L60 290 C0 240 -10 120 40 60 Z" fill="#C3E9E3"></path>
+      <g transform="translate(179 0)">
+        <rect x="-45" y="150" width="90" height="140" rx="26" fill="#F3A6C8"></rect>
+        <rect x="-78" y="160" width="28" height="96" rx="14" fill="#F6C9A8" transform="rotate(22 -64 208)"></rect>
+        <rect x="52" y="150" width="28" height="100" rx="14" fill="#F6C9A8" transform="rotate(-40 66 200)"></rect>
+        <circle cx="0" cy="88" r="56" fill="#F6C9A8"></circle>
+        <path d="M-62 82 C-62 12 62 12 62 82 L62 114 C45 102 37 66 0 66 C-37 66 -45 102 -62 114 Z" fill="#17B3A3"></path>
+        <path d="M-60 88 C-65 114 -67 142 -57 162 L-39 152 C-47 134 -49 110 -47 92 Z" fill="#17B3A3"></path>
+        <path d="M60 88 C65 114 67 142 57 162 L39 152 C47 134 49 110 47 92 Z" fill="#17B3A3"></path>
+        <circle cx="-17" cy="96" r="5" fill="#0F2B2A"></circle>
+        <circle cx="17" cy="96" r="5" fill="#0F2B2A"></circle>
+        <path d="M-12 118 Q0 128 12 118" stroke="#0F2B2A" stroke-width="4" fill="none" stroke-linecap="round"></path>
+        <path d="M-25 190 L-9 206 L13 182" stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+      </g>
+    </svg>
+  </div>
+
+  <div style="position: absolute; left: 16px; right: 16px; top: 390px; height: 64px; display: flex; align-items: center; gap: 10px; padding: 0 6px 0 16px; border-radius: 22px; background: #FFFFFF; box-shadow: 0 8px 22px rgba(15,43,42,0.08)">
+    <span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 999px; background: #17B3A3"></span>
+    <span style="flex: 1; font-size: 15px; font-weight: 800; color: #0F2B2A">Avatar listo</span>
+    <button aria-label="Detener" disabled style="width: 48px; height: 48px; border-radius: 16px; border: 0; background: transparent; color: #A9C2BF; display: flex; align-items: center; justify-content: center">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="6" width="12" height="12" rx="3"></rect></svg>
+    </button>
+    <button aria-label="Ocultar avatar" style="width: 48px; height: 48px; border-radius: 16px; border: 0; background: #D7F3EF; color: #0B7F74; display: flex; align-items: center; justify-content: center">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"></path></svg>
+    </button>
+  </div>
+
+  <div style="position: absolute; left: 16px; right: 16px; top: 474px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+    <a href="Familia.dc.html" style="display: flex; flex-direction: column; gap: 14px; padding: 16px; border-radius: 24px 24px 24px 8px; background: #EBE6FF; text-decoration: none; color: #0F2B2A">
+      <span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 16px; background: #B9A7FF; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 900; color: #2E1F7A">Aa</span>
+      <span style="display: flex; flex-direction: column"><span style="font-size: 17px; font-weight: 900">Alfabeto</span><span style="font-size: 13px; font-weight: 700; color: #4E6B69">29 señas</span></span>
+    </a>
+    <a href="Familia.dc.html" style="display: flex; flex-direction: column; gap: 14px; padding: 16px; border-radius: 24px 24px 8px 24px; background: #E1F1FF; text-decoration: none; color: #0F2B2A">
+      <span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 16px; background: #7CC8FF; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 900; color: #0D3B66">12</span>
+      <span style="display: flex; flex-direction: column"><span style="font-size: 17px; font-weight: 900">Números</span><span style="font-size: 13px; font-weight: 700; color: #4E6B69">10 señas</span></span>
+    </a>
+    <a href="Familia.dc.html" style="display: flex; flex-direction: column; gap: 14px; padding: 16px; border-radius: 24px 8px 24px 24px; background: #FFF1CC; text-decoration: none; color: #0F2B2A">
+      <span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 16px; background: #FFD166; display: flex; align-items: center; justify-content: center">
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6B4A00" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11V7a5 5 0 0 1 10 0v4"></path><path d="M5 11h14l-1 9H6z"></path></svg>
+      </span>
+      <span style="display: flex; flex-direction: column"><span style="font-size: 17px; font-weight: 900">Saludos</span><span style="font-size: 13px; font-weight: 700; color: #4E6B69">5 señas</span></span>
+    </a>
+    <a href="Familia.dc.html" style="display: flex; flex-direction: column; gap: 14px; padding: 16px; border-radius: 8px 24px 24px 24px; background: #FFE3DE; text-decoration: none; color: #0F2B2A">
+      <span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 16px; background: #FF8A7A; display: flex; align-items: center; justify-content: center">
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6B1D14" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"></circle><circle cx="17" cy="9" r="2.5"></circle><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"></path><path d="M15 20c0-2.5 1.5-4.5 4-4.5s2 2 2 4.5"></path></svg>
+      </span>
+      <span style="display: flex; flex-direction: column"><span style="font-size: 17px; font-weight: 900">Familia</span><span style="font-size: 13px; font-weight: 700; color: #4E6B69">22 señas</span></span>
+    </a>
+    <a href="Familia.dc.html" style="display: flex; flex-direction: column; gap: 14px; padding: 16px; border-radius: 24px 24px 24px 8px; background: #EAF6D4; text-decoration: none; color: #0F2B2A">
+      <span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 16px; background: #B6E36B; display: flex; align-items: center; justify-content: center">
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2F5A00" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"></path></svg>
+      </span>
+      <span style="display: flex; flex-direction: column"><span style="font-size: 17px; font-weight: 900">Cuerpo y salud</span><span style="font-size: 13px; font-weight: 700; color: #4E6B69">50 señas</span></span>
+    </a>
+    <a href="Familia.dc.html" style="display: flex; flex-direction: column; gap: 14px; padding: 16px; border-radius: 24px 24px 8px 24px; background: #FFE2F0; text-decoration: none; color: #0F2B2A">
+      <span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 16px; background: #FFA3D1; display: flex; align-items: center; justify-content: center">
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7A1F4C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h16l-1.5 9h-13z"></path><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></svg>
+      </span>
+      <span style="display: flex; flex-direction: column"><span style="font-size: 17px; font-weight: 900">Comida</span><span style="font-size: 13px; font-weight: 700; color: #4E6B69">75 señas</span></span>
+    </a>
+  </div>
+
+  <div aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 120px; background: linear-gradient(180deg, rgba(244,250,249,0) 0%, #F4FAF9 55%)"></div>
+
+  <nav aria-label="Secciones" style="position: absolute; left: 50%; bottom: 22px; transform: translateX(-50%); display: flex; flex-direction: row; align-items: center; gap: 6px; padding: 8px; border-radius: 999px; background: #FFFFFF; box-shadow: 0 14px 34px rgba(15,43,42,0.16)">
+    <a href="Main.dc.html" aria-label="Traductor" style="display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 999px; color: #0F2B2A; text-decoration: none">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1z"></path></svg>
+    </a>
+    <a href="Catalogo.dc.html" aria-current="page" style="display: flex; align-items: center; gap: 8px; padding: 12px 18px; border-radius: 999px; background: #17B3A3; color: #FFFFFF; text-decoration: none; font-size: 15px; font-weight: 900">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="2.5"></rect><rect x="13" y="4" width="7" height="7" rx="2.5"></rect><rect x="4" y="13" width="7" height="7" rx="2.5"></rect><rect x="13" y="13" width="7" height="7" rx="2.5"></rect></svg>
+      <span>Catálogo</span>
+    </a>
+    <a href="Ajustes.dc.html" aria-label="Ajustes" style="display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 999px; color: #0F2B2A; text-decoration: none">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path></svg>
+    </a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

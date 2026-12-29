@@ -1,0 +1,1194 @@
+{
+  "project": "GeoNote Cam 2.0",
+  "decidedAt": "2026-10-25",
+  "artifact": "https://claude.ai/artifact/Ebj7BPacoVgAK6ApqanGQ5",
+  "summary": {
+    "accepted": 41,
+    "modify": 1,
+    "rejected": 2,
+    "total": 44
+  },
+  "epics": [
+    {
+      "id": "E1",
+      "title": "Design System 2.0",
+      "blurb": "Identidad visual nueva aplicada con tokens y componentes compartidos."
+    },
+    {
+      "id": "E2",
+      "title": "Cámara: encuadre y captura",
+      "blurb": "Lo que pediste: relaciones de aspecto fieles, enfoque, brillo, cuadrícula, zoom mejor y más."
+    },
+    {
+      "id": "E3",
+      "title": "Marca de agua: estilo, campos y formatos",
+      "blurb": "De un estilo fijo a plantillas, formatos de coordenadas, unidades, campos nuevos y logo."
+    },
+    {
+      "id": "E4",
+      "title": "Notas, perfiles y productividad",
+      "blurb": "Trabajar más rápido en campo sin abrir Ajustes."
+    },
+    {
+      "id": "E5",
+      "title": "Galería e importación",
+      "blurb": "Ver, buscar y compartir las fotos de la app; estampar fotos existentes."
+    },
+    {
+      "id": "E6",
+      "title": "Ajustes y preferencias",
+      "blurb": "Ajustes con vista previa en vivo, pestañas y preferencias de cámara y generales."
+    },
+    {
+      "id": "E7",
+      "title": "Arquitectura, calidad y entrega",
+      "blurb": "Cimientos para que todo lo anterior entre limpio y se pueda probar."
+    }
+  ],
+  "specs": [
+    {
+      "id": "010",
+      "name": "design-system-2",
+      "features": [
+        "F-01",
+        "F-02",
+        "F-03",
+        "F-04"
+      ],
+      "phase": 1,
+      "effort": "M"
+    },
+    {
+      "id": "011",
+      "name": "app-navigation-preferences-v2",
+      "features": [
+        "F-39",
+        "F-40",
+        "F-41",
+        "F-42"
+      ],
+      "phase": 1,
+      "effort": "M"
+    },
+    {
+      "id": "012",
+      "name": "camera-aspect-ratio-wysiwyg",
+      "features": [
+        "F-05",
+        "F-13",
+        "F-16"
+      ],
+      "phase": 2,
+      "effort": "L"
+    },
+    {
+      "id": "013",
+      "name": "camera-focus-exposure-zoom",
+      "features": [
+        "F-06",
+        "F-07",
+        "F-10"
+      ],
+      "phase": 2,
+      "effort": "M"
+    },
+    {
+      "id": "014",
+      "name": "camera-composition-aids",
+      "features": [
+        "F-08",
+        "F-09",
+        "F-11",
+        "F-12",
+        "F-14"
+      ],
+      "phase": 2,
+      "effort": "M"
+    },
+    {
+      "id": "015",
+      "name": "watermark-styles-fields-formats",
+      "features": [
+        "F-15",
+        "F-17",
+        "F-18",
+        "F-19",
+        "F-20",
+        "F-21",
+        "F-22",
+        "F-23",
+        "F-24"
+      ],
+      "phase": 3,
+      "effort": "L"
+    },
+    {
+      "id": "016",
+      "name": "settings-redesign-notes-profiles",
+      "features": [
+        "F-26",
+        "F-27",
+        "F-28",
+        "F-29",
+        "F-36",
+        "F-37",
+        "F-38"
+      ],
+      "phase": 3,
+      "effort": "L"
+    },
+    {
+      "id": "017",
+      "name": "gallery-grid-details-sharing",
+      "features": [
+        "F-30",
+        "F-31",
+        "F-32",
+        "F-33",
+        "F-34"
+      ],
+      "phase": 4,
+      "effort": "M"
+    },
+    {
+      "id": "018",
+      "name": "stamp-existing-photo",
+      "features": [
+        "F-35",
+        "F-44"
+      ],
+      "phase": 4,
+      "effort": "M"
+    }
+  ],
+  "features": [
+    {
+      "id": "F-01",
+      "epic": "E1",
+      "title": "Tokens y tema 2.0 (color propio, fuentes, formas)",
+      "priority": "P1",
+      "effort": "M",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "010-design-system-2",
+      "why": "Hoy la app nunca se ve como fue diseñada porque Material You sustituye el ámbar por los colores del fondo de pantalla. Un esquema propio claro/oscuro, tipografías empaquetadas y formas coherentes dan identidad reconocible en tienda y en campo.",
+      "how": "core/designsystem: Color.kt, Type.kt, Shape.kt, Spacing.kt y Theme.kt (dynamicColor=false por defecto). Fuentes OFL en res/font (Archivo + IBM Plex Mono o las de la dirección elegida). Se actualizan GeoNoteCamThemeTest y GeoNoteCamAdaptiveThemeTest.",
+      "risk": "Las fuentes empaquetadas añaden ~300 KB al APK. Sin descarga de fuentes para que funcione igual en HMS."
+    },
+    {
+      "id": "F-02",
+      "epic": "E1",
+      "title": "Biblioteca de componentes nuevos",
+      "priority": "P1",
+      "effort": "M",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "010-design-system-2",
+      "why": "Las pantallas nuevas (selector de aspecto, dial de zoom, deslizadores, filas de ajustes, hojas inferiores) necesitan piezas reutilizables para no repetir estilos a mano en cada feature.",
+      "how": "core/designsystem/component: GeoNoteCamChip, GeoNoteCamSegmented, GeoNoteCamSlider, GeoNoteCamSettingsRow, GeoNoteCamSectionHeader, GeoNoteCamBottomSheet, GeoNoteCamZoomDial, FocusRing y WatermarkPreviewCard. Todos reciben textos por parámetro (cero strings quemados) y tienen @Preview claro/oscuro.",
+      "risk": "Ninguno relevante. Es trabajo de base que desbloquea E2, E3 y E6."
+    },
+    {
+      "id": "F-03",
+      "epic": "E1",
+      "title": "Tema claro / oscuro / sistema elegible; cámara siempre oscura",
+      "priority": "P2",
+      "effort": "S",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "010-design-system-2",
+      "why": "En exteriores con sol muchos usuarios prefieren claro en Ajustes; la cámara debe ser oscura siempre para no deslumbrar ni restar contraste al visor.",
+      "how": "Preferencia en DataStore (mensaje AppPreferences, ver F-40) leída en MainActivity; GeoNoteCamTheme recibe el modo. Las pantallas de cámara y visor fuerzan el esquema oscuro con un CompositionLocal.",
+      "risk": "Ninguno."
+    },
+    {
+      "id": "F-04",
+      "epic": "E1",
+      "title": "Interruptor «Usar colores del sistema (Material You)» apagado por defecto",
+      "priority": "P2",
+      "effort": "S",
+      "recommended": true,
+      "status": "accept",
+      "note": "Material You apagado por defecto (Q-02).",
+      "spec": "010-design-system-2",
+      "why": "Quien quiera integración con el fondo de pantalla la puede activar; por defecto manda la marca.",
+      "how": "Flag en AppPreferences; Theme.kt ya soporta dynamicColor. Ver pregunta Q-02.",
+      "risk": "Ninguno."
+    },
+    {
+      "id": "F-05",
+      "epic": "E2",
+      "title": "Relación de aspecto 4:3 · 16:9 · 1:1 · Full con visor fiel (WYSIWYG)",
+      "priority": "P1",
+      "effort": "L",
+      "recommended": true,
+      "status": "accept",
+      "note": "Relación por defecto 4:3 (Q-04).",
+      "spec": "012-camera-aspect-ratio-wysiwyg",
+      "why": "Corrige el problema que detectaste: lo que se ve no es lo que se guarda. Con un ViewPort compartido entre vista previa y captura, el visor muestra exactamente el encuadre final (con bandas negras en 4:3/16:9/1:1) y «Full» recorta a la proporción de la pantalla. Timestamp Camera y GPS Map Camera ofrecen ratios; pocas garantizan fidelidad exacta con la marca ya colocada.",
+      "how": "core:model: enum AspectRatioMode y campo cropRect en CapturedPhoto (Kotlin puro). CameraRepository.setAspectRatio(mode). core:camera: UseCaseGroup + ViewPort y ResolutionSelector con AspectRatioStrategy para Preview e ImageCapture; el visor usa FIT_CENTER dentro de un contenedor con aspectRatio del modo. core:watermark: DefaultWatermarkEngine recorta el bitmap por cropRect antes de estampar (tests con cropRect sintético). Última relación persistida en CameraPreferences.",
+      "risk": "1:1 y Full son recortes del sensor: menos megapíxeles que 4:3. Hay que explicarlo en la UI («4:3 = máxima resolución»). Cambiar el ViewPort reinicia el binding de CameraX (sin recrear la Activity)."
+    },
+    {
+      "id": "F-06",
+      "epic": "E2",
+      "title": "Enfoque táctil con anillo y bloqueo AE/AF",
+      "priority": "P1",
+      "effort": "M",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "013-camera-focus-exposure-zoom",
+      "why": "Tocar para enfocar es lo que pediste («le tocas y se enfoca esa parte»). Mantener pulsado bloquea enfoque y exposición para documentar detalles (grietas, etiquetas, instrumentos) sin que la cámara «respire».",
+      "how": "CameraRepository.focusAt(xNorm, yNorm, lock: Boolean) con coordenadas normalizadas 0..1 (dominio sin Android). Adaptador: MeteringPointFactory del PreviewView + FocusMeteringAction (AF/AE/AWB) con auto-cancel 5 s; bloqueo con disableAutoCancel. FocusRing animado en designsystem; evento de telemetría focus_tapped.",
+      "risk": "Algunos dispositivos HMS antiguos no soportan medición; se degrada sin error (resultado isFocusSuccessful=false) y se registra con CrashReporter.log."
+    },
+    {
+      "id": "F-07",
+      "epic": "E2",
+      "title": "Compensación de exposición (subir/bajar brillo)",
+      "priority": "P1",
+      "effort": "M",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "013-camera-focus-exposure-zoom",
+      "why": "Deslizador vertical con icono de sol junto al anillo de enfoque, como en la cámara nativa; también arrastre vertical tras tocar. Resuelve fotos oscuras en interiores y contraluces sin tocar flash.",
+      "how": "CameraRepository.setExposureCompensation(index) y observeExposureState() → rango, paso (EV) y valor actual desde ExposureState de CameraX. UiState: exposureIndex, exposureRange. Se reinicia a 0 al cambiar lente. GeoNoteCamSlider vertical en designsystem.",
+      "risk": "El rango varía por dispositivo (p. ej. −12..+12 en pasos de 1/6 EV); la UI muestra EV, no índices."
+    },
+    {
+      "id": "F-08",
+      "epic": "E2",
+      "title": "Cuadrículas de composición",
+      "priority": "P1",
+      "effort": "S",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "014-camera-composition-aids",
+      "why": "Ninguna · 3×3 (regla de tercios) · proporción áurea · cuadrado con diagonales · cruz central. Es lo que pediste («guía de composición, línea de cuadrícula») y es estándar en cualquier cámara seria.",
+      "how": "enum GridMode en core:model; overlay Compose Canvas sobre el visor (se dibuja una vez por cambio de tamaño, sin análisis de frames: cumple el principio 7). Persistente en CameraPreferences. Botón en la barra superior del visor.",
+      "risk": "Ninguno."
+    },
+    {
+      "id": "F-09",
+      "epic": "E2",
+      "title": "Nivel de horizonte",
+      "priority": "P2",
+      "effort": "M",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "014-camera-composition-aids",
+      "why": "Línea que se pone verde al nivelar el teléfono y muestra los grados de inclinación. Clave para fachadas, obra civil y evidencia fotográfica (Solocator lo vende como diferenciador).",
+      "how": "Nuevo puerto DeviceSensorPort en core:model (observeTilt(): Flow<TiltReading>) que absorbe también OrientationSensorPort; adaptador SensorManager (acelerómetro + gravedad) en core:camera; FakeDeviceSensorPort en core:testing. Overlay Compose.",
+      "risk": "Consumo de batería mínimo si se registra el sensor solo con la cámara visible (ciclo de vida)."
+    },
+    {
+      "id": "F-10",
+      "epic": "E2",
+      "title": "Dial de zoom con rango real del dispositivo y 0.5x",
+      "priority": "P1",
+      "effort": "M",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "013-camera-focus-exposure-zoom",
+      "why": "Mejor «scroll» del zoom: dial continuo deslizable + pellizco + presets calculados (0.5x si el teléfono tiene gran angular, 1x, 2x, 5x, 10x según el máximo real). Hoy el 8x fijo miente en teléfonos de 3x y limita a los de 30x.",
+      "how": "CameraRepository.observeZoomState(): Flow<ZoomState(min, max, ratio)> desde CameraInfo.zoomState; se eliminan las constantes MIN/MAX del ViewModel. GeoNoteCamZoomDial en designsystem con háptica en los presets.",
+      "risk": "0.5x solo aparece cuando CameraX expone el gran angular dentro del mismo zoom lógico (la mayoría de Samsung/Pixel sí; algunos HMS no)."
+    },
+    {
+      "id": "F-11",
+      "epic": "E2",
+      "title": "Temporizador 3 s / 10 s con cuenta regresiva",
+      "priority": "P2",
+      "effort": "S",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "014-camera-composition-aids",
+      "why": "Para selfies de equipo, fotos con trípode y evitar trepidación en poca luz.",
+      "how": "Estado countdown en CameraUiState con Job cancelable; número grande en el visor; sonido opcional (F-12).",
+      "risk": "Ninguno."
+    },
+    {
+      "id": "F-12",
+      "epic": "E2",
+      "title": "Disparo con botones de volumen, háptica y sonido de obturador",
+      "priority": "P2",
+      "effort": "S",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "014-camera-composition-aids",
+      "why": "Disparar con el volumen es más estable con una mano y con guantes; la háptica confirma la captura sin mirar.",
+      "how": "MainActivity reenvía KeyEvent de volumen a un callback de CameraScreen (solo cuando la cámara está visible). Háptica con LocalHapticFeedback (presentación) y sonido con MediaActionSound dentro del adaptador de cámara. Ajustes en CameraPreferences.",
+      "risk": "En algunos países el sonido de obturador es obligatorio; se respeta la política del sistema."
+    },
+    {
+      "id": "F-13",
+      "epic": "E2",
+      "title": "Resolución máxima real y calidad JPEG elegible",
+      "priority": "P1",
+      "effort": "M",
+      "recommended": true,
+      "status": "accept",
+      "note": "Quitar el tope de 4096 px con guardas de memoria (Q-06).",
+      "spec": "012-camera-aspect-ratio-wysiwyg",
+      "why": "Quitar el tope silencioso de 4096 px y ofrecer Máxima / Alta (≈12 MP) / Media (≈8 MP) y calidad 85 / 92 / 97. Los teléfonos de 50–200 MP hoy pierden la mayor parte de sus píxeles.",
+      "how": "ResolutionSelector con ResolutionStrategy en ImageCapture según CaptureQuality (CameraPreferences). DefaultWatermarkEngine calcula inSampleSize según memoria disponible (Runtime.maxMemory, ActivityManager.memoryClass vía puerto MemoryInfoPort o parámetro) en vez de un número fijo; mantiene el manejo de OutOfMemoryError y lo reporta.",
+      "risk": "Estampar un bitmap de 50 MP necesita ~200 MB; en gama baja se degrada automáticamente a Alta y se informa al usuario una vez."
+    },
+    {
+      "id": "F-14",
+      "epic": "E2",
+      "title": "Selfie espejada opcional y HDR / Noche por extensiones",
+      "priority": "P3",
+      "effort": "M",
+      "recommended": false,
+      "status": "modify",
+      "note": "Solo selfie espejada en 2.0. HDR/Noche por extensiones se evalúa en 2.1 (Q-16).",
+      "spec": "014-camera-composition-aids",
+      "why": "Espejar la selfie como la ve el usuario es una expectativa común. HDR y Noche mejoran contraluces y poca luz, pero dependen de que el fabricante exponga CameraX Extensions.",
+      "how": "Espejo: transformación en el motor antes de estampar (flag en CameraPreferences). HDR/Noche: dependencia opcional camera-extensions (Apache 2.0), ExtensionsManager en core:camera, CaptureMode en el puerto; se muestra solo si el dispositivo lo soporta.",
+      "risk": "Soporte muy desigual entre fabricantes y nulo en varios HMS. Propuesta: solo el espejo en 2.0 y evaluar extensiones en 2.1 (Q-16)."
+    },
+    {
+      "id": "F-15",
+      "epic": "E3",
+      "title": "Plantillas de marca: Clásica, Banda, Mínima, Etiqueta",
+      "priority": "P1",
+      "effort": "L",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "015-watermark-styles-fields-formats",
+      "why": "Es la petición de «estilo de los metadatos». Clásica = tarjeta actual mejorada; Banda = franja inferior a todo el ancho con degradado (estilo GPS Map Camera); Mínima = texto con sombra sin fondo; Etiqueta = bloque compacto con barra de acento y título (proyecto). Más tamaño S/M/L/XL, opacidad, color de texto y acento.",
+      "how": "core:model: WatermarkTemplate (enum) y WatermarkStyle (size, backgroundOpacity, textColor, accentColor, showIcons) dentro de WatermarkConfig. core:watermark: un renderer por plantilla detrás de una interfaz interna, todos alimentados por WatermarkLayoutSpec (F-16). Tests de bounds por plantilla.",
+      "risk": "La plantilla Banda ocupa el ancho completo: hay que limitar líneas (máx. 4) y elidir direcciones largas."
+    },
+    {
+      "id": "F-16",
+      "epic": "E3",
+      "title": "Vista previa fiel: visor y Ajustes usan la misma spec que el motor",
+      "priority": "P1",
+      "effort": "M",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "012-camera-aspect-ratio-wysiwyg",
+      "why": "Lo que ves en el visor y en la tarjeta de Ajustes debe ser lo que queda en la foto (fuente, tamaño relativo, saltos de línea). Hoy difieren.",
+      "how": "WatermarkLayoutSpec (líneas, tamaño de texto relativo al lado menor, padding, radio, margen) se calcula en Kotlin puro (core:model o core:common) a partir de config + metadatos. El overlay Compose (Canvas) y CanvasWatermarkRenderer consumen la misma spec escalada. Test: mismas líneas y proporciones en ambos.",
+      "risk": "Hay que medir texto en ambos mundos (Paint vs TextMeasurer); se acepta una tolerancia del 2 %."
+    },
+    {
+      "id": "F-17",
+      "epic": "E3",
+      "title": "Seis posiciones y margen configurable",
+      "priority": "P2",
+      "effort": "S",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "015-watermark-styles-fields-formats",
+      "why": "Añade centro superior e inferior (ideal para Banda) y margen S/M/L para no tapar sujetos.",
+      "how": "Ampliar WatermarkPosition (TOP_CENTER, BOTTOM_CENTER) con fallback en el mapper de proto; margen en WatermarkStyle.",
+      "risk": "Ninguno."
+    },
+    {
+      "id": "F-18",
+      "epic": "E3",
+      "title": "Formatos de coordenadas: DD · DMS · DDM · UTM",
+      "priority": "P1",
+      "effort": "M",
+      "recommended": true,
+      "status": "accept",
+      "note": "DD + DMS + DDM + UTM (Q-12).",
+      "spec": "015-watermark-styles-fields-formats",
+      "why": "Topografía, agrimensura y minería trabajan en UTM (p. ej. 18L 314152 E 8891238 N); otros usuarios prefieren grados-minutos-segundos. Solocator cobra esto en su paquete Industry.",
+      "how": "CoordinateFormat + CoordinateFormatter en Kotlin puro (sin dependencias): conversión WGS84 → UTM con zona, banda y hemisferio; tests contra valores de referencia conocidos. Se aplica en marca, ficha y copiar coordenadas.",
+      "risk": "MGRS queda fuera de alcance (añadirlo después es trivial sobre UTM)."
+    },
+    {
+      "id": "F-19",
+      "epic": "E3",
+      "title": "Fecha ampliada (presets, patrón propio, 12/24 h, zona horaria) y altitud en m / ft",
+      "priority": "P1",
+      "effort": "S",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "015-watermark-styles-fields-formats",
+      "why": "Ocho presets de fecha, patrón personalizado validado, día de la semana, opción de zona horaria o UTC (evidencia internacional) y unidades de altitud.",
+      "how": "UnitSystem y DateStyle en WatermarkConfig; validación del patrón en dominio con fallback al formato por defecto (ya existe la base en TextLayoutHelper).",
+      "risk": "Ninguno."
+    },
+    {
+      "id": "F-20",
+      "epic": "E3",
+      "title": "Formato de dirección",
+      "priority": "P2",
+      "effort": "S",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "015-watermark-styles-fields-formats",
+      "why": "Completa · Corta (calle y ciudad) · Ciudad y país · Solo lugar. Evita líneas kilométricas y permite privacidad parcial.",
+      "how": "AddressFormat + builder puro a partir de los campos ya existentes de LocationAddress (street, locality, adminArea, countryName).",
+      "risk": "Ninguno."
+    },
+    {
+      "id": "F-21",
+      "epic": "E3",
+      "title": "Campos nuevos: rumbo (brújula), precisión GPS, proyecto, autor, contador, zona horaria",
+      "priority": "P1",
+      "effort": "M",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "015-watermark-styles-fields-formats",
+      "why": "El rumbo (214° SO) dice hacia dónde mira la foto: imprescindible en inspecciones y fachadas. La precisión (±4 m) da credibilidad legal. Proyecto y autor identifican la evidencia sin mezclarlo con la nota libre.",
+      "how": "DeviceSensorPort.observeHeading() (sensor de rotación, declinación magnética con GeomagneticField). WatermarkMetadata amplía heading, accuracy y sequence; WatermarkConfig añade projectName, authorName y toggles. Fakes y tests de formato (0°..359°, puntos cardinales).",
+      "risk": "La brújula necesita calibración; si la precisión del sensor es baja se muestra «~» delante del valor."
+    },
+    {
+      "id": "F-22",
+      "epic": "E3",
+      "title": "Logo de empresa en la marca",
+      "priority": "P2",
+      "effort": "M",
+      "recommended": true,
+      "status": "accept",
+      "note": "Logo de empresa confirmado (Q-10).",
+      "spec": "015-watermark-styles-fields-formats",
+      "why": "Función premium en todas las apps de la categoría; aquí incluida. El usuario elige una imagen, se copia al almacenamiento privado y se dibuja junto al texto con tamaño S/M/L.",
+      "how": "Puerto LogoRepository (save/get/clear) en core:model; adaptador en core:storage (copia a filesDir, PNG). Renderer dibuja el bitmap submuestreado según la escala. Ruta guardada en el proto.",
+      "risk": "Logos con fondo blanco quedan feos sobre fotos: se ofrece «quitar fondo blanco» como opción simple (umbral) o se recomienda PNG transparente."
+    },
+    {
+      "id": "F-23",
+      "epic": "E3",
+      "title": "Etiquetas localizables y orden de campos arrastrable",
+      "priority": "P2",
+      "effort": "S",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "015-watermark-styles-fields-formats",
+      "why": "«GPS», «Alt», «Rumbo» hoy están fijos en código y no se traducen. El orden de las líneas debería ser del usuario.",
+      "how": "WatermarkLabels (data class) construida en presentación con stringResource e inyectada al caso de uso de captura; el dominio sigue sin Android. fieldOrder (lista) en WatermarkConfig; UI con arrastrar y soltar en Ajustes.",
+      "risk": "Ninguno."
+    },
+    {
+      "id": "F-24",
+      "epic": "E3",
+      "title": "Escribir dirección, nota, proyecto y rumbo en EXIF",
+      "priority": "P1",
+      "effort": "S",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "015-watermark-styles-fields-formats",
+      "why": "Hoy la ficha técnica no puede mostrar dirección ni nota porque solo se guardan fecha y GPS. Con ImageDescription / UserComment / GPSImgDirection otras apps y la galería leen todo.",
+      "how": "ExifMetadataWriter y ExifMetadataReader en core:storage; PhotoDetailInfo completa. Cero cambios en dominio.",
+      "risk": "Ninguno."
+    },
+    {
+      "id": "F-25",
+      "epic": "E3",
+      "title": "Miniatura de mapa dentro de la marca",
+      "priority": "P3",
+      "effort": "L",
+      "recommended": false,
+      "status": "reject",
+      "note": "Descartado: miniatura de mapa fuera del producto (Q-11).",
+      "spec": null,
+      "why": "GPS Map Camera la usa como gancho visual. Requiere un servicio de mapas estáticos (Google, Petal o tiles OSM) con clave, red y caché.",
+      "how": "Puerto StaticMapProvider en core:model; adaptadores por ecosistema; flag remoto para activarlo. Sin red se omite (degradación).",
+      "risk": "Coste por petición, dependencia de red en campo y nueva política de privacidad. Recomendación: posponer (Q-11)."
+    },
+    {
+      "id": "F-26",
+      "epic": "E4",
+      "title": "Nota rápida desde la cámara",
+      "priority": "P1",
+      "effort": "S",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "016-settings-redesign-notes-profiles",
+      "why": "Chip «+ Nota» abre una hoja inferior sin salir del visor; se guarda al instante y aparece en la marca. Hoy hay que ir a Ajustes por cada cambio.",
+      "how": "CameraViewModel reutiliza UpdateWatermarkConfigUseCase; GeoNoteCamBottomSheet con el campo y contador (límite desde Remote Config).",
+      "risk": "Ninguno."
+    },
+    {
+      "id": "F-27",
+      "epic": "E4",
+      "title": "Notas recientes y favoritas",
+      "priority": "P2",
+      "effort": "S",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "016-settings-redesign-notes-profiles",
+      "why": "Fila de chips con las últimas notas y las fijadas («Obra», «Muestreo», «Inspección bloque B»). Un toque y listo.",
+      "how": "Campo recent_notes (repeated, máx. 10) y pinned_notes en el proto; caso de uso que mantiene la lista.",
+      "risk": "Ninguno."
+    },
+    {
+      "id": "F-28",
+      "epic": "E4",
+      "title": "Perfiles de marca con cambio rápido",
+      "priority": "P2",
+      "effort": "L",
+      "recommended": true,
+      "status": "accept",
+      "note": "Hasta 5 perfiles (Q-08).",
+      "spec": "016-settings-redesign-notes-profiles",
+      "why": "Varias configuraciones con nombre (campos, estilo, proyecto, autor) y un selector en el visor. Quien alterna entre obra, personal y auditoría no reconfigura nada.",
+      "how": "Proto v2: repeated WatermarkProfile + activeProfileId; SettingsRepository ampliado (observeProfiles, setActiveProfile, upsert, delete) o puerto ProfileRepository aparte; migración desde la configuración única (F-40). Límite según Q-08.",
+      "risk": "Es el cambio de datos más grande del plan; va en su propia spec."
+    },
+    {
+      "id": "F-29",
+      "epic": "E4",
+      "title": "Contador de fotos por proyecto",
+      "priority": "P3",
+      "effort": "S",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "016-settings-redesign-notes-profiles",
+      "why": "«Foto #023» en la marca y en el nombre de archivo (IMG_UNHEVAL_023). Facilita informes.",
+      "how": "Contador persistente por perfil en CameraPreferences; patrón de nombre en core:storage.",
+      "risk": "Ninguno."
+    },
+    {
+      "id": "F-30",
+      "epic": "E5",
+      "title": "Carpeta propia DCIM/GeoNoteCam",
+      "priority": "P1",
+      "effort": "S",
+      "recommended": true,
+      "status": "accept",
+      "note": "Carpeta DCIM/GeoNoteCam (Q-03).",
+      "spec": "017-gallery-grid-details-sharing",
+      "why": "Permite listar las fotos de la app (por RELATIVE_PATH) y no mezclarlas con la cámara del sistema. Base de la galería.",
+      "how": "RELATIVE_PATH configurable en MediaStoreDataSource; fallback privado igual que hoy; preferencia en CameraPreferences (Q-03).",
+      "risk": "Las fotos anteriores en DCIM/Camera no aparecerán en la galería de la app (siguen en la galería del sistema)."
+    },
+    {
+      "id": "F-31",
+      "epic": "E5",
+      "title": "Galería de la app: rejilla por día, selección múltiple, compartir y borrar en lote",
+      "priority": "P2",
+      "effort": "M",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "017-gallery-grid-details-sharing",
+      "why": "Hoy solo se ve la última foto. Solocator y GPS Map Camera tienen galería propia con búsqueda por fecha.",
+      "how": "PhotoStorageRepository.listPhotos(page) en core:model; consulta MediaStore por carpeta en core:storage; nueva GalleryGridScreen en feature:gallery con miniaturas ≤128 px (constitución, Android Vitals). Borrado múltiple con createDeleteRequest en Android 11+.",
+      "risk": "Listas grandes: paginación por 60 elementos y caché de miniaturas de MediaStore (loadThumbnail)."
+    },
+    {
+      "id": "F-32",
+      "epic": "E5",
+      "title": "Visor con deslizamiento entre fotos",
+      "priority": "P2",
+      "effort": "S",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "017-gallery-grid-details-sharing",
+      "why": "Pasar de una foto a otra sin volver a la rejilla.",
+      "how": "HorizontalPager con carga diferida (2048 px) y liberación fuera de ventana; ZoomableImage reutilizado.",
+      "risk": "Ninguno."
+    },
+    {
+      "id": "F-33",
+      "epic": "E5",
+      "title": "Ficha completa: dirección, nota, abrir en mapa, copiar coordenadas",
+      "priority": "P1",
+      "effort": "S",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "017-gallery-grid-details-sharing",
+      "why": "La ficha técnica pasa a ser útil: muestra todo lo estampado, abre la ubicación en cualquier app de mapas (intent geo:, sin API) y copia las coordenadas en el formato elegido.",
+      "how": "Depende de F-24 (EXIF). PhotoDetailInfo con address, note, project, heading; eventos OpenMap / CopyCoordinates en PhotoPreviewViewModel.",
+      "risk": "Ninguno."
+    },
+    {
+      "id": "F-34",
+      "epic": "E5",
+      "title": "Compartir sin ubicación (privacidad)",
+      "priority": "P2",
+      "effort": "S",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "017-gallery-grid-details-sharing",
+      "why": "Al enviar una foto por WhatsApp o correo se puede quitar el GPS de EXIF manteniendo la marca visible. Diferenciador frente a la competencia.",
+      "how": "PhotoStorageRepository.createShareCopy(uri, stripLocation) → copia temporal en cacheDir compartida con FileProvider; limpieza automática.",
+      "risk": "Ninguno."
+    },
+    {
+      "id": "F-35",
+      "epic": "E5",
+      "title": "Estampar una foto existente (importar de la galería)",
+      "priority": "P2",
+      "effort": "L",
+      "recommended": true,
+      "status": "accept",
+      "note": "Importar fotos existentes en 2.0 (Q-09).",
+      "spec": "018-stamp-existing-photo",
+      "why": "Función que todas las apps de la categoría tienen: elegir una imagen, usar su fecha y GPS de EXIF (o los actuales) y aplicar la marca del perfil activo guardando una copia.",
+      "how": "PhotoStorageRepository.readPhoto(uri) → CapturedPhoto (con submuestreo seguro); StampExistingPhotoUseCase en feature:gallery:domain reutiliza WatermarkEngine y savePhoto; pantalla de confirmación con vista previa y selector de origen de datos (EXIF / ahora).",
+      "risk": "Imágenes sin EXIF o con GPS falso: se muestra claramente el origen de los datos antes de guardar."
+    },
+    {
+      "id": "F-36",
+      "epic": "E6",
+      "title": "Ajustes rediseñados: vista previa fija y pestañas",
+      "priority": "P1",
+      "effort": "M",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "016-settings-redesign-notes-profiles",
+      "why": "Mejor manejo del scroll: la vista previa de la marca queda fija arriba y cambia en vivo; pestañas Campos · Estilo · Cámara · General; filas con el valor actual como subtítulo. Mucho más rápido de recorrer que una columna larga.",
+      "how": "SettingsScreen con pestañas y LazyColumn por pestaña; SettingsUiState ampliado; WatermarkPreviewCard (F-16). Strings ES/EN para cada fila.",
+      "risk": "Ninguno."
+    },
+    {
+      "id": "F-37",
+      "epic": "E6",
+      "title": "Pestaña Cámara",
+      "priority": "P1",
+      "effort": "S",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "016-settings-redesign-notes-profiles",
+      "why": "Relación de aspecto por defecto, cuadrícula, nivel, temporizador, volumen, sonido/háptica, selfie espejada, resolución y calidad, carpeta de guardado.",
+      "how": "Nuevo mensaje CameraPreferences (F-40) y puerto CameraPreferencesRepository en core:model con adaptador DataStore; casos de uso Observe/Update en feature:settings:domain; Fake en core:testing.",
+      "risk": "Ninguno."
+    },
+    {
+      "id": "F-38",
+      "epic": "E6",
+      "title": "Pestaña General",
+      "priority": "P2",
+      "effort": "S",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "016-settings-redesign-notes-profiles",
+      "why": "Tema, colores del sistema, unidades, formato de coordenadas por defecto, idioma de la app (Android 13+), privacidad (compartir sin ubicación por defecto) y Acerca de (versión, política, licencias de fuentes).",
+      "how": "AppPreferences (F-40); LocaleManagerCompat para idioma; pantalla Acerca de con enlaces.",
+      "risk": "Ninguno."
+    },
+    {
+      "id": "F-39",
+      "epic": "E7",
+      "title": "Navigation Compose con rutas tipadas",
+      "priority": "P1",
+      "effort": "M",
+      "recommended": true,
+      "status": "accept",
+      "note": "Navigation Compose con rutas tipadas (Q-07).",
+      "spec": "011-app-navigation-preferences-v2",
+      "why": "Back-stack real, argumentos tipados (uri de la foto, pestaña de ajustes), transiciones coherentes y base para deep links. El when manual actual no escala a seis pantallas.",
+      "how": "androidx.navigation:navigation-compose 2.8+ (Apache 2.0) solo en app; rutas @Serializable; las pantallas de feature siguen recibiendo callbacks y no conocen el NavController.",
+      "risk": "Añade kotlinx-serialization (Apache 2.0) para rutas tipadas; alternativa: rutas de string."
+    },
+    {
+      "id": "F-40",
+      "epic": "E7",
+      "title": "Esquema de preferencias v2 con migración",
+      "priority": "P1",
+      "effort": "M",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "011-app-navigation-preferences-v2",
+      "why": "Todo lo nuevo (estilo, perfiles, cámara, general) necesita campos nuevos en Proto DataStore sin perder la configuración de los usuarios actuales.",
+      "how": "core:datastore: WatermarkPreferences v2 (style, template, formats, fieldOrder, profiles), CameraPreferences y AppPreferences; mappers con valores por defecto; DataMigration desde v1 y test que lee un .pb de v1 real guardado en test/resources.",
+      "risk": "Un campo mal numerado rompe la compatibilidad: se reserva numeración y se documenta en el .proto."
+    },
+    {
+      "id": "F-41",
+      "epic": "E7",
+      "title": "Puertos nuevos, modelos puros y fakes",
+      "priority": "P1",
+      "effort": "M",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "011-app-navigation-preferences-v2",
+      "why": "Mantiene el principio de puertos y adaptadores: nada de Android en dominio, todo probable sin dispositivo.",
+      "how": "core:model: DeviceSensorPort, CameraRepository ampliado (aspect ratio, focus, exposure, zoom state), CameraPreferencesRepository, LogoRepository, PhotoStorageRepository ampliado (list, read, shareCopy), modelos AspectRatioMode, GridMode, WatermarkTemplate, WatermarkStyle, CoordinateFormat, TiltReading, HeadingReading, ZoomState, ExposureState. core:testing: un Fake por puerto.",
+      "risk": "Ninguno; es la columna vertebral del plan."
+    },
+    {
+      "id": "F-42",
+      "epic": "E7",
+      "title": "Telemetría y Remote Config para 2.0",
+      "priority": "P1",
+      "effort": "S",
+      "recommended": true,
+      "status": "accept",
+      "note": "",
+      "spec": "011-app-navigation-preferences-v2",
+      "why": "Saber qué se usa (plantillas, ratios, enfoque, perfiles) y poder apagar funciones remotamente si fallan en producción.",
+      "how": "Eventos por feature en telemetry/*Analytics.kt (aspect_ratio_changed, focus_tapped, exposure_changed, grid_mode_changed, template_selected, profile_switched, photo_imported, shared_without_location); RemoteAppConfig con flags (isLogoEnabled, isImportEnabled, enabledTemplates, isHdrEnabled); userProperty design_direction. docs/remote_config_template.json actualizado.",
+      "risk": "Ninguno."
+    },
+    {
+      "id": "F-43",
+      "epic": "E7",
+      "title": "Pruebas de UI Compose en emulador para flujos críticos",
+      "priority": "P3",
+      "effort": "M",
+      "recommended": false,
+      "status": "reject",
+      "note": "No ahora; revisar tras el lanzamiento 2.0.",
+      "spec": null,
+      "why": "Captura WYSIWYG, cambio de perfil e importación son flujos de integración difíciles de cubrir solo con unitarios.",
+      "how": "ui-test-junit4 con fakes de Koin; job opcional en ci.yml con emulador (solo GMS). La puerta de release sigue siendo testDebugUnitTest + ktlint.",
+      "risk": "Tiempo de CI (+8–12 min). Propuesta: empezar con 3 pruebas y crecer."
+    },
+    {
+      "id": "F-44",
+      "epic": "E7",
+      "title": "Versión 2.0.0, notas de lanzamiento, capturas y privacidad",
+      "priority": "P1",
+      "effort": "S",
+      "recommended": true,
+      "status": "accept",
+      "note": "Todo en 2.0.0, sin lanzamiento 2.1 intermedio (Q-14). Icono recoloreado (Q-17).",
+      "spec": "018-stamp-existing-photo",
+      "why": "Un rediseño merece versión mayor en Play y AppGallery, capturas nuevas y la política de privacidad actualizada (brújula, importación de fotos, logo).",
+      "how": "versionName 2.0.0 en build-logic; metadata de release existente; docs/PRIVACY_POLICY.md; capturas desde los mockups finales.",
+      "risk": "Ninguno."
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q-01",
+      "title": "Dirección visual del Design System 2.0",
+      "choice": "expedition",
+      "choiceLabel": "Expedición: grafito profundo + naranja señal, Archivo + IBM Plex Mono",
+      "recommended": "expedition",
+      "followedRecommendation": true,
+      "options": [
+        {
+          "value": "expedition",
+          "label": "Expedición: grafito profundo + naranja señal, Archivo + IBM Plex Mono",
+          "why": "Recomendada"
+        },
+        {
+          "value": "glass",
+          "label": "Cristal: translúcido, turquesa, Manrope",
+          "why": ""
+        },
+        {
+          "value": "carto",
+          "label": "Cartográfico: crema/oliva/ocre, Fraunces",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "id": "Q-02",
+      "title": "Color dinámico (Material You)",
+      "choice": "off",
+      "choiceLabel": "Apagado por defecto, activable en General",
+      "recommended": "off",
+      "followedRecommendation": true,
+      "options": [
+        {
+          "value": "off",
+          "label": "Apagado por defecto, activable en General",
+          "why": "Recomendado: la marca se ve como se diseñó."
+        },
+        {
+          "value": "on",
+          "label": "Encendido por defecto, desactivable",
+          "why": "Como hoy, pero con la opción."
+        },
+        {
+          "value": "remove",
+          "label": "Quitarlo del todo",
+          "why": "Menos código, menos elección para el usuario."
+        }
+      ]
+    },
+    {
+      "id": "Q-03",
+      "title": "Carpeta de guardado",
+      "choice": "dcim",
+      "choiceLabel": "DCIM/GeoNoteCam",
+      "recommended": "dcim",
+      "followedRecommendation": true,
+      "options": [
+        {
+          "value": "dcim",
+          "label": "DCIM/GeoNoteCam",
+          "why": "Recomendado: aparece en la galería del sistema junto a la cámara y permite listar las fotos de la app."
+        },
+        {
+          "value": "pictures",
+          "label": "Pictures/GeoNoteCam",
+          "why": "Separado de DCIM; algunas galerías lo muestran más abajo."
+        },
+        {
+          "value": "camera",
+          "label": "Mantener DCIM/Camera",
+          "why": "Sin galería propia posible."
+        }
+      ]
+    },
+    {
+      "id": "Q-04",
+      "title": "Relación de aspecto por defecto",
+      "choice": "43",
+      "choiceLabel": "4:3",
+      "recommended": "43",
+      "followedRecommendation": true,
+      "options": [
+        {
+          "value": "43",
+          "label": "4:3",
+          "why": "Recomendado: máxima resolución del sensor."
+        },
+        {
+          "value": "full",
+          "label": "Full (pantalla completa)",
+          "why": "Como se ve hoy el visor, pero ahora fiel."
+        },
+        {
+          "value": "169",
+          "label": "16:9",
+          "why": "Estilo vídeo."
+        }
+      ]
+    },
+    {
+      "id": "Q-05",
+      "title": "¿Guardar también una copia original sin marca?",
+      "choice": "no",
+      "choiceLabel": "No",
+      "recommended": "no",
+      "followedRecommendation": true,
+      "options": [
+        {
+          "value": "no",
+          "label": "No",
+          "why": "Recomendado: simple, la mitad de espacio."
+        },
+        {
+          "value": "opt",
+          "label": "Opcional en Ajustes (apagado por defecto)",
+          "why": "Solocator lo ofrece; cuesta una escritura extra por foto."
+        },
+        {
+          "value": "always",
+          "label": "Siempre",
+          "why": "Duplica el almacenamiento."
+        }
+      ]
+    },
+    {
+      "id": "Q-06",
+      "title": "Tope de resolución de 4096 px",
+      "choice": "remove",
+      "choiceLabel": "Quitarlo con guardas de memoria",
+      "recommended": "remove",
+      "followedRecommendation": true,
+      "options": [
+        {
+          "value": "remove",
+          "label": "Quitarlo con guardas de memoria",
+          "why": "Recomendado: resolución real, degradación automática en gama baja."
+        },
+        {
+          "value": "keep",
+          "label": "Mantenerlo",
+          "why": "Seguro pero pierde píxeles en teléfonos modernos."
+        },
+        {
+          "value": "setting",
+          "label": "Hacerlo configurable",
+          "why": "Más opciones, más soporte."
+        }
+      ]
+    },
+    {
+      "id": "Q-07",
+      "title": "Navegación",
+      "choice": "navcompose",
+      "choiceLabel": "Navigation Compose con rutas tipadas",
+      "recommended": "navcompose",
+      "followedRecommendation": true,
+      "options": [
+        {
+          "value": "navcompose",
+          "label": "Navigation Compose con rutas tipadas",
+          "why": "Recomendado: back-stack real y base para deep links."
+        },
+        {
+          "value": "manual",
+          "label": "Mantener el when manual",
+          "why": "Sin dependencia nueva; difícil de escalar."
+        }
+      ]
+    },
+    {
+      "id": "Q-08",
+      "title": "Perfiles de marca",
+      "choice": "five",
+      "choiceLabel": "Hasta 5 perfiles",
+      "recommended": "five",
+      "followedRecommendation": true,
+      "options": [
+        {
+          "value": "five",
+          "label": "Hasta 5 perfiles",
+          "why": "Recomendado: cubre casos reales y mantiene el selector simple."
+        },
+        {
+          "value": "unlimited",
+          "label": "Ilimitados",
+          "why": "Lista con búsqueda."
+        },
+        {
+          "value": "none",
+          "label": "No incluir perfiles",
+          "why": "Solo una configuración, como hoy."
+        }
+      ]
+    },
+    {
+      "id": "Q-09",
+      "title": "Importar fotos existentes para estamparlas",
+      "choice": "v20",
+      "choiceLabel": "Sí, en 2.0 (P2)",
+      "recommended": "v20",
+      "followedRecommendation": true,
+      "options": [
+        {
+          "value": "v20",
+          "label": "Sí, en 2.0 (P2)",
+          "why": "Recomendado: paridad con la competencia."
+        },
+        {
+          "value": "v21",
+          "label": "Sí, pero en 2.1",
+          "why": "Primero cámara y marca."
+        },
+        {
+          "value": "no",
+          "label": "No",
+          "why": "Fuera de alcance."
+        }
+      ]
+    },
+    {
+      "id": "Q-10",
+      "title": "Logo de empresa en la marca",
+      "choice": "yes",
+      "choiceLabel": "Sí (P2)",
+      "recommended": "yes",
+      "followedRecommendation": true,
+      "options": [
+        {
+          "value": "yes",
+          "label": "Sí (P2)",
+          "why": "Recomendado: función premium incluida."
+        },
+        {
+          "value": "no",
+          "label": "No",
+          "why": "Menos complejidad en el renderer."
+        }
+      ]
+    },
+    {
+      "id": "Q-11",
+      "title": "Miniatura de mapa en la marca",
+      "choice": "no",
+      "choiceLabel": "Descartar",
+      "recommended": "later",
+      "followedRecommendation": false,
+      "options": [
+        {
+          "value": "later",
+          "label": "Posponer (investigar en 2.1)",
+          "why": "Recomendado: requiere clave de API, red y caché."
+        },
+        {
+          "value": "osm",
+          "label": "Investigar tiles de OpenStreetMap con caché",
+          "why": "Sin clave pero con política de uso y red."
+        },
+        {
+          "value": "no",
+          "label": "Descartar",
+          "why": "No entra en el producto."
+        }
+      ]
+    },
+    {
+      "id": "Q-12",
+      "title": "Formatos de coordenadas",
+      "choice": "all",
+      "choiceLabel": "DD + DMS + DDM + UTM",
+      "recommended": "all",
+      "followedRecommendation": true,
+      "options": [
+        {
+          "value": "all",
+          "label": "DD + DMS + DDM + UTM",
+          "why": "Recomendado: cubre topografía y uso general."
+        },
+        {
+          "value": "ddms",
+          "label": "DD + DMS",
+          "why": "Lo básico."
+        },
+        {
+          "value": "dd",
+          "label": "Solo DD",
+          "why": "Como hoy."
+        }
+      ]
+    },
+    {
+      "id": "Q-13",
+      "title": "Tipografías",
+      "choice": "bundle",
+      "choiceLabel": "Empaquetar las fuentes de la dirección elegida (OFL, ~300 KB)",
+      "recommended": "bundle",
+      "followedRecommendation": true,
+      "options": [
+        {
+          "value": "bundle",
+          "label": "Empaquetar las fuentes de la dirección elegida (OFL, ~300 KB)",
+          "why": "Recomendado: misma identidad en GMS y HMS."
+        },
+        {
+          "value": "system",
+          "label": "Usar la fuente del sistema",
+          "why": "Cero peso extra, menos identidad."
+        }
+      ]
+    },
+    {
+      "id": "Q-14",
+      "title": "Estrategia de lanzamiento",
+      "choice": "big",
+      "choiceLabel": "Todo en 2.0.0",
+      "recommended": "phased",
+      "followedRecommendation": false,
+      "options": [
+        {
+          "value": "phased",
+          "label": "2.0.0 con las fases 1–3; galería e importación en 2.1",
+          "why": "Recomendado: valor antes, riesgo repartido."
+        },
+        {
+          "value": "big",
+          "label": "Todo en 2.0.0",
+          "why": "Un solo lanzamiento grande."
+        },
+        {
+          "value": "incremental",
+          "label": "Lanzamientos 1.x por funcionalidad",
+          "why": "Más frecuentes, sin «momento 2.0»."
+        }
+      ]
+    },
+    {
+      "id": "Q-15",
+      "title": "Idiomas",
+      "choice": "esen",
+      "choiceLabel": "Mantener español e inglés",
+      "recommended": "esen",
+      "followedRecommendation": true,
+      "options": [
+        {
+          "value": "esen",
+          "label": "Mantener español e inglés",
+          "why": "Recomendado: los nuevos textos se añaden a ambos."
+        },
+        {
+          "value": "pt",
+          "label": "Añadir portugués",
+          "why": "Para Brasil; requiere traducción completa."
+        },
+        {
+          "value": "other",
+          "label": "Otro (escríbelo en la nota)",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "id": "Q-16",
+      "title": "HDR / Noche por extensiones de CameraX",
+      "choice": "v21",
+      "choiceLabel": "Evaluar en 2.1",
+      "recommended": "v21",
+      "followedRecommendation": true,
+      "options": [
+        {
+          "value": "v21",
+          "label": "Evaluar en 2.1",
+          "why": "Recomendado: soporte desigual entre fabricantes."
+        },
+        {
+          "value": "v20",
+          "label": "Incluir en 2.0",
+          "why": "Solo se muestra si el dispositivo lo soporta."
+        },
+        {
+          "value": "no",
+          "label": "Descartar",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "id": "Q-17",
+      "title": "Icono de la app y gráfico de tienda",
+      "choice": "recolor",
+      "choiceLabel": "Conservar el pin con lente y recolorearlo con la dirección elegida",
+      "recommended": "recolor",
+      "followedRecommendation": true,
+      "options": [
+        {
+          "value": "recolor",
+          "label": "Conservar el pin con lente y recolorearlo con la dirección elegida",
+          "why": "Recomendado: se mantiene el reconocimiento en tienda y el icono, la app y las capturas usan los mismos colores. Se regeneran las capas adaptativas, la pantalla de inicio y el gráfico 1024×500."
+        },
+        {
+          "value": "keepblue",
+          "label": "Mantener el icono azul actual y adoptar ese azul como acento del design system",
+          "why": "La interfaz usaría azul señal (#3B82F6) y el naranja quedaría solo para el disparador y estados de captura. Menos cambio para quien ya tiene la app."
+        },
+        {
+          "value": "new",
+          "label": "Diseñar un icono nuevo desde cero",
+          "why": "Más iteraciones y riesgo de perder reconocimiento; solo si el pin con lente no convence."
+        }
+      ]
+    }
+  ]
+}

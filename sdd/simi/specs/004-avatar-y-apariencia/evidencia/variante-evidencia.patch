@@ -1,0 +1,148 @@
+diff --git a/app/src/main/kotlin/com/makisimi/app/MainActivity.kt b/app/src/main/kotlin/com/makisimi/app/MainActivity.kt
+index 7eb0587..a793fb2 100644
+--- a/app/src/main/kotlin/com/makisimi/app/MainActivity.kt
++++ b/app/src/main/kotlin/com/makisimi/app/MainActivity.kt
+@@ -64,10 +64,13 @@ class MainActivity : ComponentActivity() {
+     override fun onResume() {
+         super.onResume()
+         engineHost.onResume()
++        android.util.Log.i("MakiEvidence", "onResume")
+     }
+ 
+     override fun onPause() {
++        android.util.Log.i("MakiEvidence", "onPause start")
+         engineHost.onPause()
++        android.util.Log.i("MakiEvidence", "onPause end")
+         super.onPause()
+     }
+ 
+@@ -81,6 +84,11 @@ class MainActivity : ComponentActivity() {
+         engineHost.onConfigurationChanged(newConfig)
+     }
+ 
++    override fun onStop() {
++        super.onStop()
++        android.util.Log.i("MakiEvidence", "onStop")
++    }
++
+     override fun onDestroy() {
+         engineHost.onDestroy(isFinishing)
+         super.onDestroy()
+diff --git a/app/src/main/kotlin/com/makisimi/app/engine/EngineSettingsStarter.kt b/app/src/main/kotlin/com/makisimi/app/engine/EngineSettingsStarter.kt
+index 10b6ccc..65fb74e 100644
+--- a/app/src/main/kotlin/com/makisimi/app/engine/EngineSettingsStarter.kt
++++ b/app/src/main/kotlin/com/makisimi/app/engine/EngineSettingsStarter.kt
+@@ -4,6 +4,7 @@ import com.makisimi.app.notices.AppNotices
+ import com.makisimi.feature.avatar.domain.SyncEngineSettingsUseCase
+ import com.makisimi.feature.avatar.domain.TrackEffectiveAvatarUseCase
+ import kotlinx.coroutines.CoroutineScope
++import kotlinx.coroutines.flow.first
+ import kotlinx.coroutines.launch
+ 
+ /**
+@@ -20,5 +21,31 @@ class EngineSettingsStarter(
+     init {
+         scope.launch { syncEngineSettings().collect { notices.post(it) } }
+         scope.launch { trackEffectiveAvatar() }
++        scope.launch {
++            val koin = org.koin.core.context.GlobalContext.get()
++            val prefs = koin.get<com.makisimi.core.model.preferences.UserPreferencesRepository>()
++            val gateway = koin.get<com.makisimi.core.model.signavatar.SignAvatarGateway>()
++            if (evidenceProp("debug.maki.consent") == "granted") {
++                prefs.setAnalyticsConsent(com.makisimi.core.model.preferences.AnalyticsConsent.Granted)
++                android.util.Log.i("MakiEvidence", "consent granted")
++            }
++            evidenceProp("debug.maki.choose")?.let { id ->
++                gateway.state.first { it.ready }
++                kotlinx.coroutines.delay(3000)
++                android.util.Log.i("MakiEvidence", "choose $id")
++                prefs.setAvatarId(com.makisimi.core.model.signavatar.AvatarId(id))
++            }
++            if (evidenceProp("debug.maki.bright30") == "1") {
++                gateway.state.first { it.ready }
++                kotlinx.coroutines.delay(5000)
++                repeat(30) { i ->
++                    prefs.setBrightness(com.makisimi.core.model.preferences.BrightnessPercent(if (i % 2 == 0) 110 else 100))
++                    kotlinx.coroutines.delay(1000)
++                }
++                android.util.Log.i("MakiEvidence", "bright30 done")
++            }
++        }
+     }
+ }
++
++private fun evidenceProp(name: String): String? = runCatching { Class.forName("android.os.SystemProperties").getMethod("get", String::class.java).invoke(null, name) as String }.getOrNull()?.takeIf { it.isNotBlank() }
+diff --git a/core/datastore/src/main/kotlin/com/makisimi/core/datastore/DataStoreUserPreferencesRepository.kt b/core/datastore/src/main/kotlin/com/makisimi/core/datastore/DataStoreUserPreferencesRepository.kt
+index 6a88984..f13be95 100644
+--- a/core/datastore/src/main/kotlin/com/makisimi/core/datastore/DataStoreUserPreferencesRepository.kt
++++ b/core/datastore/src/main/kotlin/com/makisimi/core/datastore/DataStoreUserPreferencesRepository.kt
+@@ -155,7 +155,9 @@ internal class DataStoreUserPreferencesRepository(
+     /** Una escritura que falla se registra y no se propaga: el valor guardado no cambia (D-18, P6). */
+     private suspend fun write(transform: suspend (MutablePreferences) -> Unit) {
+         try {
++            val t0 = System.nanoTime()
+             dataStore.edit(transform)
++            android.util.Log.i("MakiEvidence", "edit ${(System.nanoTime() - t0) / 1000} us")
+         } catch (cause: IOException) {
+             logger.error(COMPONENT, operation = "write", cause = cause)
+         }
+diff --git a/core/datastore/src/main/kotlin/com/makisimi/core/datastore/PreferenceCodecs.kt b/core/datastore/src/main/kotlin/com/makisimi/core/datastore/PreferenceCodecs.kt
+index dc508fa..ae5341a 100644
+--- a/core/datastore/src/main/kotlin/com/makisimi/core/datastore/PreferenceCodecs.kt
++++ b/core/datastore/src/main/kotlin/com/makisimi/core/datastore/PreferenceCodecs.kt
+@@ -58,7 +58,7 @@ internal object PreferenceCodecs {
+     fun decodeFraming(raw: String?): Framing = when (raw) {
+         FRAMING_TORSO -> Framing.Torso
+         FRAMING_FACE -> Framing.Face
+-        else -> Framing.Full
++        else -> if (raw == null && evidenceProp("debug.maki.framing") == "torso") Framing.Torso else Framing.Full
+     }
+ 
+     /** La cabecera del avatar (spec 003 RF-016) se guarda como «expandida»; sin valor, expandida. */
+@@ -78,7 +78,8 @@ internal object PreferenceCodecs {
+     /** El avatar se guarda por su id; nulo, el predeterminado del motor, no se guarda (la clave se borra). */
+     fun encodeAvatarId(id: AvatarId): String = id.value
+ 
+-    fun decodeAvatarId(raw: String?): AvatarId? = raw?.takeIf { it.isNotBlank() }?.let(::AvatarId)
++    fun decodeAvatarId(raw: String?): AvatarId? =
++        (raw?.takeIf { it.isNotBlank() } ?: evidenceProp("debug.maki.avatar"))?.let(::AvatarId)
+ 
+     fun encodeBackground(background: SceneBackground): String = background.wire
+ 
+@@ -103,7 +104,7 @@ internal object PreferenceCodecs {
+     fun encodePerformance(mode: PerformanceMode): String = mode.wire
+ 
+     fun decodePerformance(raw: String?): PerformanceMode =
+-        PerformanceMode.entries.firstOrNull { it.wire == raw } ?: AppearanceDefaults.performance
++        PerformanceMode.entries.firstOrNull { it.wire == (raw ?: evidenceProp("debug.maki.perf")) } ?: AppearanceDefaults.performance
+ 
+     private const val THEME_SYSTEM = "system"
+     private const val THEME_LIGHT = "light"
+@@ -115,3 +116,5 @@ internal object PreferenceCodecs {
+     private const val FRAMING_TORSO = "torso"
+     private const val FRAMING_FACE = "face"
+ }
++
++private fun evidenceProp(name: String): String? = runCatching { Class.forName("android.os.SystemProperties").getMethod("get", String::class.java).invoke(null, name) as String }.getOrNull()?.takeIf { it.isNotBlank() }
+diff --git a/core/signavatar/src/main/kotlin/com/makisimi/core/signavatar/UnitySignAvatarGateway.kt b/core/signavatar/src/main/kotlin/com/makisimi/core/signavatar/UnitySignAvatarGateway.kt
+index ef902f1..5ff4b43 100644
+--- a/core/signavatar/src/main/kotlin/com/makisimi/core/signavatar/UnitySignAvatarGateway.kt
++++ b/core/signavatar/src/main/kotlin/com/makisimi/core/signavatar/UnitySignAvatarGateway.kt
+@@ -128,6 +128,8 @@ internal class UnitySignAvatarGateway(
+     }
+ 
+     private fun deliver(message: UnityMessage) {
++        val shown = if (message.method.startsWith("Play") || message.method == "Analyze") "<texto>" else message.argument
++        android.util.Log.i("MakiEvidence", "deliver ${message.method} $shown")
+         messenger.send(SignAvatarCommand.UNITY_OBJECT, message.method, message.argument)
+     }
+ 
+@@ -139,6 +141,8 @@ internal class UnitySignAvatarGateway(
+             logger.error(COMPONENT, "event:${SignAvatarEventJson.typeOf(json) ?: UNKNOWN_TYPE}", e)
+             null
+         } ?: return
++        if (incoming is IncomingEvent.AvatarChanged) android.util.Log.i("MakiEvidence", "avatarChanged ${incoming.avatar.id.value}")
++        if (incoming is IncomingEvent.Error) android.util.Log.i("MakiEvidence", "error ${incoming.error.command} ${incoming.error.code}")
+         val wasReady = _state.value.ready
+         val outcome = SignAvatarStateReducer.reduce(_state.value, incoming)
+         _state.value = outcome.state

@@ -1,0 +1,849 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="498" failures="7" errors="0" skipped="0" time="0.000" timestamp="2026-10-24T17:58:52" hostname="localhost">
+  <testsuite name="com.makisimi.app.AboutTest" tests="15" failures="0" errors="0" skipped="0" time="239.814" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="elDialogoDeCopiarConElEnlaceDeLaFichaSeLeeEntero" classname="com.makisimi.app.AboutTest" time="47.150" />
+    <testcase name="dosToquesSeguidosEnValorarPidenUnaSolaVez" classname="com.makisimi.app.AboutTest" time="50.451" />
+    <testcase name="unCatalogoNuevoSeVeSinSalirDeAcercaDe" classname="com.makisimi.app.AboutTest" time="41.832" />
+    <testcase name="verIntroduccionEsLaPrimeraFilaDeContactoYLegalYAbreLaIntroduccion" classname="com.makisimi.app.AboutTest" time="40.927" />
+    <testcase name="copiarMuestraElAvisoPropioSoloHastaAndroid12" classname="com.makisimi.app.AboutTest" time="12.136" />
+    <testcase name="sinTiendaValorarPideLaFichaWeb" classname="com.makisimi.app.AboutTest" time="5.780" />
+    <testcase name="acercaDeMuestraVersionCatalogoAvisoYCreditos" classname="com.makisimi.app.AboutTest" time="4.420" />
+    <testcase name="compartirEntregaElMensajeYElEnlaceEnLaLineaSiguiente" classname="com.makisimi.app.AboutTest" time="4.539" />
+    <testcase name="valorarPideLaFichaDeProduccionEnLaTienda" classname="com.makisimi.app.AboutTest" time="4.519" />
+    <testcase name="sinCatalogoGuardadoLaTarjetaYAcercaDeDicenNoDisponibleYCambianAlGuardarse" classname="com.makisimi.app.AboutTest" time="5.329" />
+    <testcase name="enviarSugerenciaPideUnCorreoConElAsuntoDeLaVarianteYSinCuerpo" classname="com.makisimi.app.AboutTest" time="5.015" />
+    <testcase name="sinAppDeCorreoMuestraLaDireccionYCopiarLaDejaEnElPortapapeles" classname="com.makisimi.app.AboutTest" time="5.082" />
+    <testcase name="lasFilasQueAbrenOtraAppAnuncianQueAppAbren" classname="com.makisimi.app.AboutTest" time="4.241" />
+    <testcase name="conElDialogoDeCopiarAbiertoElCambioDeModoDelTelefonoLoRecoloreaSinCerrarlo" classname="com.makisimi.app.AboutTest" time="4.676" />
+    <testcase name="sinTiendaNiNavegadorValorarMuestraElEnlaceYCopiarLoDejaEnElPortapapeles" classname="com.makisimi.app.AboutTest" time="3.717" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.AppNoticeHostTest" tests="3" failures="1" errors="0" skipped="0" time="15.938" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="conElAvisoDeLaAppVisibleEntrarAlCatalogoYAvisarDejaLasDosRegionesVivas" classname="com.makisimi.app.AppNoticeHostTest" time="4.709" />
+    <testcase name="elAvisoDelAvatarRetiradoSeVeEnteroEncimaDeLaPildoraEsRegionVivaEducadaYUnSoloNodo" classname="com.makisimi.app.AppNoticeHostTest" time="2.232" />
+    <testcase name="conElTecladoDeLaBusquedaAbiertoElAvisoQuedaEncimaDelTeclado" classname="com.makisimi.app.AppNoticeHostTest" time="8.997">
+      <failure>androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:887)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:482)
+	at com.makisimi.app.AppNoticeHostTest.waitForKeyboardSettled(AppNoticeHostTest.kt:173)
+	at com.makisimi.app.AppNoticeHostTest.conElTecladoDeLaBusquedaAbiertoElAvisoQuedaEncimaDelTeclado(AppNoticeHostTest.kt:133)
+</failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="com.makisimi.app.AvatarEngineStatesTest" tests="2" failures="0" errors="0" skipped="0" time="6.715" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="conElMotorCargandoSeVenLasNotasYElBrilloSeGuarda" classname="com.makisimi.app.AvatarEngineStatesTest" time="4.096" />
+    <testcase name="conElMotorCaidoLaNotaEsLaMismaYElEscenarioOfreceReintentar" classname="com.makisimi.app.AvatarEngineStatesTest" time="2.619" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.AvatarHeaderStripTest" tests="4" failures="0" errors="0" skipped="0" time="12.602" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="al200ConElMotorCargandoCompactaElMotivoNoSeRecorta" classname="com.makisimi.app.AvatarHeaderStripTest" time="1.358" />
+    <testcase name="al200CompactaLaFranjaCreceHastaElTituloLargoYNoLoRecorta" classname="com.makisimi.app.AvatarHeaderStripTest" time="1.365" />
+    <testcase name="alDesplegarseElAltoDeLaFranjaNoCambiaYSuTarjetaNoSaleDeEllaNiSeCruzaConElAvatarEnNingunFotograma" classname="com.makisimi.app.AvatarHeaderStripTest" time="4.666" />
+    <testcase name="al100ConUnaCategoriaSonandoAlDesplegarseElEstadoNuncaSePintaSobreElAvatar" classname="com.makisimi.app.AvatarHeaderStripTest" time="5.213" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.AvatarHeaderTest" tests="25" failures="0" errors="0" skipped="0" time="92.853" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="laSuperficieSimuladaQuedaDentroDelRectanguloDeLaCabeceraEnLosDosEstados" classname="com.makisimi.app.AvatarHeaderTest" time="3.211" />
+    <testcase name="expandidaLaEscenaPublicadaEsUnaTarjetaConLaEsquinaInferiorIzquierdaPequenaYElBotonDePlegarEsTonal" classname="com.makisimi.app.AvatarHeaderTest" time="3.019" />
+    <testcase name="desplazarLaCuadriculaPliegaLaCabeceraYVolverAlPrincipioLaDespliega" classname="com.makisimi.app.AvatarHeaderTest" time="5.508" />
+    <testcase name="elDetalleAbreExpandidaYVolverRecuperaElEstado" classname="com.makisimi.app.AvatarHeaderTest" time="3.130" />
+    <testcase name="soltarAMediasPegaAlEstadoMasCercanoYElEncuadreNoCambiaHastaPegarse" classname="com.makisimi.app.AvatarHeaderTest" time="3.139" />
+    <testcase name="laBusquedaPublicaLaEscenaTurquesaClaraYElDetalleAbiertoDesdeEllaLaDeLaFamiliaDeSuSena" classname="com.makisimi.app.AvatarHeaderTest" time="4.220" />
+    <testcase name="laFranjaExponeElTituloDeLaSenaYNDeMComoTexto" classname="com.makisimi.app.AvatarHeaderTest" time="4.120" />
+    <testcase name="elEstadoSobreviveAIrAlTraductorYVolver" classname="com.makisimi.app.AvatarHeaderTest" time="3.629" />
+    <testcase name="verbosSePliegaConElAltoDeLaCabeceraMonotonoFotogramaAFotograma" classname="com.makisimi.app.AvatarHeaderTest" time="7.326" />
+    <testcase name="reproducirOtraSenaDuranteUnaCategoriaConElDedoAbajoCancelaElGesto" classname="com.makisimi.app.AvatarHeaderTest" time="3.061" />
+    <testcase name="unaListaQueCabePliegaYDespliegaLaCabecera" classname="com.makisimi.app.AvatarHeaderTest" time="3.111" />
+    <testcase name="elBotonAlternaYTalkBackLoAnunciaComoOcultarOMostrarAvatar" classname="com.makisimi.app.AvatarHeaderTest" time="3.385" />
+    <testcase name="unaOrdenIgualMientrasSeExpandeNoReiniciaLaAnimacion" classname="com.makisimi.app.AvatarHeaderTest" time="2.862" />
+    <testcase name="mientrasSuenaDetenerVaEnAcentoYLosBotonesDeLaFranjaLlevanSusIconos" classname="com.makisimi.app.AvatarHeaderTest" time="4.061" />
+    <testcase name="tocarLaCaraAlternaLaCabecera" classname="com.makisimi.app.AvatarHeaderTest" time="2.529" />
+    <testcase name="compactaLaEscenaPublicadaEsElCirculoTurquesaClaro" classname="com.makisimi.app.AvatarHeaderTest" time="2.648" />
+    <testcase name="unaOrdenConElDedoJustoEnSuEstadoTambienCancelaElGesto" classname="com.makisimi.app.AvatarHeaderTest" time="2.932" />
+    <testcase name="elAnfitrionSigueALaCabeceraFotogramaAFotogramaHastaElFinalDelGesto" classname="com.makisimi.app.AvatarHeaderTest" time="8.415" />
+    <testcase name="desplazarSinDedoComoTalkBackNoMueveLaCabecera" classname="com.makisimi.app.AvatarHeaderTest" time="2.870" />
+    <testcase name="reproducirDuranteElGestoCancelaElGestoYExpande" classname="com.makisimi.app.AvatarHeaderTest" time="2.909" />
+    <testcase name="elCirculoDeLaCaraMideAvatarBubbleYDejaVerLaSuperficieSimulada" classname="com.makisimi.app.AvatarHeaderTest" time="2.451" />
+    <testcase name="abrirFamiliaPublicaLaEscenaCoralClaraYVolverLaDevuelveATurquesaClara" classname="com.makisimi.app.AvatarHeaderTest" time="2.910" />
+    <testcase name="reproducirConLaCabeceraCompactaLaExpandeYResaltaLaFila" classname="com.makisimi.app.AvatarHeaderTest" time="2.677" />
+    <testcase name="desplazarLaListaPliegaLaCabeceraYVolverAlPrincipioLaDespliega" classname="com.makisimi.app.AvatarHeaderTest" time="5.940" />
+    <testcase name="enfocarLaBusquedaLaCompactaYCerrarElTecladoNoLaExpande" classname="com.makisimi.app.AvatarHeaderTest" time="2.790" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.AvatarSceneTest" tests="7" failures="0" errors="0" skipped="0" time="9.139" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="conArenaElEscenarioPintaArenaConElEstiloQuePublicaLaSeccion" classname="com.makisimi.app.AvatarSceneTest" time="1.109" />
+    <testcase name="cambiarElFondoRecoloreaLaEscenaEnElFotogramaSiguiente" classname="com.makisimi.app.AvatarSceneTest" time="1.366" />
+    <testcase name="panelPintaLaFormaOrganicaDentroDeLaTarjeta" classname="com.makisimi.app.AvatarSceneTest" time="1.293" />
+    <testcase name="laEscenaOscuraSePintaDetrasDeLaSuperficie" classname="com.makisimi.app.AvatarSceneTest" time="1.300" />
+    <testcase name="stageScreenPintaLaEscenaDetrasDeLaSuperficieYSinEscenaNoHayForma" classname="com.makisimi.app.AvatarSceneTest" time="1.382" />
+    <testcase name="conFrameOverrideCambiarSoloLaEscenaPublicaElOverrideConLaEscenaNuevaYNuncaLosLimitesDelHueco" classname="com.makisimi.app.AvatarSceneTest" time="1.388" />
+    <testcase name="cambiarSoloLaEscenaLaVuelveAPublicar" classname="com.makisimi.app.AvatarSceneTest" time="1.301" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.AvatarSettingsTest" tests="17" failures="0" errors="0" skipped="0" time="61.724" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="elegirMateoLoMarcaActualYLaSuperficieSimuladaLoMuestra" classname="com.makisimi.app.AvatarSettingsTest" time="2.743" />
+    <testcase name="abrirAvatarMuestraLosCuatroConLuciaPredeterminadaYActualYElEscenarioArriba" classname="com.makisimi.app.AvatarSettingsTest" time="2.516" />
+    <testcase name="losDeslizadoresSeAjustanEnPasosDeDiezConLaAccionDeAccesibilidad" classname="com.makisimi.app.AvatarSettingsTest" time="2.949" />
+    <testcase name="recrearLaActividadAMitadDeUnArrastreDevuelveElMotorAlBrilloGuardado" classname="com.makisimi.app.AvatarSettingsTest" time="2.961" />
+    <testcase name="subirElBrilloAl120LoMuestraLaSuperficieSimulada" classname="com.makisimi.app.AvatarSettingsTest" time="2.658" />
+    <testcase name="elegirArenaPintaArenaEnElTraductorYEnLaCabeceraDelCatalogoExpandidaYCompacta" classname="com.makisimi.app.AvatarSettingsTest" time="4.563" />
+    <testcase name="laFilaAvatarAbreLaPantallaYLaPildoraSigueEnAjustes" classname="com.makisimi.app.AvatarSettingsTest" time="2.334" />
+    <testcase name="elegirAhorroLoMarcaYLoGuarda" classname="com.makisimi.app.AvatarSettingsTest" time="3.134" />
+    <testcase name="volverALaSeccionAjustesReabreAvatar" classname="com.makisimi.app.AvatarSettingsTest" time="3.479" />
+    <testcase name="desactivarLaVidaEnReposoDeshabilitaLaIntensidad" classname="com.makisimi.app.AvatarSettingsTest" time="2.914" />
+    <testcase name="restablecerConPizarraDevuelveLaEscenaDelTraductorASusTonos" classname="com.makisimi.app.AvatarSettingsTest" time="5.283" />
+    <testcase name="volverAFondoDeLaAppDevuelveLaFormaTurquesaYEnFamiliaLaTarjetaCoral" classname="com.makisimi.app.AvatarSettingsTest" time="4.803" />
+    <testcase name="atrasVuelveAAjustes" classname="com.makisimi.app.AvatarSettingsTest" time="2.995" />
+    <testcase name="elegirCaraHaceQueElBotonDeEncuadreDelTraductorSeAnuncieEncuadreCara" classname="com.makisimi.app.AvatarSettingsTest" time="3.224" />
+    <testcase name="restablecerConConfirmacionDevuelveLosControlesALosValoresDeFabrica" classname="com.makisimi.app.AvatarSettingsTest" time="6.886" />
+    <testcase name="lasMuestrasDelFondoTienenNombreYElegirArenaLaGuarda" classname="com.makisimi.app.AvatarSettingsTest" time="4.261" />
+    <testcase name="salirAMitadDelArrastreDevuelveElMotorAlBrilloGuardado" classname="com.makisimi.app.AvatarSettingsTest" time="4.021" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.AvatarStartupTest" tests="2" failures="0" errors="0" skipped="0" time="4.421" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="conMateoArenaYBrillo120GuardadosLaSuperficieSimuladaLosMuestraAlAbrir" classname="com.makisimi.app.AvatarStartupTest" time="2.299" />
+    <testcase name="conArenaGuardadaElTraductorPintaArenaAlAbrir" classname="com.makisimi.app.AvatarStartupTest" time="2.122" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.CatalogEngineStatesTest" tests="7" failures="1" errors="0" skipped="0" time="33.082" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="conElTecladoDeLaBusquedaAbiertoElAvisoQuedaEnteroEncimaDelTeclado" classname="com.makisimi.app.CatalogEngineStatesTest" time="9.006">
+      <failure>androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:887)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:482)
+	at com.makisimi.app.CatalogEngineStatesTest.conElTecladoDeLaBusquedaAbiertoElAvisoQuedaEnteroEncimaDelTeclado(CatalogEngineStatesTest.kt:228)
+</failure>
+    </testcase>
+    <testcase name="alEntrarConElMotorCargandoSeVePreparandoElAvatarEnLaCabeceraYElMotivoEnLaFranja" classname="com.makisimi.app.CatalogEngineStatesTest" time="4.273" />
+    <testcase name="lasCategoriasSeVenConElMotorAunCargando" classname="com.makisimi.app.CatalogEngineStatesTest" time="4.019" />
+    <testcase name="elAvisoDelCatalogoQuedaEnteroEncimaDeLaPildora" classname="com.makisimi.app.CatalogEngineStatesTest" time="3.795" />
+    <testcase name="siElMotorCaeAntesDeAbrirElCatalogoAlEntrarSeVeNoDisponibleYLaCabeceraSeExpande" classname="com.makisimi.app.CatalogEngineStatesTest" time="3.707" />
+    <testcase name="conElMotorCargandoYLaCabeceraCompactaLaFranjaDiceElAvatarSeEstaPreparando" classname="com.makisimi.app.CatalogEngineStatesTest" time="3.469" />
+    <testcase name="siElMotorCaeConLaCabeceraCompactaLaFranjaAnunciaElMotivo" classname="com.makisimi.app.CatalogEngineStatesTest" time="4.813" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.CatalogFlowTest" tests="7" failures="1" errors="0" skipped="0" time="42.246" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="mamaApareceEnMenosDe200MsDesdeLaPulsacion" classname="com.makisimi.app.CatalogFlowTest" time="6.262" />
+    <testcase name="verbosSeDesplazaHastaElFinal" classname="com.makisimi.app.CatalogFlowTest" time="4.107" />
+    <testcase name="enfocarLaBusquedaPoneElBordeEnTurquesaPlenoYMuestraLaLupa" classname="com.makisimi.app.CatalogFlowTest" time="5.447" />
+    <testcase name="conElTecladoAbiertoLaUltimaFilaDeLosResultadosSePulsa" classname="com.makisimi.app.CatalogFlowTest" time="13.908">
+      <failure>androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 10000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:887)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:482)
+	at com.makisimi.app.CatalogFlowTest.waitForKeyboardSettled(CatalogFlowTest.kt:250)
+	at com.makisimi.app.CatalogFlowTest.conElTecladoAbiertoLaUltimaFilaDeLosResultadosSePulsa(CatalogFlowTest.kt:222)
+</failure>
+    </testcase>
+    <testcase name="laPrimeraYLaUltimaFilaSePulsanConLaCabeceraExpandida" classname="com.makisimi.app.CatalogFlowTest" time="4.880" />
+    <testcase name="reproducirTodoMuestraNDeMYDetenerVuelveAlReposo" classname="com.makisimi.app.CatalogFlowTest" time="3.668" />
+    <testcase name="reproducirMamaResaltaLaFilaYLaLiberaAlTerminar" classname="com.makisimi.app.CatalogFlowTest" time="3.974" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.CatalogScreenTest" tests="21" failures="0" errors="0" skipped="0" time="41.483" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="unaCategoriaNuevaSeVeEnTurquesaClaroConLaMarcaGenerica" classname="com.makisimi.app.CatalogScreenTest" time="1.685" />
+    <testcase name="unaSenaSinPalabrasTieneElBotonDeshabilitado" classname="com.makisimi.app.CatalogScreenTest" time="1.474" />
+    <testcase name="lasDosPrimerasTarjetasCompartenFilaYLaTerceraVaDebajo" classname="com.makisimi.app.CatalogScreenTest" time="1.564" />
+    <testcase name="conElSistemaEnFrancesElRecuentoSigueLasReglasDelEspanol" classname="com.makisimi.app.CatalogScreenTest" time="1.928" />
+    <testcase name="alfabetoEsLilaConAaY29Senas" classname="com.makisimi.app.CatalogScreenTest" time="1.467" />
+    <testcase name="familiaEsCoralConLaMarcaDeDosPersonasY22Senas" classname="com.makisimi.app.CatalogScreenTest" time="1.900" />
+    <testcase name="conUnNombreLargoElRecuentoSeVeEnteroAl100ConReproducirTodoAlLadoYAl200ConElDebajo" classname="com.makisimi.app.CatalogScreenTest" time="2.397" />
+    <testcase name="laFilaEnCursoTieneFondoNaranjaClaroElPuntoReproduciendoYElBotonAccentYLasDemasElBotonTonal" classname="com.makisimi.app.CatalogScreenTest" time="1.978" />
+    <testcase name="elDetalleMuestraLaPrimeraPalabraRellenaYLasDemasConBorde" classname="com.makisimi.app.CatalogScreenTest" time="2.473" />
+    <testcase name="unaCategoriaMuestraGlosaPalabrasYReproducir" classname="com.makisimi.app.CatalogScreenTest" time="2.542" />
+    <testcase name="reproducirUnResultadoDeLaBusquedaLlevaElOrigenList" classname="com.makisimi.app.CatalogScreenTest" time="2.171" />
+    <testcase name="lasTarjetasDeUnaFilaMidenLoMismoAunqueUnNombreOcupeDosLineas" classname="com.makisimi.app.CatalogScreenTest" time="1.613" />
+    <testcase name="elDetalleMuestraReproducirComoBotonPrincipalYUsarEnElTraductorComoContorno" classname="com.makisimi.app.CatalogScreenTest" time="2.140" />
+    <testcase name="elDetalleMuestraGlosaCategoriaPalabrasDuracionNotaYLasDosAcciones" classname="com.makisimi.app.CatalogScreenTest" time="2.456" />
+    <testcase name="elRecuentoDice0Senas1SenaY22Senas" classname="com.makisimi.app.CatalogScreenTest" time="2.011" />
+    <testcase name="conElSistemaEnInglesLaDuracionSigueConComaDecimal" classname="com.makisimi.app.CatalogScreenTest" time="1.780" />
+    <testcase name="reproducirEnElDetalleLlevaElOrigenDetail" classname="com.makisimi.app.CatalogScreenTest" time="1.926" />
+    <testcase name="unaCategoriaVaciaNoOfreceReproducirTodo" classname="com.makisimi.app.CatalogScreenTest" time="1.570" />
+    <testcase name="elBuscadorYAtrasProyectanSuSombraComoLosBocetos" classname="com.makisimi.app.CatalogScreenTest" time="2.626" />
+    <testcase name="sinResultadosMuestraLaLupaElMensajeYElBotonPrincipal" classname="com.makisimi.app.CatalogScreenTest" time="2.081" />
+    <testcase name="conElMotorCargandoLosBotonesDeReproducirEstanDeshabilitadosYSeLeeElMotivo" classname="com.makisimi.app.CatalogScreenTest" time="1.701" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.ConfigurationChangeTest" tests="1" failures="0" errors="0" skipped="0" time="2.681" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="alCambiarElTamanoDeLetraLaSuperficieSigueYReadySeEmiteUnaVez" classname="com.makisimi.app.ConfigurationChangeTest" time="2.681" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.DockInsetTest" tests="2" failures="0" errors="0" skipped="0" time="2.480" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="sinTecladoSectionBottomPaddingEsElMargenDeLaPildora" classname="com.makisimi.app.DockInsetTest" time="1.127" />
+    <testcase name="sinPildoraSectionBottomPaddingEsCero" classname="com.makisimi.app.DockInsetTest" time="1.353" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.DockKeyboardTest" tests="6" failures="2" errors="0" skipped="0" time="35.016" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="laUltimaCategoriaLaUltimaSenaDeVerbosYElUltimoResultadoDeBusquedaSePulsanConUnToqueRealPorEncimaDeLaPildora" classname="com.makisimi.app.DockKeyboardTest" time="5.895" />
+    <testcase name="alLlegarDesdeLaBusquedaConTraducirElRectanguloDelTraductorNoSeCorrige" classname="com.makisimi.app.DockKeyboardTest" time="8.499">
+      <failure>androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:887)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:482)
+	at com.makisimi.app.DockKeyboardTest.alLlegarDesdeLaBusquedaConTraducirElRectanguloDelTraductorNoSeCorrige(DockKeyboardTest.kt:118)
+</failure>
+    </testcase>
+    <testcase name="elTecladoDeLaBusquedaOcultaLaPildoraYCerrarloLaDevuelve" classname="com.makisimi.app.DockKeyboardTest" time="8.044">
+      <failure>androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:887)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:482)
+	at com.makisimi.app.DockKeyboardTest.elTecladoDeLaBusquedaOcultaLaPildoraYCerrarloLaDevuelve(DockKeyboardTest.kt:100)
+</failure>
+    </testcase>
+    <testcase name="alTraducirDesdeLaHojaConElTecladoAbiertoLaPildoraNoSeOcultaYElRectanguloPublicadoDelTraductorNoCambia" classname="com.makisimi.app.DockKeyboardTest" time="6.078" />
+    <testcase name="conLaHojaYSuTecladoAbiertosLaPildoraSigueYElHuecoDelTraductorNoCambiaDeTamano" classname="com.makisimi.app.DockKeyboardTest" time="3.402" />
+    <testcase name="conLaHojaAbiertaLaHojaEsUnaRaizDistintaPorEncimaDeLaPildora" classname="com.makisimi.app.DockKeyboardTest" time="3.098" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.EnvironmentBadgeTest" tests="3" failures="0" errors="0" skipped="0" time="3.629" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="laInsigniaApareceEnDev" classname="com.makisimi.app.EnvironmentBadgeTest" time="1.157" />
+    <testcase name="laInsigniaApareceEnQa" classname="com.makisimi.app.EnvironmentBadgeTest" time="1.286" />
+    <testcase name="laInsigniaNoExisteEnProd" classname="com.makisimi.app.EnvironmentBadgeTest" time="1.186" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.FavoriteSignsTest" tests="3" failures="0" errors="0" skipped="0" time="12.037" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="laEstrellaDelDetalleYLaDeLaListaSonLaMisma" classname="com.makisimi.app.FavoriteSignsTest" time="4.713" />
+    <testcase name="unaSenaRetiradaSeVeNoDisponibleSinReproducirYSeQuita" classname="com.makisimi.app.FavoriteSignsTest" time="3.263" />
+    <testcase name="mamaApareceEnSenasFavoritasConFamiliaYReproducirLaSignaEnElCatalogo" classname="com.makisimi.app.FavoriteSignsTest" time="4.061" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.FontScaleTest" tests="23" failures="0" errors="0" skipped="0" time="77.295" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="al200LaUltimaCategoriaYElLapizQuedanPorEncimaDeLaPildora" classname="com.makisimi.app.FontScaleTest" time="2.491" />
+    <testcase name="al130LaCuadriculaDeCategoriasSigueEnDosColumnas" classname="com.makisimi.app.FontScaleTest" time="2.432" />
+    <testcase name="alDoscientosLaPantallaAvatarNoDesbordaYNadaPasaBajoElEscenario" classname="com.makisimi.app.FontScaleTest" time="5.627" />
+    <testcase name="al130ElRectanguloPublicadoDelTraductorNoCambiaTrasElPrimerFotograma" classname="com.makisimi.app.FontScaleTest" time="2.753" />
+    <testcase name="alCientoTreintaYAlDoscientosLaVentanaDelLapizConDictarSeVeEnteraEncimaDeLaPildora" classname="com.makisimi.app.FontScaleTest" time="2.163" />
+    <testcase name="losFlotantesSiguenVisiblesAl200PorCiento" classname="com.makisimi.app.FontScaleTest" time="2.987" />
+    <testcase name="al130LaPildoraOcupaMenosDel90PorCientoDelAncho" classname="com.makisimi.app.FontScaleTest" time="2.127" />
+    <testcase name="alCientoTreintaYAlDoscientosAjustesNoCortaElTemaNiPasaBajoLaPildora" classname="com.makisimi.app.FontScaleTest" time="3.586" />
+    <testcase name="al200LaPildoraConCuatroItemsCabeSinRecortarElNombreActivo" classname="com.makisimi.app.FontScaleTest" time="2.476" />
+    <testcase name="al200LaCabeceraDePreguntasYPronombresMuestraElRecuentoEnteroSinPartirElNombre" classname="com.makisimi.app.FontScaleTest" time="2.775" />
+    <testcase name="al130LaFranjaCompactaMuestraLaSenaEnCursoSinDesbordar" classname="com.makisimi.app.FontScaleTest" time="3.680" />
+    <testcase name="al130LaCabeceraDePreguntasYPronombresMuestraElRecuentoEnteroSinPartirElNombre" classname="com.makisimi.app.FontScaleTest" time="2.743" />
+    <testcase name="al100LaCabeceraDePreguntasYPronombresMuestraElRecuentoEnteroConReproducirTodoAlLado" classname="com.makisimi.app.FontScaleTest" time="2.692" />
+    <testcase name="laIntroduccionSeLeeEnteraAl200PorCiento" classname="com.makisimi.app.FontScaleTest" time="2.341" />
+    <testcase name="conFontScale2NingunTextoDeLaPantallaPrincipalQuedaRecortado" classname="com.makisimi.app.FontScaleTest" time="2.181" />
+    <testcase name="alCientoTreintaYAlDoscientosAcercaDeLicenciasYLosDocumentosSeLeenEnteros" classname="com.makisimi.app.FontScaleTest" time="7.202" />
+    <testcase name="al130LasPalabrasDeCadaFilaDeFamiliaYLaDeComputadoraEnColegioSeLeenEnteras" classname="com.makisimi.app.FontScaleTest" time="5.779" />
+    <testcase name="al130PreguntasYPronombresYDeportesYJuegosCabenEnDosLineasSinDesbordar" classname="com.makisimi.app.FontScaleTest" time="2.682" />
+    <testcase name="al200LosNombresLargosCabenEnDosLineasSinPartirPalabrasConLaCuadriculaEnUnaColumna" classname="com.makisimi.app.FontScaleTest" time="4.062" />
+    <testcase name="al200LaVelocidad125YLosFlotantesNoDesbordanNiSeSuperponen" classname="com.makisimi.app.FontScaleTest" time="2.693" />
+    <testcase name="al200LaFranjaDelTraductorLaPildoraYLaFranjaDeLaCabeceraExpandidaYCompactaNoDesbordanNiSeSuperponen" classname="com.makisimi.app.FontScaleTest" time="5.802" />
+    <testcase name="al130LaGlosaLasPalabrasYReproducirTodoDeFamiliaMiden13VecesLoQueAl100YNoDesbordan" classname="com.makisimi.app.FontScaleTest" time="2.805" />
+    <testcase name="laFraseConfirmadaSeLeeCompletaAl200PorCiento" classname="com.makisimi.app.FontScaleTest" time="3.216" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.IdentityShadowsTest" tests="3" failures="0" errors="0" skipped="0" time="7.140" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="laSombraDeLosFlotantesYElHaloDelLapizSeVenEnterosSinMoverLosBotones" classname="com.makisimi.app.IdentityShadowsTest" time="2.636" />
+    <testcase name="pausarYEncuadreLlevanSuEsquinaPequenaYElLapizMide68ConLaSuya" classname="com.makisimi.app.IdentityShadowsTest" time="2.080" />
+    <testcase name="laTarjetaAcercaDeEsPlana" classname="com.makisimi.app.IdentityShadowsTest" time="2.424" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.IntentExternalAppLauncherTest" tests="8" failures="0" errors="0" skipped="0" time="13.552" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="laFichaDeLaAppLanzaApplicationDetailsSettingsConElPaqueteDelEntorno" classname="com.makisimi.app.IntentExternalAppLauncherTest" time="1.478" />
+    <testcase name="sinActividadReanudadaDaFailedYLoRegistra" classname="com.makisimi.app.IntentExternalAppLauncherTest" time="1.379" />
+    <testcase name="unEsquemaQueNingunaAppAbreDaNoAppSinCerrarLaApp" classname="com.makisimi.app.IntentExternalAppLauncherTest" time="1.503" />
+    <testcase name="compartirLanzaElSelectorConUnSendDeTextoPlanoConElTexto" classname="com.makisimi.app.IntentExternalAppLauncherTest" time="2.469" />
+    <testcase name="ningunaPeticionLlevaElFlagDeTareaNueva" classname="com.makisimi.app.IntentExternalAppLauncherTest" time="1.553" />
+    <testcase name="verUnaDireccionLanzaActionViewConEsaDireccion" classname="com.makisimi.app.IntentExternalAppLauncherTest" time="1.562" />
+    <testcase name="elCorreoLanzaSendtoConElAsuntoCodificadoEnLaUriYEnExtraSubjectSinCuerpoNiOtrosExtras" classname="com.makisimi.app.IntentExternalAppLauncherTest" time="2.301" />
+    <testcase name="unSecurityExceptionAlLanzarDaFailedYLoRegistra" classname="com.makisimi.app.IntentExternalAppLauncherTest" time="1.307" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.LaunchContentTest" tests="4" failures="0" errors="0" skipped="0" time="5.210" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="elPrimerContenidoCompuestoYaVeArena" classname="com.makisimi.app.LaunchContentTest" time="1.242" />
+    <testcase name="conElFondoLeidoYElTemaSinLeerNoSeComponeElContenido" classname="com.makisimi.app.LaunchContentTest" time="1.456" />
+    <testcase name="conElFondoSinLeerNoSeComponeElContenido" classname="com.makisimi.app.LaunchContentTest" time="1.213" />
+    <testcase name="conLaIntroduccionPendienteElContenidoSeComponeConElFondoLeido" classname="com.makisimi.app.LaunchContentTest" time="1.299" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.LegalDocumentTest" tests="8" failures="0" errors="0" skipped="0" time="21.291" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="laPoliticaMuestraLaFechaNuevaYLoQuePasaConLoDictado" classname="com.makisimi.app.LegalDocumentTest" time="2.662" />
+    <testcase name="verLaVersionPublicadaPideLaDireccionDelEntorno" classname="com.makisimi.app.LegalDocumentTest" time="3.070" />
+    <testcase name="laPoliticaDiceQueElHistorialLosFavoritosYElProgresoSeQuedanEnElTelefono" classname="com.makisimi.app.LegalDocumentTest" time="2.823" />
+    <testcase name="laPoliticaMuestraTituloFechaYPrimerApartado" classname="com.makisimi.app.LegalDocumentTest" time="3.053" />
+    <testcase name="sinNavegadorMuestraLaDireccionConCopiarYCerrarYCopiarLaDejaEnElPortapapeles" classname="com.makisimi.app.LegalDocumentTest" time="3.769" />
+    <testcase name="losTextosLegalesSonIgualesASusReferencias" classname="com.makisimi.app.LegalDocumentTest" time="0.070" />
+    <testcase name="verLaVersionPublicadaSeAnunciaComoAbrirElNavegador" classname="com.makisimi.app.LegalDocumentTest" time="2.890" />
+    <testcase name="laPoliticaCuentaLosDictadosYLaOpcionDeLaVoz" classname="com.makisimi.app.LegalDocumentTest" time="2.954" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.LicensesTest" tests="6" failures="0" errors="0" skipped="0" time="21.272" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="unComponenteSinTextoNoEsUnBotonYSeLeeConAutorYLicencia" classname="com.makisimi.app.LicensesTest" time="3.027" />
+    <testcase name="licenciasListaCadaComponenteConAutorYLicencia" classname="com.makisimi.app.LicensesTest" time="4.529" />
+    <testcase name="pulsarNunitoAbreLaOflConSuAvisoDeCopyright" classname="com.makisimi.app.LicensesTest" time="3.341" />
+    <testcase name="pulsarCheckerFrameworkAbreLaMitConSuAvisoDeCopyright" classname="com.makisimi.app.LicensesTest" time="3.479" />
+    <testcase name="pulsarProtocolBuffersAbreLaBsdConSuAvisoDeCopyright" classname="com.makisimi.app.LicensesTest" time="3.635" />
+    <testcase name="unaFraseConComillasDeLaLicenciaSaleLiteral" classname="com.makisimi.app.LicensesTest" time="3.261" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.MainActivityMockTest" tests="10" failures="0" errors="0" skipped="0" time="35.678" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="elRectanguloPublicadoDelTraductorNoCambiaTrasElPrimerFotograma" classname="com.makisimi.app.MainActivityMockTest" time="2.970" />
+    <testcase name="ajustesMuestraLasCincoTarjetasEnOrdenConLaVozYAcercaDeConVersionCatalogoYAvisoEncimaDeLaPildora" classname="com.makisimi.app.MainActivityMockTest" time="3.057" />
+    <testcase name="laPildoraEstaYLaSeccionCambiaAlPulsarla" classname="com.makisimi.app.MainActivityMockTest" time="3.507" />
+    <testcase name="elTraductorPublicaLaEscenaBlobTurquesaClara" classname="com.makisimi.app.MainActivityMockTest" time="3.011" />
+    <testcase name="laSuperficieEsVisibleYPasaDeCargandoAListoConLaEtiquetaSimulado" classname="com.makisimi.app.MainActivityMockTest" time="2.739" />
+    <testcase name="alTocarOtraSeccionElResalteDeLaPildoraArrancaAntesDeQueSeCompongaLaSeccionNueva" classname="com.makisimi.app.MainActivityMockTest" time="5.673" />
+    <testcase name="enElTraductorElHuecoDelAvatarYElLapizQuedanEnterosEncimaDeLaPildora" classname="com.makisimi.app.MainActivityMockTest" time="2.548" />
+    <testcase name="losFlotantesDelTraductorSeOcultanMientrasCambiaLaSeccionAlSalirYAlVolver" classname="com.makisimi.app.MainActivityMockTest" time="6.213" />
+    <testcase name="guardadoAbreLaSeccionYLaPildoraLaMarca" classname="com.makisimi.app.MainActivityMockTest" time="3.759" />
+    <testcase name="laInsigniaDeEntornoVaEnSuPropiaVentanaSobreElAvatar" classname="com.makisimi.app.MainActivityMockTest" time="2.201" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.MakiCategoryTileTest" tests="5" failures="0" errors="0" skipped="0" time="7.721" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="laMarcaDeTextoSePintaYEstaOcultaParaLaAccesibilidad" classname="com.makisimi.app.MakiCategoryTileTest" time="1.483" />
+    <testcase name="laTarjetaUsaLaEsquinaQueRecibe" classname="com.makisimi.app.MakiCategoryTileTest" time="1.822" />
+    <testcase name="preguntasYPronombresCabeEnDosLineasSinDesbordar" classname="com.makisimi.app.MakiCategoryTileTest" time="1.397" />
+    <testcase name="laTarjetaSeAnunciaConNombreYRecuentoSinLeerLaMarca" classname="com.makisimi.app.MakiCategoryTileTest" time="1.485" />
+    <testcase name="laMarcaDeVectorSePintaA28DpEnSuCuadradoDe44" classname="com.makisimi.app.MakiCategoryTileTest" time="1.534" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.MakiComponentsTest" tests="57" failures="0" errors="0" skipped="0" time="109.538" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="elDeslizadorAnunciaSuValorYAvanzaUnPasoConLaAccionYConLasFlechas" classname="com.makisimi.app.MakiComponentsTest" time="1.687" />
+    <testcase name="conCircle1LaEscenaEsUnCirculoYLasEsquinasDeSuCajaQuedanTransparentes" classname="com.makisimi.app.MakiComponentsTest" time="1.341" />
+    <testcase name="elIndicadorDeCargaEsTurquesaPleno" classname="com.makisimi.app.MakiComponentsTest" time="1.897" />
+    <testcase name="elChipConDescripcionYElFlotanteDeTextoNoLeenDosVecesSuValor" classname="com.makisimi.app.MakiComponentsTest" time="1.590" />
+    <testcase name="laCasillaAnunciaSuNombreYSuEstado" classname="com.makisimi.app.MakiComponentsTest" time="1.602" />
+    <testcase name="laIlustracionCambiaDeColoresConElTema" classname="com.makisimi.app.MakiComponentsTest" time="2.486" />
+    <testcase name="colorsPrevaleceSobreElRellenoDelEstilo" classname="com.makisimi.app.MakiComponentsTest" time="2.266" />
+    <testcase name="elIndicadorConColorDeContenidoPintaAnilloYTextoEnEseColor" classname="com.makisimi.app.MakiComponentsTest" time="1.441" />
+    <testcase name="laBarraSuperiorTieneAtrasConNombreYElTituloEsEncabezado" classname="com.makisimi.app.MakiComponentsTest" time="1.257" />
+    <testcase name="laFilaDeNavegacionAnunciaSuAccion" classname="com.makisimi.app.MakiComponentsTest" time="1.242" />
+    <testcase name="elAnunciadorEstaEnElArbolDeAccesibilidadConLimitesNoVacios" classname="com.makisimi.app.MakiComponentsTest" time="1.284" />
+    <testcase name="conElTecladoAbiertoPorUnToqueSeEscribe" classname="com.makisimi.app.MakiComponentsTest" time="2.503" />
+    <testcase name="conElFocoElBordeDelCampoPasaATurquesaPleno" classname="com.makisimi.app.MakiComponentsTest" time="1.754" />
+    <testcase name="elIndicadorDeEscuchaMuestraSuTextoYNoEsRegionViva" classname="com.makisimi.app.MakiComponentsTest" time="2.405" />
+    <testcase name="conCuatroLineasElTextoQuedaDentroDeLaFormaDelChip" classname="com.makisimi.app.MakiComponentsTest" time="1.266" />
+    <testcase name="unChipPulsableMideAlMenos48DpDeAlto" classname="com.makisimi.app.MakiComponentsTest" time="1.149" />
+    <testcase name="highlightRangePintaEsasLetrasConHighlight" classname="com.makisimi.app.MakiComponentsTest" time="1.401" />
+    <testcase name="elCampoSinTecladoAlEnfocarseNoLoAbreYAlTocarloSi" classname="com.makisimi.app.MakiComponentsTest" time="3.744" />
+    <testcase name="panelDejaPequenaLaEsquinaPedidaYPintaSuFormaOrganicaDentro" classname="com.makisimi.app.MakiComponentsTest" time="1.297" />
+    <testcase name="elIndicadorDePaginasMarcaLaActualYAnunciaSuDescripcion" classname="com.makisimi.app.MakiComponentsTest" time="1.278" />
+    <testcase name="laMuestraElegidaLlevaLaMarcaYSuEstadoSeleccionado" classname="com.makisimi.app.MakiComponentsTest" time="1.377" />
+    <testcase name="losChipsBajanDeLineaAlDoscientosYSiguenSiendoUnGrupoDeRadio" classname="com.makisimi.app.MakiComponentsTest" time="1.644" />
+    <testcase name="elIconoInicialSeMuestra" classname="com.makisimi.app.MakiComponentsTest" time="1.116" />
+    <testcase name="elInterruptorEsUnSoloNodoConPapelDeInterruptor" classname="com.makisimi.app.MakiComponentsTest" time="1.498" />
+    <testcase name="laFilaDeNavegacionEsUnSoloBotonDe48dpConSuSubtitulo" classname="com.makisimi.app.MakiComponentsTest" time="1.407" />
+    <testcase name="laCasillaMideAlMenosTouchTarget" classname="com.makisimi.app.MakiComponentsTest" time="1.231" />
+    <testcase name="laMuestraFondoDeLaAppTieneNombreVisibleYPapelDeRadio" classname="com.makisimi.app.MakiComponentsTest" time="1.418" />
+    <testcase name="elFlotanteConCornerUsaLaEsquinaProtagonista" classname="com.makisimi.app.MakiComponentsTest" time="1.236" />
+    <testcase name="conLaLetraAl200EnUnaFilaEstrechaLasMarcasBajanDebajoDelTextoSinPartirPalabras" classname="com.makisimi.app.MakiComponentsTest" time="1.224" />
+    <testcase name="laInsigniaPintaElLogoSobreElTurquesaPleno" classname="com.makisimi.app.MakiComponentsTest" time="1.332" />
+    <testcase name="lasMuestrasTienenNombreVisibleYPapelDeRadio" classname="com.makisimi.app.MakiComponentsTest" time="2.047" />
+    <testcase name="laEscenaExponeSuValorEnLaPropiedadSemanticaDePrueba" classname="com.makisimi.app.MakiComponentsTest" time="1.355" />
+    <testcase name="elBotonDeIconoEsUnCuadradoDeAlMenos48DpConEsquinasDe16" classname="com.makisimi.app.MakiComponentsTest" time="1.341" />
+    <testcase name="elAvisoTieneFondoTintaYTextoMentaPalida" classname="com.makisimi.app.MakiComponentsTest" time="1.500" />
+    <testcase name="elChipIgnoradoTieneElBordeOutlineYElTextoAtenuado" classname="com.makisimi.app.MakiComponentsTest" time="1.002" />
+    <testcase name="elBotonDeMenuYElChipDeEleccionSinMarcarTienenElBordeOutline" classname="com.makisimi.app.MakiComponentsTest" time="1.351" />
+    <testcase name="elDialogoDeConfirmacionLlamaAConfirmarOACancelar" classname="com.makisimi.app.MakiComponentsTest" time="1.333" />
+    <testcase name="elBotonPrincipalTienePequenaLaEsquinaInferiorIzquierda" classname="com.makisimi.app.MakiComponentsTest" time="1.418" />
+    <testcase name="dashedDibujaUnBordeDiscontinuo" classname="com.makisimi.app.MakiComponentsTest" time="1.596" />
+    <testcase name="deshabilitadosElSecundarioElDeContornoYElDeTextoConservanSuTonoYBajanLaOpacidad" classname="com.makisimi.app.MakiComponentsTest" time="1.679" />
+    <testcase name="devolverElTecladoAlEnfoqueConElCampoEnfocadoNoLoAbre" classname="com.makisimi.app.MakiComponentsTest" time="3.111" />
+    <testcase name="lasPestanasDeMakiTabRowSonRoleTabDeUnGrupoMidenAlMenosTouchTargetYLaActivaSeAnunciaSeleccionada" classname="com.makisimi.app.MakiComponentsTest" time="2.578" />
+    <testcase name="dejarDeSerDeSoloLecturaConElFocoNoAbreElTecladoHastaElToque" classname="com.makisimi.app.MakiComponentsTest" time="3.982" />
+    <testcase name="unAvisoConAccionMuestraElBotonDeshacerEnAccentTextYLoPulsa" classname="com.makisimi.app.MakiComponentsTest" time="1.605" />
+    <testcase name="laEtiquetaDeConfirmarSeAnunciaComoSuAccion" classname="com.makisimi.app.MakiComponentsTest" time="2.624" />
+    <testcase name="laFilaDeOpcionEsUnBotonDeRadioDe48dp" classname="com.makisimi.app.MakiComponentsTest" time="1.975" />
+    <testcase name="conLaLetraAl200ElCampoDeUnaLineaSigueSiendoUnaPildora" classname="com.makisimi.app.MakiComponentsTest" time="1.597" />
+    <testcase name="deshabilitadoConservaElTonoYBajaLaOpacidad" classname="com.makisimi.app.MakiComponentsTest" time="2.700" />
+    <testcase name="elCampoSinTecladoAlEnfocarseNoAbreElTecladoNiUnInstante" classname="com.makisimi.app.MakiComponentsTest" time="4.555" />
+    <testcase name="unArrastreCanceladoAvisaDelFinDelGestoConElUltimoPaso" classname="com.makisimi.app.MakiComponentsTest" time="1.657" />
+    <testcase name="elCampoDeSoloLecturaNoAbreElTecladoNiCambiaSuTexto" classname="com.makisimi.app.MakiComponentsTest" time="7.200" />
+    <testcase name="elEncabezadoDeApartadoEsUnEncabezado" classname="com.makisimi.app.MakiComponentsTest" time="1.443" />
+    <testcase name="laTarjetaPulsableEsUnBotonDeUnSoloNodoConSuAccion" classname="com.makisimi.app.MakiComponentsTest" time="1.747" />
+    <testcase name="conCuatroLineasElTextoQuedaDentroDelBorde" classname="com.makisimi.app.MakiComponentsTest" time="2.234" />
+    <testcase name="makiCardDejaPequenaLaEsquinaQueRecibeYGrandesLasOtrasTres" classname="com.makisimi.app.MakiComponentsTest" time="3.062" />
+    <testcase name="conLaLetraNormalLasMarcasSiguenAlLadoDelTexto" classname="com.makisimi.app.MakiComponentsTest" time="2.472" />
+    <testcase name="elFlotanteDeTextoCreceALoAncho" classname="com.makisimi.app.MakiComponentsTest" time="2.001" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.MakiDockTest" tests="12" failures="0" errors="0" skipped="0" time="26.048" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="laPildoraEsBlanca" classname="com.makisimi.app.MakiDockTest" time="2.114" />
+    <testcase name="unToqueEnElBordeOEntreLosItemsDeLaPildoraNoLlegaALoQueTapa" classname="com.makisimi.app.MakiDockTest" time="2.508" />
+    <testcase name="cadaItemMideAlMenos48Dp" classname="com.makisimi.app.MakiDockTest" time="1.967" />
+    <testcase name="alAparecerElItemActivoYaTieneSuResalte" classname="com.makisimi.app.MakiDockTest" time="1.809" />
+    <testcase name="elActivoMuestraIconoYNombreYLosOtrosSoloElIconoConSuNombreComoDescripcion" classname="com.makisimi.app.MakiDockTest" time="1.980" />
+    <testcase name="conVisibleFalsoNoHayPildora" classname="com.makisimi.app.MakiDockTest" time="2.166" />
+    <testcase name="cadaSeccionEsUnaPestanaYLaActivaEstaSeleccionada" classname="com.makisimi.app.MakiDockTest" time="2.112" />
+    <testcase name="pulsarUnaSeccionAvisaSuIdentificador" classname="com.makisimi.app.MakiDockTest" time="2.404" />
+    <testcase name="alDoscientosEnUnAnchoDe384DpLaPildoraOcupaComoMuchoEl90PorCientoYCadaItemConservaSuZonaTactil" classname="com.makisimi.app.MakiDockTest" time="2.376" />
+    <testcase name="losCuatroItemsSeDescribenConSuNombre" classname="com.makisimi.app.MakiDockTest" time="2.202" />
+    <testcase name="laPildoraProyectaSuSombraDebajo" classname="com.makisimi.app.MakiDockTest" time="2.065" />
+    <testcase name="elResalteTerminaDeMoverseEn250Ms" classname="com.makisimi.app.MakiDockTest" time="2.345" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.MakiShadowsTest" tests="6" failures="0" errors="0" skipped="0" time="11.558" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="elBotonPrincipalSinElevatedNoLlevaHalo" classname="com.makisimi.app.MakiShadowsTest" time="1.818" />
+    <testcase name="laTarjetaElevadaProyectaSombraYLaPlanaNo" classname="com.makisimi.app.MakiShadowsTest" time="1.812" />
+    <testcase name="elLapizMide68ConLaEsquinaInferiorDerechaPequenaYSuHaloNaranja" classname="com.makisimi.app.MakiShadowsTest" time="1.749" />
+    <testcase name="losFlotantesProyectanSuSombraDebajoSalvoDeshabilitados" classname="com.makisimi.app.MakiShadowsTest" time="1.835" />
+    <testcase name="elBotonPrincipalLlevaElHaloNaranja" classname="com.makisimi.app.MakiShadowsTest" time="1.899" />
+    <testcase name="elBotonDeIconoYElCampoElevadosPierdenLaSombraDeshabilitados" classname="com.makisimi.app.MakiShadowsTest" time="2.445" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.OnboardingTest" tests="19" failures="0" errors="0" skipped="0" time="40.859" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="atrasEnLaAnaliticaVuelveALaTerceraPagina" classname="com.makisimi.app.OnboardingTest" time="2.945" />
+    <testcase name="atrasEnLaSegundaPaginaVuelveALaPrimera" classname="com.makisimi.app.OnboardingTest" time="2.610" />
+    <testcase name="atrasEnLaPrimeraPaginaDelRepasoVuelveAAcercaDe" classname="com.makisimi.app.OnboardingTest" time="3.418" />
+    <testcase name="ahoraNoAbreElTraductorConLaAnaliticaApagada" classname="com.makisimi.app.OnboardingTest" time="2.585" />
+    <testcase name="lasIlustracionesNoTienenDescripcionYLosBotonesTienenNombre" classname="com.makisimi.app.OnboardingTest" time="1.607" />
+    <testcase name="verIntroduccionDesdeAcercaDeRecorreTresPaginasYVuelveSinPreguntar" classname="com.makisimi.app.OnboardingTest" time="3.381" />
+    <testcase name="recrearLaActivityConservaLaPagina" classname="com.makisimi.app.OnboardingTest" time="1.918" />
+    <testcase name="saltarLlevaALaAnalitica" classname="com.makisimi.app.OnboardingTest" time="1.756" />
+    <testcase name="relanzarLaAppConLaIntroduccionPendienteEmpiezaEnLaPrimeraPagina" classname="com.makisimi.app.OnboardingTest" time="2.960" />
+    <testcase name="siguienteDosVecesLlegaALaTerceraPaginaConElIndicadorEn3De3" classname="com.makisimi.app.OnboardingTest" time="1.976" />
+    <testcase name="elIndicadorAnunciaLaPagina" classname="com.makisimi.app.OnboardingTest" time="1.590" />
+    <testcase name="aceptarGuardaElConsentimientoYAbreElTraductor" classname="com.makisimi.app.OnboardingTest" time="1.896" />
+    <testcase name="laPrimeraAperturaMuestraLaIntroduccionSinPildora" classname="com.makisimi.app.OnboardingTest" time="1.399" />
+    <testcase name="conLaVozApagadaLaPaginaDeUsoNoNombraElDictado" classname="com.makisimi.app.OnboardingTest" time="1.735" />
+    <testcase name="deslizarCambiaDePaginaYElIndicadorLaSigue" classname="com.makisimi.app.OnboardingTest" time="2.335" />
+    <testcase name="losDosBotonesDeLaAnaliticaTienenElMismoEstilo" classname="com.makisimi.app.OnboardingTest" time="1.583" />
+    <testcase name="elMotorLlegaAListoMientrasLaIntroduccionEstaAbierta" classname="com.makisimi.app.OnboardingTest" time="1.255" />
+    <testcase name="conLaIntroduccionCompletadaSeAbreElTraductor" classname="com.makisimi.app.OnboardingTest" time="1.726" />
+    <testcase name="atrasEnLaPrimeraPaginaCierraLaApp" classname="com.makisimi.app.OnboardingTest" time="2.184" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.PopupAccessibilityTest" tests="1" failures="0" errors="0" skipped="0" time="2.678" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="losFlotantesElLapizYLaInsigniaEstanEnVentanasDeAccesibilidadPropias" classname="com.makisimi.app.PopupAccessibilityTest" time="2.678" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.PracticeAccessibilityTest" tests="4" failures="0" errors="0" skipped="0" time="12.499" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="conLaLetraAlDoscientoTodoSeVeYSePulsa" classname="com.makisimi.app.PracticeAccessibilityTest" time="3.816" />
+    <testcase name="laRespuestaSeAnuncia" classname="com.makisimi.app.PracticeAccessibilityTest" time="3.019" />
+    <testcase name="aciertoYFalloLlevanIconoYTexto" classname="com.makisimi.app.PracticeAccessibilityTest" time="2.926" />
+    <testcase name="lasOpcionesSonBotonesConNombre" classname="com.makisimi.app.PracticeAccessibilityTest" time="2.738" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.PracticeDockTest" tests="3" failures="0" errors="0" skipped="0" time="6.053" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="conLaBanderaApagadaLaPildoraNoTienePractica" classname="com.makisimi.app.PracticeDockTest" time="1.658" />
+    <testcase name="conCincoItemsYLetraAlDoscientoLaPildoraCabeEnElAncho" classname="com.makisimi.app.PracticeDockTest" time="2.289" />
+    <testcase name="conLaBanderaActivaLaPildoraTienePracticaAntesDeAjustes" classname="com.makisimi.app.PracticeDockTest" time="2.106" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.PracticeEngineStatesTest" tests="3" failures="0" errors="0" skipped="0" time="7.464" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="conElMotorCaidoEmpezarEstaDeshabilitadoConSuMotivo" classname="com.makisimi.app.PracticeEngineStatesTest" time="1.843" />
+    <testcase name="conElMotorCargandoEmpezarEstaDeshabilitadoConSuMotivo" classname="com.makisimi.app.PracticeEngineStatesTest" time="2.345" />
+    <testcase name="siElMotorCaeAMitadLaSesionSePausaYReintentarLaSigue" classname="com.makisimi.app.PracticeEngineStatesTest" time="3.276" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.PracticeFlowTest" tests="7" failures="0" errors="0" skipped="0" time="30.480" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="despacioSignaAMediaVelocidadYAlTerminarVuelveALaGuardada" classname="com.makisimi.app.PracticeFlowTest" time="3.523" />
+    <testcase name="repetirVuelveASignarLaSena" classname="com.makisimi.app.PracticeFlowTest" time="2.704" />
+    <testcase name="lasOpcionesSeVenAntesDeQueElAvatarEmpiece" classname="com.makisimi.app.PracticeFlowTest" time="3.391" />
+    <testcase name="seguirCierraElDialogoYSigueLaPregunta" classname="com.makisimi.app.PracticeFlowTest" time="5.079" />
+    <testcase name="unaSesionDeFamiliaTerminaConSuResumenYSumaElProgreso" classname="com.makisimi.app.PracticeFlowTest" time="5.351" />
+    <testcase name="salirEnLaPregunta2YConfirmarNoCambiaElProgreso" classname="com.makisimi.app.PracticeFlowTest" time="3.591" />
+    <testcase name="otraVezEmpiezaUnaSesionNueva" classname="com.makisimi.app.PracticeFlowTest" time="6.841" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.PracticeRestoreTest" tests="2" failures="0" errors="0" skipped="0" time="8.901" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="alRecrearLaActivityEnLaPregunta2RespondidaSigueLaMismaPreguntaConSuRespuestaYSusPuntos" classname="com.makisimi.app.PracticeRestoreTest" time="4.152" />
+    <testcase name="alCambiarElTamanoDeLetraSigueLaMismaPregunta" classname="com.makisimi.app.PracticeRestoreTest" time="4.749" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.SavedAccessibilityTest" tests="3" failures="0" errors="0" skipped="0" time="6.866" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="lasPestanasSeAnuncianSeleccionadas" classname="com.makisimi.app.SavedAccessibilityTest" time="2.386" />
+    <testcase name="laEstrellaAnunciaFavoritoYNoFavorito" classname="com.makisimi.app.SavedAccessibilityTest" time="2.245" />
+    <testcase name="laFilaOfreceBorrarComoAccionPersonalizada" classname="com.makisimi.app.SavedAccessibilityTest" time="2.235" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.SavedDeleteTest" tests="4" failures="0" errors="0" skipped="0" time="15.320" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="treintaEntradasConCuatroFavoritasQuedanLasCuatro" classname="com.makisimi.app.SavedDeleteTest" time="3.157" />
+    <testcase name="laPulsacionLargaOfreceBorrarYBorraTrasElPlazo" classname="com.makisimi.app.SavedDeleteTest" time="7.292" />
+    <testcase name="deslizarBorraConDeshacerYDeshacerLaDevuelve" classname="com.makisimi.app.SavedDeleteTest" time="2.390" />
+    <testcase name="desplazarLaListaNoBorraNada" classname="com.makisimi.app.SavedDeleteTest" time="2.481" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.SavedFlowTest" tests="3" failures="0" errors="0" skipped="0" time="6.678" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="marcarGraciasLaMuestraEnFrasesFavoritasConLaEstrellaMarcadaEnHistorial" classname="com.makisimi.app.SavedFlowTest" time="2.284" />
+    <testcase name="tresDeHoyYDosDeAyer" classname="com.makisimi.app.SavedFlowTest" time="2.204" />
+    <testcase name="laPrimeraVisitaMuestraIrAlTraductorYLoAbre" classname="com.makisimi.app.SavedFlowTest" time="2.190" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.SavedPerformanceTest" tests="2" failures="0" errors="0" skipped="0" time="9.157" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="doscientasEntradasSeVenAntesDe300Ms" classname="com.makisimi.app.SavedPerformanceTest" time="3.295" />
+    <testcase name="laBusquedaRespondeAntesDe100Ms" classname="com.makisimi.app.SavedPerformanceTest" time="5.862" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.SavedSearchTest" tests="3" failures="0" errors="0" skipped="0" time="10.429" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="escribirBanoDejaSoloEsaFrase" classname="com.makisimi.app.SavedSearchTest" time="3.620" />
+    <testcase name="laConsultaFiltraTambienLasSenasFavoritas" classname="com.makisimi.app.SavedSearchTest" time="3.754" />
+    <testcase name="unCaracterNoFiltra" classname="com.makisimi.app.SavedSearchTest" time="3.055" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.SettingsNavigationTest" tests="6" failures="0" errors="0" skipped="0" time="18.150" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="volverALaSeccionReabreLicenciasYAtrasVuelveAAcercaDeYAAjustes" classname="com.makisimi.app.SettingsNavigationTest" time="3.948" />
+    <testcase name="dosToquesSeguidosEnUnaFilaAbrenUnaSolaPantallaYUnAtrasVuelveAAjustes" classname="com.makisimi.app.SettingsNavigationTest" time="2.409" />
+    <testcase name="cadaPantallaDeAjustesMantieneLaPildoraEnAjustes" classname="com.makisimi.app.SettingsNavigationTest" time="3.235" />
+    <testcase name="unToqueDuranteElFundidoDeLaPantallaQueEntraTambienNavega" classname="com.makisimi.app.SettingsNavigationTest" time="2.581" />
+    <testcase name="laPoliticaAbiertaDesdeAjustesVuelveAAjustesYDesdeAcercaDeAAcercaDe" classname="com.makisimi.app.SettingsNavigationTest" time="3.046" />
+    <testcase name="dosToquesSeguidosEnUnaLicenciaAbrenUnSoloTextoYUnAtrasVuelveALicencias" classname="com.makisimi.app.SettingsNavigationTest" time="2.931" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.SettingsTest" tests="17" failures="0" errors="0" skipped="0" time="45.158" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="elegirOscuroPintaLaAppEnOscuroEnMenosDeUnSegundoSinRecrearLaActividad" classname="com.makisimi.app.SettingsTest" time="2.598" />
+    <testcase name="laTarjetaAcercaDeEsUnBotonQueAbreAcercaDe" classname="com.makisimi.app.SettingsTest" time="2.229" />
+    <testcase name="siNoSePuedeGuardarElConsentimientoElInterruptorSigueActivadoYSeAvisa" classname="com.makisimi.app.SettingsTest" time="2.718" />
+    <testcase name="conElAvisoVisibleElCambioDeModoDelTelefonoLoRecoloreaSinCerrarlo" classname="com.makisimi.app.SettingsTest" time="3.049" />
+    <testcase name="privacidadMuestraLaExplicacionYElEnlaceAbreLaPoliticaEnLaApp" classname="com.makisimi.app.SettingsTest" time="3.347" />
+    <testcase name="elInterruptorDeLaAnaliticaSeAnunciaConSuNombreSuTextoDeApoyoYSuEstado" classname="com.makisimi.app.SettingsTest" time="2.189" />
+    <testcase name="laTarjetaVozVaEntreAvatarYPrivacidadConLaOpcionActivada" classname="com.makisimi.app.SettingsTest" time="2.240" />
+    <testcase name="siNoSePuedeGuardarElTemaSigueMarcadoSistemaYElAvisoSeLeeEncimaDeLaPildora" classname="com.makisimi.app.SettingsTest" time="2.281" />
+    <testcase name="sinVozNoHayTarjetaVozYElOrdenEsElDeLa005" classname="com.makisimi.app.SettingsTest" time="2.073" />
+    <testcase name="laFilaAvatarAbreLaPantallaAvatarConLaPildoraEnAjustes" classname="com.makisimi.app.SettingsTest" time="2.114" />
+    <testcase name="elInterruptorDeLaVozSeAnunciaConSuNombreSuTextoDeApoyoYSuEstado" classname="com.makisimi.app.SettingsTest" time="2.170" />
+    <testcase name="desactivarYReactivarLaAnaliticaCambiaElIdentificadorDeLaInstalacion" classname="com.makisimi.app.SettingsTest" time="3.053" />
+    <testcase name="siNoSePuedeGuardarLaOpcionSigueActivadaYSeAvisa" classname="com.makisimi.app.SettingsTest" time="2.159" />
+    <testcase name="desactivarLaOpcionSeGuardaTrasReiniciar" classname="com.makisimi.app.SettingsTest" time="4.103" />
+    <testcase name="alVolverAAjustesSinServicioLaTarjetaVozDesaparece" classname="com.makisimi.app.SettingsTest" time="3.761" />
+    <testcase name="conElConsentimientoDesconocidoElInterruptorSeVeDesactivado" classname="com.makisimi.app.SettingsTest" time="2.995" />
+    <testcase name="activarYDesactivarLaAnaliticaGuardaConcedidoYDenegado" classname="com.makisimi.app.SettingsTest" time="2.079" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.SettingsTestSupportTest" tests="5" failures="0" errors="0" skipped="0" time="5.873" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="trasRestaurarElGrafoVuelveALasInstanciasOriginales" classname="com.makisimi.app.SettingsTestSupportTest" time="1.434" />
+    <testcase name="restoreDevuelveElProgresoOriginal" classname="com.makisimi.app.SettingsTestSupportTest" time="1.517" />
+    <testcase name="sinSustitucionesDeVozLaunchAppDejaElPuertoSinServicioYUnaMemoriaNueva" classname="com.makisimi.app.SettingsTestSupportTest" time="1.349" />
+    <testcase name="trasRestaurarLosPuertosDeLaImagenVuelvenALosOriginales" classname="com.makisimi.app.SettingsTestSupportTest" time="1.558" />
+    <testcase name="trasLaReglaDelPuertoDeVozElGrafoVuelveALasInstanciasOriginales" classname="com.makisimi.app.SettingsTestSupportTest" time="0.015" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.StageErrorPopupTest" tests="2" failures="1" errors="0" skipped="0" time="12.471" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="reintentarEnElTraductorRespondeConElToqueInyectadoPorElSistemaYRegistraRequestStatus" classname="com.makisimi.app.StageErrorPopupTest" time="1.968" />
+    <testcase name="laTarjetaQueApareceConElTecladoDeLaHojaAbiertoQuedaCentradaEnElEscenarioAlCerrarse" classname="com.makisimi.app.StageErrorPopupTest" time="10.503">
+      <failure>androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:887)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:482)
+	at com.makisimi.app.StageErrorPopupTest.laTarjetaQueApareceConElTecladoDeLaHojaAbiertoQuedaCentradaEnElEscenarioAlCerrarse(StageErrorPopupTest.kt:131)
+</failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="com.makisimi.app.StageScreenTest" tests="3" failures="0" errors="0" skipped="0" time="4.412" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="listoNoHayNingunaVentanaAparte" classname="com.makisimi.app.StageScreenTest" time="1.542" />
+    <testcase name="cargandoElIndicadorEstaEnUnaVentanaAparteYMideComoSuContenido" classname="com.makisimi.app.StageScreenTest" time="1.496" />
+    <testcase name="conErrorLaTarjetaConReintentarResponde" classname="com.makisimi.app.StageScreenTest" time="1.374" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.SystemThemeTest" tests="6" failures="0" errors="0" skipped="0" time="24.670" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="conOscuroGuardadoElPrimerFotogramaDelContenidoYaEsOscuro" classname="com.makisimi.app.SystemThemeTest" time="1.528" />
+    <testcase name="conOscuroElegidoCambiarLaLetraDelSistemaDejaLosIconosDeLasBarrasClaros" classname="com.makisimi.app.SystemThemeTest" time="1.708" />
+    <testcase name="conUnaFraseEnCursoElegirOscuroNoLaCortaYLlegaASuUltimaPalabra" classname="com.makisimi.app.SystemThemeTest" time="15.900" />
+    <testcase name="conClaroElegidoLosIconosDeLasBarrasSonOscuros" classname="com.makisimi.app.SystemThemeTest" time="2.248" />
+    <testcase name="conElTelefonoEnClaroYOscuroElegidoLosIconosDeLasBarrasSonClaros" classname="com.makisimi.app.SystemThemeTest" time="1.061" />
+    <testcase name="conOscuroElegidoCambiarElModoDelTelefonoNoDevuelveLasBarrasAlSistema" classname="com.makisimi.app.SystemThemeTest" time="2.225" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.ThemeIdentityTest" tests="4" failures="0" errors="0" skipped="0" time="10.392" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="enOscuroConArenaElTraductorPublicaLaVarianteOscura" classname="com.makisimi.app.ThemeIdentityTest" time="2.147" />
+    <testcase name="enOscuroElTraductorPublicaLaEscenaConElTinteOscuro" classname="com.makisimi.app.ThemeIdentityTest" time="2.005" />
+    <testcase name="elTraductorEnReposoTieneFondoMentaLapizNaranjaPausaTurquesaAtenuadaYLosDemasFlotantesBlancos" classname="com.makisimi.app.ThemeIdentityTest" time="3.065" />
+    <testcase name="enOscuroElFondoEsVerdeAzuladoLasTarjetasConservanSuColorAtenuadoYLosTextosSonMentaPalida" classname="com.makisimi.app.ThemeIdentityTest" time="3.175" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.TranslateScreenTest" tests="37" failures="0" errors="0" skipped="0" time="58.189" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="vacioMuestraElAvisoLaNotaDelAlfabetoYLasDosAcciones" classname="com.makisimi.app.TranslateScreenTest" time="1.649" />
+    <testcase name="conLaExplicacionAbiertaSeVeElDialogoDelMicrofono" classname="com.makisimi.app.TranslateScreenTest" time="1.934" />
+    <testcase name="losFlotantesTienenSuEstiloYElLapizSuEsquinaProtagonista" classname="com.makisimi.app.TranslateScreenTest" time="1.642" />
+    <testcase name="cadaPopupMideComoSuContenidoMasElMargenDeSuSombra" classname="com.makisimi.app.TranslateScreenTest" time="1.566" />
+    <testcase name="laFranjaDelEscenarioDeRf009MuestraHolaRellenoBuenosNaranjaDiasConBordeYDavidDiscontinuo" classname="com.makisimi.app.TranslateScreenTest" time="1.768" />
+    <testcase name="sinImagenOfrecidaNoHayBoton" classname="com.makisimi.app.TranslateScreenTest" time="1.656" />
+    <testcase name="laPalabraDe41LetrasSeVeEnteraDentroDelAncho" classname="com.makisimi.app.TranslateScreenTest" time="1.345" />
+    <testcase name="tocarUnaPalabraIgnoradaEmiteWordTapped" classname="com.makisimi.app.TranslateScreenTest" time="1.842" />
+    <testcase name="conElMargenDeLaPildoraElEscenarioElLapizYElAnfitrionDeAvisosQuedanPorEncimaDeEl" classname="com.makisimi.app.TranslateScreenTest" time="1.438" />
+    <testcase name="conElMotorCargandoLosFlotantesEstanDeshabilitados" classname="com.makisimi.app.TranslateScreenTest" time="1.502" />
+    <testcase name="conLaDenegacionDefinitivaSeVeElDialogoDeAjustes" classname="com.makisimi.app.TranslateScreenTest" time="1.862" />
+    <testcase name="conElMotorNoDisponibleSeLeeElAvatarNoEstaDisponible" classname="com.makisimi.app.TranslateScreenTest" time="2.020" />
+    <testcase name="elCampoDeLaHojaTieneElBordeTurquesaAlEnfocar" classname="com.makisimi.app.TranslateScreenTest" time="1.656" />
+    <testcase name="enLaHojaTraducirVaSinHaloPorqueElDesplazamientoLoCortaria" classname="com.makisimi.app.TranslateScreenTest" time="1.299" />
+    <testcase name="unAvisoSeMuestraDentroDeLaHojaAbierta" classname="com.makisimi.app.TranslateScreenTest" time="2.013" />
+    <testcase name="conFraseLaFranjaVaEncimaYLosCincoFlotantesYElLapizEstanPresentes" classname="com.makisimi.app.TranslateScreenTest" time="1.541" />
+    <testcase name="enPausaEntreDosSenasAnunciaLaUltimaAlcanzada" classname="com.makisimi.app.TranslateScreenTest" time="1.374" />
+    <testcase name="entreDosSenasLaFranjaMantieneBuenosEnNaranjaYLoAnuncia" classname="com.makisimi.app.TranslateScreenTest" time="1.661" />
+    <testcase name="mientrasSeRepiteBuenosSolaLasDemasConservanElAspectoDeLaFraseTerminada" classname="com.makisimi.app.TranslateScreenTest" time="1.957" />
+    <testcase name="eligiendoMuestraLasDosOpciones" classname="com.makisimi.app.TranslateScreenTest" time="1.464" />
+    <testcase name="reconociendoMuestraElIndicador" classname="com.makisimi.app.TranslateScreenTest" time="1.422" />
+    <testcase name="mientrasSeDeletreaDavidSuChipSigueDiscontinuoYLaLetraEnCursoSeResalta" classname="com.makisimi.app.TranslateScreenTest" time="1.505" />
+    <testcase name="sinVozTraducirSigueAlFinalDeLaFila" classname="com.makisimi.app.TranslateScreenTest" time="1.236" />
+    <testcase name="enPausaElControlMuestraReanudar" classname="com.makisimi.app.TranslateScreenTest" time="1.366" />
+    <testcase name="tocarUnChipDePalabraLaRepite" classname="com.makisimi.app.TranslateScreenTest" time="1.519" />
+    <testcase name="laVelocidadMediaSeMuestraComoCeroPuntoCincoPorEquis" classname="com.makisimi.app.TranslateScreenTest" time="1.422" />
+    <testcase name="preparandoMuestraElEstadoEnLaHoja" classname="com.makisimi.app.TranslateScreenTest" time="1.215" />
+    <testcase name="conElMotorCargandoSeLeeElAvatarSeEstaPreparandoYTraducirEstaDeshabilitado" classname="com.makisimi.app.TranslateScreenTest" time="2.023" />
+    <testcase name="seleccionandoMuestraLasLineasMarcadasYElContador" classname="com.makisimi.app.TranslateScreenTest" time="1.718" />
+    <testcase name="losBotonesDeVelocidadYEncuadreDescribenSuValor" classname="com.makisimi.app.TranslateScreenTest" time="1.413" />
+    <testcase name="eligiendoSinCamaraSoloMuestraLaGaleria" classname="com.makisimi.app.TranslateScreenTest" time="1.117" />
+    <testcase name="conLaVozOfrecidaDictarVaAlPrincipioDeLaFilaYTraducirAlFinal" classname="com.makisimi.app.TranslateScreenTest" time="1.224" />
+    <testcase name="duranteLaEscuchaElContadorCuentaElBorradorYElParcial" classname="com.makisimi.app.TranslateScreenTest" time="1.235" />
+    <testcase name="unaPalabraIgnoradaDeLaFranjaVaConBordeContinuoYTextoAtenuado" classname="com.makisimi.app.TranslateScreenTest" time="1.439" />
+    <testcase name="porEncimaDelLimiteElContadorVaEnErrorYTraducirDeshabilitado" classname="com.makisimi.app.TranslateScreenTest" time="1.313" />
+    <testcase name="sinFraseNoHayFranjaYElHuecoDelEscenarioOcupaLaSeccion" classname="com.makisimi.app.TranslateScreenTest" time="2.520" />
+    <testcase name="unChipDePalabraTieneZonaTactilDe48Dp" classname="com.makisimi.app.TranslateScreenTest" time="1.313" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.TranslatorAppendTest" tests="2" failures="0" errors="0" skipped="0" time="7.878" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="elTraductorAbreLaHojaConElTexto" classname="com.makisimi.app.TranslatorAppendTest" time="4.175" />
+    <testcase name="traducirTextoDesdeLaBusquedaVaciaAbreLaHojaConElTexto" classname="com.makisimi.app.TranslatorAppendTest" time="3.703" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.TranslatorControlsTest" tests="5" failures="0" errors="0" skipped="0" time="22.966" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="detenerDejaRepetirDisponible" classname="com.makisimi.app.TranslatorControlsTest" time="2.942" />
+    <testcase name="pausarMuestraReanudarYReanudarContinua" classname="com.makisimi.app.TranslatorControlsTest" time="3.031" />
+    <testcase name="pulsarVelocidadPasaDe1xA1Punto25x" classname="com.makisimi.app.TranslatorControlsTest" time="3.102" />
+    <testcase name="pulsarEncuadrePasaATorso" classname="com.makisimi.app.TranslatorControlsTest" time="2.478" />
+    <testcase name="repetirVuelveASignarLaFraseEntera" classname="com.makisimi.app.TranslatorControlsTest" time="11.413" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.TranslatorFlowTest" tests="10" failures="0" errors="0" skipped="0" time="36.271" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="mientrasSeRepiteUnaPalabraLasDeDespuesNoQuedanPendientes" classname="com.makisimi.app.TranslatorFlowTest" time="6.979" />
+    <testcase name="elCampoYTraducirSonVisiblesTrasEscribir" classname="com.makisimi.app.TranslatorFlowTest" time="2.405" />
+    <testcase name="escribirEnLaHojaTraducirYVerLaFraseEnLaFranjaConElPrimerTramoResaltadoYLaHojaCerrada" classname="com.makisimi.app.TranslatorFlowTest" time="2.488" />
+    <testcase name="sinSenasElAvisoSeVeDentroDeLaHojaAbierta" classname="com.makisimi.app.TranslatorFlowTest" time="3.026" />
+    <testcase name="tocarUnaPalabraLaVuelveASignarSolaYLaFraseConservaSusMarcas" classname="com.makisimi.app.TranslatorFlowTest" time="7.025" />
+    <testcase name="tocarUnaPalabraIgnoradaMuestraElAvisoYElAvatarSigueIgual" classname="com.makisimi.app.TranslatorFlowTest" time="3.701" />
+    <testcase name="alTerminarLaFraseNoQuedaResaltado" classname="com.makisimi.app.TranslatorFlowTest" time="2.838" />
+    <testcase name="laRegionVivaAnunciaLaPalabraEnCurso" classname="com.makisimi.app.TranslatorFlowTest" time="2.599" />
+    <testcase name="laFraseSeVeEnLaFranjaSinDesplazarYLosFlotantesEstanVisibles" classname="com.makisimi.app.TranslatorFlowTest" time="2.557" />
+    <testcase name="conLaHojaAbiertaLosFlotantesNoRespondenEncima" classname="com.makisimi.app.TranslatorFlowTest" time="2.653" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.TranslatorHistoryTest" tests="4" failures="0" errors="0" skipped="0" time="13.067" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="sinSenasNoSeGuarda" classname="com.makisimi.app.TranslatorHistoryTest" time="3.849" />
+    <testcase name="traducirHolaBuenosDiasLaGuardaConFuenteTecladoAlConfirmarElInicio" classname="com.makisimi.app.TranslatorHistoryTest" time="2.703" />
+    <testcase name="laEstrellaDeLaFranjaApareceMarcadaEnGuardado" classname="com.makisimi.app.TranslatorHistoryTest" time="3.392" />
+    <testcase name="tocarUnaFraseDeAyerLaSignaYLaPasaAHoy" classname="com.makisimi.app.TranslatorHistoryTest" time="3.123" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.TranslatorImageTest" tests="13" failures="0" errors="0" skipped="0" time="34.129" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="cerrarLaSeleccionDescartaLaFoto" classname="com.makisimi.app.TranslatorImageTest" time="3.457" />
+    <testcase name="cancelarLaCamaraDejaElCampoComoEstaba" classname="com.makisimi.app.TranslatorImageTest" time="4.682" />
+    <testcase name="traducirDesdeLaSeleccionSignaElTexto" classname="com.makisimi.app.TranslatorImageTest" time="2.465" />
+    <testcase name="tomarUnaFotoReconoceYMuestraLaSeleccion" classname="com.makisimi.app.TranslatorImageTest" time="2.504" />
+    <testcase name="elResultadoSeAnunciaConElNumeroDeLineas" classname="com.makisimi.app.TranslatorImageTest" time="2.501" />
+    <testcase name="conLaBanderaApagadaNoHayBotonDeImagen" classname="com.makisimi.app.TranslatorImageTest" time="1.471" />
+    <testcase name="sinAppDeCamaraSoloSeOfreceLaGaleria" classname="com.makisimi.app.TranslatorImageTest" time="2.345" />
+    <testcase name="tocarImagenMuestraTomarFotoYElegirDeLaGaleria" classname="com.makisimi.app.TranslatorImageTest" time="2.119" />
+    <testcase name="unaFotoSinTextoMuestraElAvisoYLasDosAcciones" classname="com.makisimi.app.TranslatorImageTest" time="2.477" />
+    <testcase name="elegirDeLaGaleriaYCancelarDejaElCampoComoEstaba" classname="com.makisimi.app.TranslatorImageTest" time="2.018" />
+    <testcase name="elegirDeLaGaleriaReconoceYMuestraLaSeleccion" classname="com.makisimi.app.TranslatorImageTest" time="2.388" />
+    <testcase name="conMasDe300CaracteresElContadorVaEnRojoYTraducirSeDeshabilita" classname="com.makisimi.app.TranslatorImageTest" time="2.880" />
+    <testcase name="desmarcarUnaLineaYTraducirDejaLasOtrasEnElCampo" classname="com.makisimi.app.TranslatorImageTest" time="2.822" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.TranslatorKeyboardTest" tests="7" failures="0" errors="0" skipped="0" time="33.396" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="trasAhoraNoConLaHojaAbiertaPorDictarUnToqueEnElCampoAbreElTeclado" classname="com.makisimi.app.TranslatorKeyboardTest" time="6.381" />
+    <testcase name="elLapizAbreLaHojaConElCampoEnfocadoYElTecladoYAlCerrarlaElBorradorSeConserva" classname="com.makisimi.app.TranslatorKeyboardTest" time="4.710" />
+    <testcase name="escribirEnMitadDelTextoConservaElCursor" classname="com.makisimi.app.TranslatorKeyboardTest" time="3.109" />
+    <testcase name="trasUnAvisoConLaHojaAbiertaPorDictarUnToqueEnElCampoAbreElTeclado" classname="com.makisimi.app.TranslatorKeyboardTest" time="5.010" />
+    <testcase name="tocarElCampoDuranteLaEscuchaYTerminarNoAbreElTeclado" classname="com.makisimi.app.TranslatorKeyboardTest" time="4.705" />
+    <testcase name="abrirLaHojaConDictarNoAbreElTeclado" classname="com.makisimi.app.TranslatorKeyboardTest" time="4.424" />
+    <testcase name="tocarElCampoTrasDictarAbreElTeclado" classname="com.makisimi.app.TranslatorKeyboardTest" time="5.057" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.TranslatorPreviewTest" tests="3" failures="0" errors="0" skipped="0" time="9.972" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="unaPalabraDe41LetrasSeDeletreaEnLaVistaPrevia" classname="com.makisimi.app.TranslatorPreviewTest" time="2.970" />
+    <testcase name="laLeyendaMuestraConSenaDeletreadaEIgnorada" classname="com.makisimi.app.TranslatorPreviewTest" time="3.477" />
+    <testcase name="elAnalisisPrevioMuestraHolaEnUnChipRellenoYDavidDiscontinuo" classname="com.makisimi.app.TranslatorPreviewTest" time="3.525" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.TranslatorRestoreTest" tests="1" failures="0" errors="0" skipped="0" time="6.043" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="alVolverDelCatalogoElBorradorYLaPausaSeConservan" classname="com.makisimi.app.TranslatorRestoreTest" time="6.043" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.TranslatorVoicePermissionTest" tests="14" failures="0" errors="0" skipped="0" time="60.322" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="sinPermisoDictarMuestraLaExplicacionConContinuarYAhoraNo" classname="com.makisimi.app.TranslatorVoicePermissionTest" time="3.040" />
+    <testcase name="conLaLetraAlDoscientosLosDosDialogosDelMicrofonoSeLeenEnteros" classname="com.makisimi.app.TranslatorVoicePermissionTest" time="4.111" />
+    <testcase name="continuarLanzaLaPeticionDelPermisoDeMicrofono" classname="com.makisimi.app.TranslatorVoicePermissionTest" time="4.109" />
+    <testcase name="denegarAvisaSinMicrofonoYConservaElBorrador" classname="com.makisimi.app.TranslatorVoicePermissionTest" time="5.343" />
+    <testcase name="conElDictarFlotanteLaExplicacionQuedaEncimaDeLaHoja" classname="com.makisimi.app.TranslatorVoicePermissionTest" time="2.540" />
+    <testcase name="cerrarElDialogoSinResponderLaPrimeraVezAvisaYVuelveAExplicar" classname="com.makisimi.app.TranslatorVoicePermissionTest" time="4.693" />
+    <testcase name="trasAbrirAjustesElSiguienteToqueVuelveAPreguntar" classname="com.makisimi.app.TranslatorVoicePermissionTest" time="5.059" />
+    <testcase name="abrirAjustesSeAnunciaComoAbrirLosAjustesDelTelefono" classname="com.makisimi.app.TranslatorVoicePermissionTest" time="3.700" />
+    <testcase name="abrirAjustesPideLaFichaDeLaApp" classname="com.makisimi.app.TranslatorVoicePermissionTest" time="4.750" />
+    <testcase name="unaSegundaDenegacionAbreElDialogoDeAjustesYElSiguienteToqueLoRepite" classname="com.makisimi.app.TranslatorVoicePermissionTest" time="6.440" />
+    <testcase name="ahoraNoCierraSinPedirNadaYConservaElBorrador" classname="com.makisimi.app.TranslatorVoicePermissionTest" time="5.541" />
+    <testcase name="concederEmpiezaLaEscuchaSinOtroToque" classname="com.makisimi.app.TranslatorVoicePermissionTest" time="3.232" />
+    <testcase name="laDefinitivaDeAndroidOchoADiezAbreElDialogoDeAjustes" classname="com.makisimi.app.TranslatorVoicePermissionTest" time="3.659" />
+    <testcase name="conElPermisoConcedidoDespuesDeAjustesDictarEscuchaSinExplicacion" classname="com.makisimi.app.TranslatorVoicePermissionTest" time="4.105" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.TranslatorVoiceTest" tests="32" failures="0" errors="0" skipped="0" time="147.950" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="cancelarDevuelveElBorrador" classname="com.makisimi.app.TranslatorVoiceTest" time="3.054" />
+    <testcase name="conLaLetraAlCientoTreintaYAlDoscientosLaHojaDuranteLaEscuchaSeLeeEntera" classname="com.makisimi.app.TranslatorVoiceTest" time="4.720" />
+    <testcase name="elResultadoSeTraduceSoloYLaHojaSeCierraConElCampoVacio" classname="com.makisimi.app.TranslatorVoiceTest" time="4.172" />
+    <testcase name="cadaErrorDelServicioAvisaYDevuelveElBorrador" classname="com.makisimi.app.TranslatorVoiceTest" time="38.963" />
+    <testcase name="sinEspanolAvisaTrasDosPeticiones" classname="com.makisimi.app.TranslatorVoiceTest" time="3.016" />
+    <testcase name="dictarSeVeEncimaDelLapizYEnLaFilaDeTraducir" classname="com.makisimi.app.TranslatorVoiceTest" time="2.482" />
+    <testcase name="alAvisarListoSeVeEscuchandoConTerminarYCancelarSinLimpiarNiVistaPrevia" classname="com.makisimi.app.TranslatorVoiceTest" time="2.938" />
+    <testcase name="losParcialesSeVenTrasElBorradorYSustituyenAlAnterior" classname="com.makisimi.app.TranslatorVoiceTest" time="2.808" />
+    <testcase name="servicioAusenteAlDictarAvisaYOcultaDictar" classname="com.makisimi.app.TranslatorVoiceTest" time="1.688" />
+    <testcase name="pasarASegundoPlanoDuranteLaEscuchaLaCancela" classname="com.makisimi.app.TranslatorVoiceTest" time="4.653" />
+    <testcase name="alTerminarSeAnunciaDictadoTerminadoUnaVez" classname="com.makisimi.app.TranslatorVoiceTest" time="8.172" />
+    <testcase name="cerrarLaHojaDuranteLaEscuchaLaCancela" classname="com.makisimi.app.TranslatorVoiceTest" time="3.441" />
+    <testcase name="cadaParcialSeVeEnMenosDe300MsEnLaMediana" classname="com.makisimi.app.TranslatorVoiceTest" time="3.147" />
+    <testcase name="preparandoSeVeEnMenosDe100MsDesdeElToque" classname="com.makisimi.app.TranslatorVoiceTest" time="3.798" />
+    <testcase name="conLaOpcionDesactivadaElResultadoQuedaConElCursorAlFinalYSinTeclado" classname="com.makisimi.app.TranslatorVoiceTest" time="4.319" />
+    <testcase name="dictarConElTecladoAbiertoLoCierraYMuestraPreparando" classname="com.makisimi.app.TranslatorVoiceTest" time="2.093" />
+    <testcase name="elEstadoSeLeeIgualAlPrepararYAlEscuchar" classname="com.makisimi.app.TranslatorVoiceTest" time="2.696" />
+    <testcase name="sinServicioNoHayDictarEnNingunSitio" classname="com.makisimi.app.TranslatorVoiceTest" time="3.435" />
+    <testcase name="unDictadoRecortadoAvisaUnaVezYNoSeTraduce" classname="com.makisimi.app.TranslatorVoiceTest" time="4.352" />
+    <testcase name="unFinalVacioTrasUnParcialSeQuedaConElParcial" classname="com.makisimi.app.TranslatorVoiceTest" time="2.762" />
+    <testcase name="losBotonesDelDictadoTienenSuNombre" classname="com.makisimi.app.TranslatorVoiceTest" time="3.082" />
+    <testcase name="cambiarElModoOscuroDuranteLaEscuchaNoLaInterrumpe" classname="com.makisimi.app.TranslatorVoiceTest" time="3.085" />
+    <testcase name="terminarSeQuedaConLoReconocido" classname="com.makisimi.app.TranslatorVoiceTest" time="3.354" />
+    <testcase name="silencioSinParcialesAvisaYDevuelveElBorrador" classname="com.makisimi.app.TranslatorVoiceTest" time="2.700" />
+    <testcase name="mientrasEscuchaLaFranjaNoEsRegionVivaYElCampoNoSeLee" classname="com.makisimi.app.TranslatorVoiceTest" time="3.941" />
+    <testcase name="conElMotorCargandoElResultadoQuedaEnLaHoja" classname="com.makisimi.app.TranslatorVoiceTest" time="4.778" />
+    <testcase name="elCampoNoSeEditaMientrasEscucha" classname="com.makisimi.app.TranslatorVoiceTest" time="4.533" />
+    <testcase name="conLaBanderaApagadaNoHayDictarEnNingunSitio" classname="com.makisimi.app.TranslatorVoiceTest" time="3.664" />
+    <testcase name="dictarConLaHojaCerradaLaAbreSinTecladoYMuestraPreparando" classname="com.makisimi.app.TranslatorVoiceTest" time="3.473" />
+    <testcase name="corregirYTraducirRegistraLaFuenteVoz" classname="com.makisimi.app.TranslatorVoiceTest" time="2.326" />
+    <testcase name="respaldoDeIdiomaPideEsYEscucha" classname="com.makisimi.app.TranslatorVoiceTest" time="2.372" />
+    <testcase name="alVolverAPrimerPlanoSinServicioDictarDesaparece" classname="com.makisimi.app.TranslatorVoiceTest" time="3.933" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.UiModeTest" tests="1" failures="0" errors="0" skipped="0" time="1.575" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="setApplicationNightModeRecomponeEnOscuroYElEscenarioConservaSuEstado" classname="com.makisimi.app.UiModeTest" time="1.575" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.UpdateRequiredScreenTest" tests="2" failures="0" errors="0" skipped="0" time="2.724" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="elBotonActualizarInvocaOpenStore" classname="com.makisimi.app.UpdateRequiredScreenTest" time="1.482" />
+    <testcase name="muestraElLogoYActualizarEsElBotonPrincipal" classname="com.makisimi.app.UpdateRequiredScreenTest" time="1.242" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.UserPreferencesDataStoreTest" tests="2" failures="0" errors="0" skipped="0" time="0.107" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="laVelocidadYElEncuadrePersistenEnDataStore" classname="com.makisimi.app.UserPreferencesDataStoreTest" time="0.066" />
+    <testcase name="elTemaPersisteEnDataStore" classname="com.makisimi.app.UserPreferencesDataStoreTest" time="0.041" />
+  </testsuite>
+  <testsuite name="com.makisimi.app.VoicePermissionManualTest" tests="1" failures="1" errors="0" skipped="0" time="0.076" timestamp="2026-10-24T17:58:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="dosDenegacionesTerminanEnElDialogoDeAjustes" classname="com.makisimi.app.VoicePermissionManualTest" time="0.076">
+      <failure>org.junit.AssumptionViolatedException: prueba manual con el diálogo real del sistema: solo con permissionExploration=true (D-18, H-59)
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.makisimi.app.VoicePermissionManualTest.setUp(VoicePermissionManualTest.kt:46)
+</failure>
+    </testcase>
+  </testsuite>
+</testsuites>

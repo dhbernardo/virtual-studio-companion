@@ -1,0 +1,9 @@
+INSTRUMENTATION_STATUS: test=conOscuroElegidoCambiarLaLetraDelSistemaDejaLosIconosDeLasBarrasClaros
+INSTRUMENTATION_STATUS: class=com.makisimi.app.SystemThemeTest
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: iconos de la barra de estado
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.makisimi.app.SystemThemeTest.conOscuroElegidoCambiarLaLetraDelSistemaDejaLosIconosDeLasBarrasClaros$lambda$3(SystemThemeTest.kt:153)
+	at com.makisimi.app.SystemThemeTest$$ExternalSyntheticLambda5.perform(D8$$SyntheticClass:0)
+	at androidx.test.core.app.ActivityScenario.lambda$onActivity$2$androidx-test-core-app-ActivityScenario(ActivityScenario.java:794)

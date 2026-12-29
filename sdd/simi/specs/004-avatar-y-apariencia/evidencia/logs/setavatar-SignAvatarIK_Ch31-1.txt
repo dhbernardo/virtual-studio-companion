@@ -1,0 +1,12 @@
+         1792761053.231 29325 29325 I MakiEvidence: onResume
+         1792761053.770 29325 29325 I MakiEvidence: deliver GetStatus 
+         1792761054.957 29325 29380 I Unity   : Motor IK listo en 75 ms (catálogo 46 ms): 24 archivos, 2477 señas, 38 formas, 32 ubicaciones; dedos derecha True, izquierda True; unidad de hombro 0.128 m.
+         1792761055.189 29325 29325 I MakiEvidence: deliver SetAvatar SignAvatarIK_Ch31
+         1792761055.189 29325 29325 I MakiEvidence: deliver SetFraming full
+         1792761055.190 29325 29325 I MakiEvidence: deliver SetIdleMotion {"enabled":true,"intensity":1.0}
+         1792761055.190 29325 29325 I MakiEvidence: deliver SetBrightness 1.00
+         1792761055.190 29325 29325 I MakiEvidence: deliver SetFrameRates {"idle":10,"playing":60}
+         1792761055.190 29325 29325 I MakiEvidence: deliver SetBackground {"transparent":true}
+         1792761055.191 29325 29325 I MakiEvidence: deliver SetSpeed 1.00
+         1792761055.325 29325 29380 I Unity   : Motor IK listo en 72 ms (catálogo 30 ms): 24 archivos, 2477 señas, 38 formas, 32 ubicaciones; dedos derecha True, izquierda True; unidad de hombro 0.209 m.
+         1792761055.341 29325 29325 I MakiEvidence: avatarChanged SignAvatarIK_Ch31

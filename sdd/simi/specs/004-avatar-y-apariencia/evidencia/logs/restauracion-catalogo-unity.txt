@@ -1,0 +1,18 @@
+pidof antes 19168, tras am kill «19514»
+vuelta desde recientes: pid nuevo 19514, motor listo True
+vuelta 1: proceso muerto False, cabecera expandida True
+pidof antes 19514, tras am kill «»
+vuelta desde recientes: pid nuevo 19819, motor listo True
+vuelta 2: proceso muerto True, cabecera expandida True
+pidof antes 19819, tras am kill «»
+vuelta desde recientes: pid nuevo 20162, motor listo True
+vuelta 3: proceso muerto True, cabecera expandida True
+pidof antes 20162, tras am kill «»
+vuelta desde recientes: pid nuevo 20456, motor listo True
+vuelta 4: proceso muerto True, cabecera expandida True
+pidof antes 20456, tras am kill «»
+vuelta desde recientes: pid nuevo 20683, motor listo True
+vuelta 5: proceso muerto True, cabecera expandida True
+pidof antes 20683, tras am kill «»
+vuelta desde recientes: pid nuevo 20899, motor listo True
+vuelta 6: proceso muerto True, cabecera expandida True

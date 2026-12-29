@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="20" failures="0" errors="0" skipped="0" time="0.000" timestamp="2026-10-23T19:54:50" hostname="localhost">
+  <testsuite name="com.makisimi.app.FontScaleTest" tests="20" failures="0" errors="0" skipped="0" time="65.237" timestamp="2026-10-23T19:54:50" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="al200LaUltimaCategoriaYElLapizQuedanPorEncimaDeLaPildora" classname="com.makisimi.app.FontScaleTest" time="3.888" />
+    <testcase name="al130LaCuadriculaDeCategoriasSigueEnDosColumnas" classname="com.makisimi.app.FontScaleTest" time="2.332" />
+    <testcase name="alDoscientosLaPantallaAvatarNoDesbordaYNadaPasaBajoElEscenario" classname="com.makisimi.app.FontScaleTest" time="4.037" />
+    <testcase name="al130ElRectanguloPublicadoDelTraductorNoCambiaTrasElPrimerFotograma" classname="com.makisimi.app.FontScaleTest" time="2.626" />
+    <testcase name="losFlotantesSiguenVisiblesAl200PorCiento" classname="com.makisimi.app.FontScaleTest" time="3.233" />
+    <testcase name="al130LaPildoraOcupaMenosDel90PorCientoDelAncho" classname="com.makisimi.app.FontScaleTest" time="2.079" />
+    <testcase name="alCientoTreintaYAlDoscientosAjustesNoCortaElTemaNiPasaBajoLaPildora" classname="com.makisimi.app.FontScaleTest" time="2.723" />
+    <testcase name="al200LaCabeceraDePreguntasYPronombresMuestraElRecuentoEnteroSinPartirElNombre" classname="com.makisimi.app.FontScaleTest" time="2.235" />
+    <testcase name="al130LaFranjaCompactaMuestraLaSenaEnCursoSinDesbordar" classname="com.makisimi.app.FontScaleTest" time="2.985" />
+    <testcase name="al130LaCabeceraDePreguntasYPronombresMuestraElRecuentoEnteroSinPartirElNombre" classname="com.makisimi.app.FontScaleTest" time="2.373" />
+    <testcase name="al100LaCabeceraDePreguntasYPronombresMuestraElRecuentoEnteroConReproducirTodoAlLado" classname="com.makisimi.app.FontScaleTest" time="2.318" />
+    <testcase name="conFontScale2NingunTextoDeLaPantallaPrincipalQuedaRecortado" classname="com.makisimi.app.FontScaleTest" time="1.978" />
+    <testcase name="alCientoTreintaYAlDoscientosAcercaDeLicenciasYLosDocumentosSeLeenEnteros" classname="com.makisimi.app.FontScaleTest" time="6.482" />
+    <testcase name="al130LasPalabrasDeCadaFilaDeFamiliaYLaDeComputadoraEnColegioSeLeenEnteras" classname="com.makisimi.app.FontScaleTest" time="4.920" />
+    <testcase name="al130PreguntasYPronombresYDeportesYJuegosCabenEnDosLineasSinDesbordar" classname="com.makisimi.app.FontScaleTest" time="2.432" />
+    <testcase name="al200LosNombresLargosCabenEnDosLineasSinPartirPalabrasConLaCuadriculaEnUnaColumna" classname="com.makisimi.app.FontScaleTest" time="3.604" />
+    <testcase name="al200LaVelocidad125YLosFlotantesNoDesbordanNiSeSuperponen" classname="com.makisimi.app.FontScaleTest" time="2.684" />
+    <testcase name="al200LaFranjaDelTraductorLaPildoraYLaFranjaDeLaCabeceraExpandidaYCompactaNoDesbordanNiSeSuperponen" classname="com.makisimi.app.FontScaleTest" time="4.234" />
+    <testcase name="al130LaGlosaLasPalabrasYReproducirTodoDeFamiliaMiden13VecesLoQueAl100YNoDesbordan" classname="com.makisimi.app.FontScaleTest" time="2.310" />
+    <testcase name="laFraseConfirmadaSeLeeCompletaAl200PorCiento" classname="com.makisimi.app.FontScaleTest" time="5.764" />
+  </testsuite>
+</testsuites>

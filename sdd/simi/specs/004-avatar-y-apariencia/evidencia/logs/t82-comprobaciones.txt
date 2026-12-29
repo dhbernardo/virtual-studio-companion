@@ -1,0 +1,43 @@
+2e97822
+=== ./gradlew test lint detekt
+BUILD SUCCESSFUL in 2s
+exit=0
+=== ./gradlew -p build-logic test
+BUILD SUCCESSFUL in 13s
+exit=0
+=== ./gradlew :core:database:connectedDebugAndroidTest
+BUILD SUCCESSFUL in 14s
+exit=0
+=== ./gradlew :app:connectedMockDevDebugAndroidTest
+BUILD FAILED in 8m 56s
+exit=1
+=== ./gradlew :app:assembleUnityDevDebug
+BUILD SUCCESSFUL in 4s
+exit=0
+=== python -m unittest discover -s tools/tests
+Ran 36 tests in 2.655s
+OK
+exit=0
+=== python tools/check_versions.py
+exit=0
+=== python tools/check_design_tokens.py
+Sin literales visuales ni formas escritas a mano fuera de core/designsystem.
+exit=0
+=== python tools/check_remote_config.py
+exit=0
+=== python tools/check_forbidden_imports.py
+Sin imports de Unity ni de android.util.Log fuera de su adaptador, ni de los iconos de Material.
+exit=0
+=== python .claude/skills/android-architecture/scripts/audit_modules.py .
+23 módulos analizados: 0 errores, 0 avisos.
+exit=0
+=== python .claude/skills/android-security/scripts/audit_security.py .
+287 archivos analizados: 0 errores, 0 avisos.
+exit=0
+=== verification-metadata desde el inicio de la 004
+0
+0
+=== python .claude/skills/sdd-workflow/scripts/validate.py --feature 004
+1 funcionalidades revisadas: 0 errores, 0 avisos.
+exit=0
+FIN

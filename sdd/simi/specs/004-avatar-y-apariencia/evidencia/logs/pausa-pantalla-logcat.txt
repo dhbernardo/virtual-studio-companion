@@ -1,0 +1,17 @@
+         1792768621.702 22910 22910 I MakiEvidence: edit 28929 us
+         1792768621.702 22910 22910 I MakiEvidence: deliver SetAvatar SignAvatarIK_Ch31
+         1792768621.783 22910 22910 I MakiEvidence: onPause start
+         1792768621.783 22910 22910 I MakiEvidence: onPause end
+         1792768621.885 22910 22971 I Unity   : Motor IK listo en 118 ms (catálogo 58 ms): 24 archivos, 2477 señas, 38 formas, 32 ubicaciones; dedos derecha True, izquierda True; unidad de hombro 0.209 m.
+         1792768621.941 22910 22910 I MakiEvidence: avatarChanged SignAvatarIK_Ch31
+         1792768622.231 22910 22910 I MakiEvidence: onStop
+
+--- (b) ---
+         1792768637.381 22910 22910 I MakiEvidence: edit 26759 us
+         1792768637.382 22910 22910 I MakiEvidence: deliver SetAvatar SignAvatarIK_Ch26
+         1792768637.464 22910 22910 I MakiEvidence: onPause start
+         1792768637.464 22910 22910 I MakiEvidence: onPause end
+         1792768637.540 22910 22971 I Unity   : Motor IK listo en 112 ms (catálogo 57 ms): 24 archivos, 2477 señas, 38 formas, 32 ubicaciones; dedos derecha True, izquierda True; unidad de hombro 0.171 m.
+         1792768637.600 22910 22910 I MakiEvidence: avatarChanged SignAvatarIK_Ch26
+         1792768637.858 22910 22910 I MakiEvidence: onStop
+         1792768644.674 22910 22910 I MakiEvidence: onResume

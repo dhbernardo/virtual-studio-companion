@@ -1,0 +1,20 @@
+10-23 16:00:19.188  Se muestra un banner que indica que TalkBack está activado. Para desactivar TalkBack, presiona con 2 dedos la pantalla durante 5 segundos. Para quitar este banner, ve a la configuración de TalkBack.
+10-23 16:00:21.880  Acerca de. Encabezado
+10-23 16:00:24.695  Maki Simi 1.0.0 (1)
+10-23 16:00:27.396  Catálogo de señas dbc15dc9
+10-23 16:00:30.189  Las señas son aproximaciones pendientes de validar con hablantes de LSP
+10-23 16:00:32.960  Contacto y legal. Encabezado
+10-23 16:00:35.861  Política de privacidad. Botón
+10-23 16:00:38.618  Enviar sugerencia o reportar un problema. Botón
+10-23 16:00:41.377  Valorar. Botón
+10-23 16:00:43.360  Presiona Alt + Enter para abrir la tienda
+10-23 16:00:44.170  Compartir. Botón
+10-23 16:00:46.218  Presiona Alt + Enter para elegir con qué app compartir
+10-23 16:00:46.885  Licencias. Botón
+10-23 16:00:49.050  Presiona Alt + Enter para activar
+10-23 16:00:49.642  Créditos. Encabezado
+10-23 16:00:52.528  Avatar y señas: proyecto GestureTalk (Unity)
+10-23 16:00:55.190  Personajes: Adobe Mixamo
+10-23 16:00:58.066  Fuente de las señas: Lengua de señas peruana: guía para el aprendizaje, vocabulario básico (MINEDU, DIGEBE, 2015)
+10-23 16:01:00.772  Hecho por el equipo de Maki Simi
+10-23 16:01:03.600  Traductor. Pestaña. 1 de 3. En la lista. 3 elementos

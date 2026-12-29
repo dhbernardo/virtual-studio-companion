@@ -1,0 +1,22 @@
+{
+  "v": 3,
+  "createdOnFiles": {"v": 1, "at": "2026-10-20T04:40:00Z"},
+  "title": "Maki Simi: dirección visual B",
+  "launch": {"view": "canvas"},
+  "pages": [],
+  "boards": {
+    "Main.dc.html": {"x": 0, "y": 0, "w": 390, "h": 844, "title": "Traductor"},
+    "Catalogo.dc.html": {"x": 470, "y": 0, "w": 390, "h": 844, "title": "Catálogo · cabecera expandida"},
+    "Familia.dc.html": {"x": 940, "y": 0, "w": 390, "h": 844, "title": "Familia · cabecera compacta"},
+    "Detalle.dc.html": {"x": 1410, "y": 0, "w": 390, "h": 844, "title": "Detalle de una seña"},
+    "Ajustes.dc.html": {"x": 1880, "y": 0, "w": 390, "h": 844, "title": "Ajustes"},
+    "Menus.dc.html": {"x": 0, "y": 964, "w": 900, "h": 420, "title": "Menú · dos opciones"},
+    "Iconos.dc.html": {"x": 0, "y": 1504, "w": 1000, "h": 560, "title": "Lámina de iconos de categoría (A-05)"}
+  },
+  "order": ["Main.dc.html", "Catalogo.dc.html", "Familia.dc.html", "Detalle.dc.html", "Ajustes.dc.html", "Menus.dc.html", "Iconos.dc.html"],
+  "notes": {
+    "t1": {"x": 0, "y": -300, "text": "Maki Simi · Dirección B: expresiva y lúdica", "kind": "title1", "maxW": 2270},
+    "s1": {"x": 980, "y": 964, "w": 420, "text": "Paleta: fondo menta claro #F4FAF9, tinta #0F2B2A, turquesa de Lucía #17B3A3 como primario, naranja #F2894A como acento, y un color por categoría (coral, lila, lima, cielo, sol). Tipografía Nunito 900 en títulos, 600 en cuerpo. Esquinas de 28 px, asimétricas en las piezas protagonistas. Las categorías llevan icono y color propio. El avatar es una ilustración de referencia: en la app lo pinta Unity.", "fill": "teal"}
+  },
+  "designSystems": []
+}

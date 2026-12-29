@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Ajustes, opción B: pestañas con iconos</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#E8640F}a:hover{color:#15181B}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; position: relative; overflow: hidden; background: #F5F6F7; font-family: Archivo, system-ui, sans-serif; color: #15181B">
+
+  <div style="position: absolute; left: 16px; right: 16px; top: 52px; height: 44px; display: flex; align-items: center; gap: 12px">
+    <a href="Main.dc.html" aria-label="Volver a la cámara" style="width: 44px; height: 44px; border-radius: 999px; border: 1px solid #D5DAE0; background: #FFFFFF; color: #15181B; display: flex; align-items: center; justify-content: center; text-decoration: none; flex: none">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg>
+    </a>
+    <h1 style="margin: 0; font-size: 28px; font-weight: 800; letter-spacing: -0.5px">Ajustes</h1>
+  </div>
+
+  <div style="position: absolute; left: 16px; top: 112px; width: 358px; height: 150px; border-radius: 16px; overflow: hidden; background: #1A1F23">
+    <svg aria-hidden="true" viewBox="0 0 358 150" width="358" height="150" style="display: block">
+      <rect width="358" height="150" fill="#B5C7D5"></rect>
+      <circle cx="286" cy="32" r="16" fill="#E9EEF2"></circle>
+      <path d="M0 90 L60 56 L110 82 L180 44 L240 76 L300 52 L358 80 L358 150 L0 150 Z" fill="#6F8090"></path>
+      <path d="M0 108 L80 92 L160 104 L240 88 L320 108 L358 96 L358 150 L0 150 Z" fill="#7F8F79"></path>
+      <path d="M0 128 L358 120 L358 150 L0 150 Z" fill="#9C8666"></path>
+    </svg>
+    <button aria-label="Perfil de marca: Predeterminado. Toca para cambiar" style="position: absolute; left: 12px; top: 12px; height: 32px; padding: 0 10px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.14); background: rgba(20,24,28,0.72); color: #F2F4F5; display: flex; align-items: center; gap: 6px; font-family: Archivo, system-ui, sans-serif; font-size: 12px; font-weight: 600">
+      <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FF7A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"></path><path d="M3 13l9 5 9-5"></path></svg>
+      <span>Predeterminado</span>
+      <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9BA4AC" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg>
+    </button>
+    <div style="position: absolute; left: 12px; bottom: 12px; padding: 7px 9px; border-radius: 7px; background: rgba(20,24,28,0.78); color: #F2F4F5; display: flex; flex-direction: column; gap: 1px">
+      <span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; font-weight: 600">25/10/2026 07:28</span>
+      <span style="font-size: 10px; font-weight: 500">Av. Arequipa 123, Miraflores, Lima, Perú</span>
+      <span style="font-size: 10px; font-weight: 600">Obra Puente Norte</span>
+    </div>
+  </div>
+
+  <div role="tablist" aria-label="Secciones de ajustes" style="position: absolute; left: 16px; top: 278px; width: 358px; box-sizing: border-box; padding: 4px; border-radius: 14px; background: #E9ECEF; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px">
+    <button role="tab" aria-selected="true" style="height: 52px; border-radius: 10px; border: 1px solid #D5DAE0; background: #FFFFFF; color: #E8640F; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; font-family: Archivo, system-ui, sans-serif; font-size: 11px; font-weight: 700; padding: 0">
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V4h16v3M12 4v16M9 20h6"></path></svg>
+      <span>Campos</span>
+    </button>
+    <button role="tab" aria-selected="false" style="height: 52px; border-radius: 10px; border: 1px solid transparent; background: transparent; color: #5B6670; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; font-family: Archivo, system-ui, sans-serif; font-size: 11px; font-weight: 600; padding: 0">
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 1.5-2s0-2 1.5-2h1.5a3.5 3.5 0 0 0 0-7H16A9 9 0 0 0 12 3z"></path><circle cx="7.5" cy="11" r="1.2"></circle><circle cx="10.5" cy="7" r="1.2"></circle><circle cx="15" cy="8" r="1.2"></circle></svg>
+      <span>Estilo</span>
+    </button>
+    <button role="tab" aria-selected="false" style="height: 52px; border-radius: 10px; border: 1px solid transparent; background: transparent; color: #5B6670; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; font-family: Archivo, system-ui, sans-serif; font-size: 11px; font-weight: 600; padding: 0">
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"></path><circle cx="12" cy="13" r="3.5"></circle></svg>
+      <span>Cámara</span>
+    </button>
+    <button role="tab" aria-selected="false" style="height: 52px; border-radius: 10px; border: 1px solid transparent; background: transparent; color: #5B6670; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; font-family: Archivo, system-ui, sans-serif; font-size: 11px; font-weight: 600; padding: 0">
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"></path><circle cx="16" cy="7" r="2"></circle><circle cx="10" cy="17" r="2"></circle></svg>
+      <span>General</span>
+    </button>
+  </div>
+
+  <h2 style="position: absolute; left: 20px; top: 358px; margin: 0; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: #5B6670">Campos visibles</h2>
+  <div style="position: absolute; left: 16px; top: 378px; width: 358px; box-sizing: border-box; border-radius: 16px; border: 1px solid #D5DAE0; background: #FFFFFF; overflow: hidden; display: flex; flex-direction: column">
+    <div style="display: flex; align-items: center; gap: 12px; height: 56px; padding: 0 12px">
+      <span aria-hidden="true" style="width: 36px; height: 36px; border-radius: 10px; background: #FDE7D6; display: flex; align-items: center; justify-content: center; flex: none">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8640F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg>
+      </span>
+      <span style="flex: 1; font-size: 15px; font-weight: 600">Fecha y hora</span>
+      <button role="switch" aria-checked="true" aria-label="Fecha y hora" style="width: 46px; height: 26px; border-radius: 999px; border: 0; background: #E8640F; position: relative; padding: 0; flex: none">
+        <span aria-hidden="true" style="position: absolute; top: 3px; left: 23px; width: 20px; height: 20px; border-radius: 999px; background: #FFFFFF"></span>
+      </button>
+    </div>
+    <div style="display: flex; align-items: center; gap: 12px; height: 56px; padding: 0 12px; border-top: 1px solid #E9ECEF">
+      <span aria-hidden="true" style="width: 36px; height: 36px; border-radius: 10px; background: #FDE7D6; display: flex; align-items: center; justify-content: center; flex: none">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8640F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>
+      </span>
+      <span style="flex: 1; font-size: 15px; font-weight: 600">Dirección</span>
+      <button role="switch" aria-checked="true" aria-label="Dirección" style="width: 46px; height: 26px; border-radius: 999px; border: 0; background: #E8640F; position: relative; padding: 0; flex: none">
+        <span aria-hidden="true" style="position: absolute; top: 3px; left: 23px; width: 20px; height: 20px; border-radius: 999px; background: #FFFFFF"></span>
+      </button>
+    </div>
+    <div style="display: flex; align-items: center; gap: 12px; height: 56px; padding: 0 12px; border-top: 1px solid #E9ECEF">
+      <span aria-hidden="true" style="width: 36px; height: 36px; border-radius: 10px; background: #E9ECEF; display: flex; align-items: center; justify-content: center; flex: none">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5B6670" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"></circle><path d="M12 2v4M12 18v4M2 12h4M18 12h4"></path></svg>
+      </span>
+      <span style="flex: 1; font-size: 15px; font-weight: 600">Coordenadas GPS</span>
+      <button role="switch" aria-checked="false" aria-label="Coordenadas GPS" style="width: 46px; height: 26px; border-radius: 999px; border: 0; background: #D5DAE0; position: relative; padding: 0; flex: none">
+        <span aria-hidden="true" style="position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 999px; background: #FFFFFF; box-sizing: border-box; border: 1px solid #B8C0C8"></span>
+      </button>
+    </div>
+    <div style="display: flex; align-items: center; gap: 12px; height: 56px; padding: 0 12px; border-top: 1px solid #E9ECEF">
+      <span aria-hidden="true" style="width: 36px; height: 36px; border-radius: 10px; background: #E9ECEF; display: flex; align-items: center; justify-content: center; flex: none">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5B6670" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20l6-10 4 6 2-3 6 7z"></path></svg>
+      </span>
+      <span style="flex: 1; font-size: 15px; font-weight: 600">Altitud</span>
+      <button role="switch" aria-checked="false" aria-label="Altitud" style="width: 46px; height: 26px; border-radius: 999px; border: 0; background: #D5DAE0; position: relative; padding: 0; flex: none">
+        <span aria-hidden="true" style="position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 999px; background: #FFFFFF; box-sizing: border-box; border: 1px solid #B8C0C8"></span>
+      </button>
+    </div>
+    <div style="display: flex; align-items: center; gap: 12px; height: 56px; padding: 0 12px; border-top: 1px solid #E9ECEF">
+      <span aria-hidden="true" style="width: 36px; height: 36px; border-radius: 10px; background: #E9ECEF; display: flex; align-items: center; justify-content: center; flex: none">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5B6670" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M15.5 8.5l-2 5-5 2 2-5z"></path></svg>
+      </span>
+      <span style="flex: 1; font-size: 15px; font-weight: 600">Rumbo</span>
+      <button role="switch" aria-checked="false" aria-label="Rumbo" style="width: 46px; height: 26px; border-radius: 999px; border: 0; background: #D5DAE0; position: relative; padding: 0; flex: none">
+        <span aria-hidden="true" style="position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 999px; background: #FFFFFF; box-sizing: border-box; border: 1px solid #B8C0C8"></span>
+      </button>
+    </div>
+  </div>
+
+  <h2 style="position: absolute; left: 20px; top: 678px; margin: 0; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: #5B6670">Textos</h2>
+  <div style="position: absolute; left: 16px; top: 698px; width: 358px; box-sizing: border-box; border-radius: 16px; border: 1px solid #D5DAE0; background: #FFFFFF; overflow: hidden; display: flex; flex-direction: column">
+    <div style="display: flex; align-items: center; gap: 12px; height: 56px; padding: 0 12px">
+      <span aria-hidden="true" style="width: 36px; height: 36px; border-radius: 10px; background: #FDE7D6; display: flex; align-items: center; justify-content: center; flex: none">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8640F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4l10.5-10.5a2.1 2.1 0 0 0-3-3L5 17z"></path><path d="M13.5 6.5l3 3"></path></svg>
+      </span>
+      <label for="nota-b" style="flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0">
+        <span style="font-size: 12px; font-weight: 600; color: #5B6670">Nota</span>
+        <input id="nota-b" type="text" value="Obra Puente Norte" style="border: 0; padding: 0; background: transparent; font-family: Archivo, system-ui, sans-serif; font-size: 15px; font-weight: 600; color: #15181B; min-width: 0">
+      </label>
+      <button role="switch" aria-checked="true" aria-label="Mostrar nota" style="width: 46px; height: 26px; border-radius: 999px; border: 0; background: #E8640F; position: relative; padding: 0; flex: none">
+        <span aria-hidden="true" style="position: absolute; top: 3px; left: 23px; width: 20px; height: 20px; border-radius: 999px; background: #FFFFFF"></span>
+      </button>
+    </div>
+    <div style="display: flex; align-items: center; gap: 12px; height: 56px; padding: 0 12px; border-top: 1px solid #E9ECEF">
+      <span aria-hidden="true" style="width: 36px; height: 36px; border-radius: 10px; background: #E9ECEF; display: flex; align-items: center; justify-content: center; flex: none">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5B6670" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"></rect><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 12h18"></path></svg>
+      </span>
+      <label for="proyecto-b" style="flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0">
+        <span style="font-size: 12px; font-weight: 600; color: #5B6670">Proyecto</span>
+        <input id="proyecto-b" type="text" value="Puente Norte" style="border: 0; padding: 0; background: transparent; font-family: Archivo, system-ui, sans-serif; font-size: 15px; font-weight: 600; color: #15181B; min-width: 0">
+      </label>
+      <button role="switch" aria-checked="false" aria-label="Mostrar proyecto" style="width: 46px; height: 26px; border-radius: 999px; border: 0; background: #D5DAE0; position: relative; padding: 0; flex: none">
+        <span aria-hidden="true" style="position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 999px; background: #FFFFFF; box-sizing: border-box; border: 1px solid #B8C0C8"></span>
+      </button>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>
